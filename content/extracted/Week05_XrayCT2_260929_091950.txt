@@ -1,0 +1,281 @@
+=== PDF PAGE 1 ===
+BiS 452
+     Biomedical Imaging
+         Fall 2026
+              Week 5
+          X-ray and CT 2
+          Sung-Hong Park, PhD
+Dept. of Bio and Brain Engineering, KAIST
+
+                                            1
+
+=== PDF PAGE 2 ===
+X-ray Detectors (1)
+• Traditional X-ray film is a thing of the past now.
+• These days most X-ray images are recorded,
+   stored, and transmitted as digital images.
+• Two types of digital detectors
+  - computed radiography : cheaper, widespread
+  - digital radiography : the cost decreases. It
+may supersede computed radiography soon
+
+
+                                                   2
+
+=== PDF PAGE 3 ===
+X-ray Detectors (2)
+            Computed Radiography
+• consists of a detector plate and computed radiography (CR)
+  reader digitizing the plate
+• CR plate
+  - thin layer of phosphor crystals composed of BaFX:Eu2+.
+  - Size and thickness of 18x24 cm2 and 140 m for
+     mammography and 35x43 cm2 and 230 m for chest
+     radiography
+  - surrounded by a light-tight cassette transparent to X-rays.
+• X-ray striking the detector  electrons being released and
+  trapped in phosphor layer  the cassette being fed into and
+  read by the CR reader  the plate being bleached to be
+  reused.
+                                                                  3
+
+=== PDF PAGE 4 ===
+X-ray Detectors (2)
+       Computed Radiography (cont.)
+• CR reader
+  - Many types of readers exist.
+  - A line-scan CR reader
+
+
+
+
+  - An array of laser diode and a small focusing lens  Laser
+    returns the trapped electrons to the ground state, which
+    emit blue light.  Photodiode converts the light into a
+    voltage. The voltage is amplified, filtered, and digitized.   4
+
+=== PDF PAGE 5 ===
+X-ray Detectors (3)
+                Digital Radiography
+• Two types of digital radiography, indirect conversion (the most
+  common) and direct conversion
+• Indirect conversion : X-ray energy being converted into light
+  by a CsI:TI scintillator  The light being converted into a
+  voltage using 2D array of photodiodes
+• Cesium and iodine (CsI) have high attenuation coefficients.
+                                 • No separate reader
+                                 • The voltage is stored in
+                                   capacitors at the junction of
+                                   photodiodes, which are read
+                                   by a multiplexer.
+                                 • The signals are amplified and
+                                   digitized.                    5
+
+=== PDF PAGE 6 ===
+X-ray Detectors (3)
+           Digital Radiography (cont.)
+• Indirect conversion DR detector
+
+
+
+
+   - many, thin, rod-shaped CsI:TI “needle crystals” (0.5-m
+     diameter), channel light effectively, preventing it from spreading
+     and blurring.
+   - Flat panel detector (FPD) underneath the CsI:TI layer consists of
+     thin-film amorphous silicon transistor (TFT), the same as
+     computer screen.
+   - TFT is fabricated on a glass substrate.
+   - Each detector consists of a fabricated photodiode, storage
+     capacitor, and TFT switch.
+                                                                      6
+
+=== PDF PAGE 7 ===
+X-ray Detectors (3)
+          Digital Radiography (cont.)
+• Direct conversion DR detection
+
+  - Direct absorption of X-ray photons to produce an electrical
+     signal (no conversion to light)
+
+  - X-ray absorption is not as efficient as CsI:TI
+
+  - Materials such as amorphous selenium are layered on top
+     of an amorphous si-H array.
+
+  - Many materials are being tested, but the properties of
+     indirect conversion detectors are favorable at this point.
+                                                                  7
+
+=== PDF PAGE 8 ===
+Quantitative Characteristics of Planar
+          X-ray Images (1) SNR
+• Signal to noise ratio (SNR)
+  - X-ray imaging with no object  noise
+  - Poisson distribution of noise :
+
+
+                                      -
+                                      -  : mean value
+                                      -
+
+
+                                                         8
+
+=== PDF PAGE 9 ===
+Quantitative Characteristics of Planar
+    X-ray Images (1) SNR (cont.)
+• Signal to noise ratio (SNR) (cont.)
+   - Plots of P(N) vs N
+   - For large N, the graph
+approaches the delta function.
+   - N
+   -
+
+
+   - Twice the SNR  4 times of N  4 times the radiation
+       dose
+                                                            9
+
+=== PDF PAGE 10 ===
+Quantitative Characteristics of Planar
+    X-ray Images (1) SNR (cont.)
+• Operational factors affecting SNR
+  - The tube current and exposure time : SNR  square root of
+     product of the two factors
+  - The tube kVp : the higher kVp the greater the tissue
+     penetration of the higher energy X-rays, so the higher SNR
+     (nonlinear effects)
+  - The patient size and part of the body being imaged : the
+     greater the tissue thickness, the higher the X-ray
+     attenuation due to bone, the lower the SNR
+                                                               10
+
+=== PDF PAGE 11 ===
+Quantitative Characteristics of Planar
+    X-ray Images (1) SNR (cont.)
+• Operational factors affecting SNR (cont.)
+  - The geometry of the anti-scatter grid : a large grid ratio
+     attenuates a greater degree of Compton scattered X-rays,
+     reduces SNR
+  - The detector quantum efficiency (DQE) :
+     SNRin and SNRout : input SNR to and output SNR from the
+     detector, respectively.
+     DQE should be always less than 1.
+     DQE : 0.25, 0.12, 0.4 and 0.8 for standard CR detector, high resolution
+     CR plate, dual-sided read CR, CsBr:Eu2+ plate, respectively.
+                                                                               11
+
+=== PDF PAGE 12 ===
+Quantitative Characteristics of Planar
+  X-ray Images (2) Spatial Resolution
+• The size of the effective X-ray focal spot and the relative
+  distances X-ray tube and the patient, and the X-ray tube and
+  the detector.
+
+
+
+
+• The properties of the X-ray detector
+   - Whether the detector is single or double sided.
+   - Number of pixels in the image
+• The overall MTF is convolution of individual components.       12
+
+=== PDF PAGE 13 ===
+Quantitative Characteristics of Planar
+         X-ray Images (3) CNR
+• CNR is determined by three factors: (1) Compton scattering
+  (reduce CNR), (2) SNR, (3) spatial resolution (partial volume
+  effects)
+• Factors affecting Compton scattered X-rays
+  - The X-ray energy spectrum : High energy X-rays increases
+    Compton scattering
+  - Field-of-view of X-ray image : Compton scattered radiation
+    reaching detector increases linearly with FOV
+  - Thickness of the body part being imaged : the thicker the
+    tissue, the greater the Compton scattered X-rays
+  - Geometry of anti-scatter grid : trade-off between the SNR
+    of the image and the contributions of Compton scattering 13
+
+=== PDF PAGE 14 ===
+Contrast Agents (1)
+•   Differential attenuation in the body gives rise to contrast
+    in the x-ray image.
+• Contrast agents : chemical compounds that are
+    introduced into the body in order to increase x-ray
+    absorption within the anatomical regions
+• Iodine (Z=53) and barium (Z=56)
+     High atomic numbers
+     X-ray energy above the K-shell binding energy
+significantly increases photoelectric effects, which is called K-
+edge absorption. (c.f. : spikes in particulate radiation)
+     K-shell binding energy of iodine and barium is within
+the diagnostic x-ray energy range (33.2 keV for iodine, 37.4
+keV for barium), so they enhance the contrast.                  14
+
+=== PDF PAGE 15 ===
+Contrast Agents (2)
+                                 • Iodine (K-edge 33.2)
+                                   Synthesized into soluble
+                                 compounds for intravascular
+                                 injection or ingestion.
+                                   Enhance contrast for blood
+                                 vessels, heart chambers,
+                                 tumors, infections, kidney
+                                 function, etc
+• Barium (K-edge 37.4)
+ Exclusively to enhance contrast for gastrointestinal (GI) tract
+ Administered as a chalky “milkshake”
+ neither being absorbed nor altering the basic GI function 15
+
+=== PDF PAGE 16 ===
+Digital Subtraction Angiography
+•   High-resolution images of the
+    vasculature (100 m)
+•   Acquisition of a regular image
+•   Injection of a bolus of iodinated
+    contrast agent into the
+    bloodstream
+•   Acquisition of a second image
+•   Subtraction between the two
+    digital images
+•   Investigate diseases such as
+    stenoses and clotting of
+    arteries and veins, irregularities
+    in systemic blood flow, etc.
+                                         16
+
+=== PDF PAGE 17 ===
+Digital Mammography
+•   Used to detect small tumors or micro-calcifications in the
+    breast.
+•   High spatial resolution and CNR are necessary to detect the
+    small lesions (typically < 1mm)
+•   Low radiation dose is important to avoid tissue damage.
+•   X-ray tube : kVp=26 keV, an anode made from molybdenum,
+    flat cathode filament (not helical) for focused electron beam,
+    molybdenum filter
+
+
+
+
+                                                                 17
+
+=== PDF PAGE 18 ===
+Digital Fluoroscopy
+•    Uses continuous X-ray imaging
+•    Monitoring interventional surgery (placement of catheters, guide wires,
+     stents, and pacemakers, dynamic studies of the GI tract and cadiovascular
+     systems using contrast agent, etc)
+•    Traditional method : digital image intensifier television system (IITV)
+•    New method : solid-state detectors (similar to indirect-detection digital
+     radiography),
+    - CsI:TI thickness 550-650 m to decrease radiation dose
+    - Most cardiac catheterization laboratories have moved to this method.
+    - Short pulses (5-20 ms) of X-rays. 30 frames /sec.
+    - Radiation dose as low as ~1/1000.of that for serial image acquisition
+
+
+
+
+                                                                             18

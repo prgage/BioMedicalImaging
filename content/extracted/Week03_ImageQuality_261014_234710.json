@@ -1,0 +1,87 @@
+{
+  "id": "Week03_ImageQuality_261014_234710",
+  "file": "Week03_ImageQuality_261014_234710.pdf",
+  "pageCount": 20,
+  "pages": [
+    {
+      "page": 1,
+      "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n             Week 3\n          Image Quality\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+    },
+    {
+      "page": 2,
+      "text": "Quantitative Image Qualities\nImportant for Clinical Diagnosis (1)\n\n• Spatial Resolution\n\n• Signal-to-Noise Ratio (SNR)\n\n• Contrast-to-Noise Ratio (CNR)\n\n\n\n\n                                       2"
+    },
+    {
+      "page": 3,
+      "text": "Quantitative Image Qualities\nImportant for Clinical Diagnosis (2)\n\n\n\n\n                                       3"
+    },
+    {
+      "page": 4,
+      "text": "Quantitative Assessment of\n      Diagnostic Quality (1)\n• Sensitivity : the number of true positives divided by the\n  sum of the true positives and false negatives\n\n• Specificity : the number of true negatives divided by the\n  sum of the number of true negatives and false positives\n\n• Accuracy : the number of correct diagnoses divided by\n  the total number of diagnoses\n\n\n                                                              4"
+    },
+    {
+      "page": 5,
+      "text": "Quantitative Assessment of\n       Diagnostic Quality (2)\n• Receiver Operating Characteristic (ROC) Curve\n\n\n\n\n                                                  5"
+    },
+    {
+      "page": 6,
+      "text": "Spatial Resolution\n             (1) Spatial Frequencies\n• Spatial Resolution : the smallest distance between two\n  features such that they can be individually resolved rather\n  than appearing as one larger shape.\n• Two factors affecting the resolving power of medical imaging\n  modality :\n  1. the instrumentation used to form the image\n  2. the quantity of data that is acquired (matrix size)\n\n\n\n\nFigure 1.3                                                       6"
+    },
+    {
+      "page": 7,
+      "text": "Spatial Resolution\n        (2) Line Spread Function\n• Line Spread Function (LSF) : Measurement of 1D projection\n  of an medical imaging system\n• Width of line spread function : full-width at half maximum\n  (FWHM), considered as the best spatial resolution.\n\n\n\n\n                                                               7"
+    },
+    {
+      "page": 8,
+      "text": "Spatial Resolution\n  (2) Line Spread Function (cont.)\n                            • Well-approximated as a Gaussian function\n\n\n\n\n• 2.36 times the standard deviation of LSF is the resolution\n  limitation of the imaging system.\n                                                                  8"
+    },
+    {
+      "page": 9,
+      "text": "Spatial Resolution\n           (3) Point Spread Function\n • The line spread function is one dimensional.\n • point spread function (PSF) : 3D definition of LSF. output image of a\n   3D point impulse\n\n\n\n\n• h(x,y,z) : PSF, O(x,y,z) : object, I(x,y,z) : output image\n• h(x,y,z) : determined by instrumentation and data sampling               9"
+    },
+    {
+      "page": 10,
+      "text": "Spatial Resolution\n (4) Modulation Transfer Function\n• The most commonly used measure of spatial resolution\n• Frequency-dependent measure\n• Imaging systems have a finite spatial resolution  higher\n  frequencies are attenuated to some degree.\n• Modulation transfer function (MTF) is the Fourier transform of PSF.\n\n\n\n\n• kx, ky, kz : spatial frequencies (lines/mm)\n• x, y, z : spatial dimensions (mm)\n                                                                    10"
+    },
+    {
+      "page": 11,
+      "text": "Spatial Resolution\n (4) MTF (cont.)\n\n\n\n\n                     11"
+    },
+    {
+      "page": 12,
+      "text": "Signal to Noise Ratio (SNR)\n\n\n\n\n• Noise : any type of random fluctuation in an image\n• Noise can be modeled with a random variable in many\ndifferent ways.\n  - Continuous (e.g. Uniform, Gaussian)\n  - Discrete (e.g. Poisson)\n  - Independent\n                                                        12"
+    },
+    {
+      "page": 13,
+      "text": "Signal to Noise Ratio (SNR) (cont.)\n• SNR definition : Relative strength of signal f with respect to\nthat of noise N.\n\n\n\n\n• Amplitude(f) is typically measured as mean of the region of\ninterest.\n\n• Amplitude(N) is typically measured as standard deviation of\nthe region with no meaningful signal or the temporal standard\ndeviation of the region of interest for repeated scans.\n                                                                   13"
+    },
+    {
+      "page": 14,
+      "text": "Contrast to Noise Ratio\n• Contrast to noise ratio is often more important for clinical\ndiagnosis.\n• The most common definition of contrast\n\n\n\n• CAB : contrast between tissues A and B\n• SA and SB : signals from tissues A and B\n• Contrast to noise ratio (CNR)\n\n\n\n\n• CNR depends on contrast, SNR, and the spatial resolution\n(partial volume effects).                                        14"
+    },
+    {
+      "page": 15,
+      "text": "SNR (CNR), Spatial Resolution, and\n          Scan Time in MRI\n\n\n              SNR               Spatial\n             (CNR)            Resolution\n\n\n                     Scan Time\n\n\n• We can enhance one of them at the cost of the others.\n                                                      15"
+    },
+    {
+      "page": 16,
+      "text": "Filtering (1)\n• Low-pass filter : SNR , resolution \n• High-pass filter : SNR , resolution \n• Edge enhancement (spatial derivative, good for segmentation)\n\n\n\n\n                                                             16"
+    },
+    {
+      "page": 17,
+      "text": "Filtering (2)\n• Filtering can be performed as convolution of an image with a\nspecified filter “kernel”.\n\n\n\n\n                                                                 17"
+    },
+    {
+      "page": 18,
+      "text": "Analogue to Digital Converters\n• Converting analogue signals to digital images, in order to\nprocess, store, and transfer them using computers.\n\n\n\n\n                                                               18"
+    },
+    {
+      "page": 19,
+      "text": "Dynamic Range\n• Number of color levels or graytone levels used to express an\nmedical image\n\n\n\n\n                                                                 19"
+    },
+    {
+      "page": 20,
+      "text": "Artifacts and Distortion\n• Artifacts : Features that do not represent valid\nanatomical or functional objects.\n• Variety of sources of artifacts\n• Each imaging modality has different sources of artifacts.\n• Examples : subject motion, metallic materials, etc\n• Distortion : inability of a medical imaging system to\ngive an accurate impression of the shape, size, and/or\nposition of objects of interest.\n\n\n\n\n                                                              20"
+    }
+  ]
+}

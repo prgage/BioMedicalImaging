@@ -1,0 +1,1472 @@
+[
+  {
+    "id": "xray-001",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-planar-radiography",
+    "prompt": "Which slide definition matches “Planar Radiography”?",
+    "answer": "A 2D projection of the tissues lying between the X-ray source and the detector",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 3,
+      "quote": "Planar Radiography • A 2D projection of the tissues lying between the X-ray source and the detector"
+    },
+    "options": [
+      "A 2D projection of the tissues lying between the X-ray source and the detector",
+      "Hybrid of planar radiography and CT",
+      "reconstruction of an image from a series of projections, typically performed by filtered backprojection",
+      "consists of a detector plate and computed radiography (CR) reader digitizing the plate"
+    ]
+  },
+  {
+    "id": "xray-002",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-planar-radiography",
+    "prompt": "A 2D projection of the tissues lying between the X-ray source and the detector",
+    "answer": "Planar Radiography",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 3,
+      "quote": "Planar Radiography • A 2D projection of the tissues lying between the X-ray source and the detector"
+    },
+    "aliases": [
+      "Planar Radiography"
+    ]
+  },
+  {
+    "id": "xray-003",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-heel-effect",
+    "prompt": "Which slide definition matches “Heel effect”?",
+    "answer": "Higher X-ray beam intensities in the cathode side",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 7,
+      "quote": "Higher X-ray beam intensities in the cathode side : Heel effect"
+    },
+    "options": [
+      "Higher X-ray beam intensities in the cathode side",
+      "Effective X-ray energy increases as passing through patients (greater attenuations at lower energy)",
+      "Differential attenuation between bone and soft tissue",
+      "X-rays being deflected from its original path"
+    ]
+  },
+  {
+    "id": "xray-004",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-heel-effect",
+    "prompt": "Higher X-ray beam intensities in the cathode side",
+    "answer": "Heel effect",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 7,
+      "quote": "Higher X-ray beam intensities in the cathode side : Heel effect"
+    }
+  },
+  {
+    "id": "xray-005",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-bremsstrahlung",
+    "prompt": "Which slide definition matches “Bremsstrahlung”?",
+    "answer": "Responsible for the wide X-ray spectrum.",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 9,
+      "quote": "Bremsstrahlung : Responsible for the wide X-ray spectrum."
+    },
+    "options": [
+      "Responsible for the wide X-ray spectrum.",
+      "Sources of sharp peaks in the spectrum.",
+      "Differential attenuation between bone and soft tissue",
+      "X-rays being deflected from its original path"
+    ]
+  },
+  {
+    "id": "xray-006",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-bremsstrahlung",
+    "prompt": "Responsible for the wide X-ray spectrum.",
+    "answer": "Bremsstrahlung",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 9,
+      "quote": "Bremsstrahlung : Responsible for the wide X-ray spectrum."
+    }
+  },
+  {
+    "id": "xray-007",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-characteristic-radiation",
+    "prompt": "Which slide definition matches “Characteristic radiation”?",
+    "answer": "Sources of sharp peaks in the spectrum.",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 10,
+      "quote": "Characteristic radiation : Sources of sharp peaks in the spectrum."
+    },
+    "options": [
+      "Sources of sharp peaks in the spectrum.",
+      "Responsible for the wide X-ray spectrum.",
+      "Differential attenuation between bone and soft tissue",
+      "X-rays being deflected from its original path"
+    ]
+  },
+  {
+    "id": "xray-008",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-characteristic-radiation",
+    "prompt": "Sources of sharp peaks in the spectrum.",
+    "answer": "Characteristic radiation",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 10,
+      "quote": "Characteristic radiation : Sources of sharp peaks in the spectrum."
+    }
+  },
+  {
+    "id": "xray-009",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-photoelectric-attenuation",
+    "prompt": "Which slide definition matches “Photoelectric Attenuation”?",
+    "answer": "incident X-ray is completely absorbed and does not reach the detector",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 12,
+      "quote": "Photoelectric Attenuation (1) • One mechanism for tissue to absorb X-rays • Similar to characteristic radiation • X-ray energy is absorbed by tissue  K- or L- shell electron is emitted  an electron from an higher energy level fills the “hole” with the emission of a characteristic X-ray (a few keV of energy, also absorbed by tissue)  incident X-ray is completely absorbed and does not reach the detector"
+    },
+    "options": [
+      "incident X-ray is completely absorbed and does not reach the detector",
+      "Interaction between an incident X-ray and a loosely bound electron in an outer shell of an atom in tissue",
+      "X-ray energy being converted into light by a CsI:TI scintillator",
+      "Direct absorption of X-ray photons to produce an electrical signal (no conversion to light)"
+    ]
+  },
+  {
+    "id": "xray-010",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-photoelectric-attenuation",
+    "prompt": "incident X-ray is completely absorbed and does not reach the detector",
+    "answer": "Photoelectric Attenuation",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 12,
+      "quote": "Photoelectric Attenuation (1) • One mechanism for tissue to absorb X-rays • Similar to characteristic radiation • X-ray energy is absorbed by tissue  K- or L- shell electron is emitted  an electron from an higher energy level fills the “hole” with the emission of a characteristic X-ray (a few keV of energy, also absorbed by tissue)  incident X-ray is completely absorbed and does not reach the detector"
+    }
+  },
+  {
+    "id": "xray-011",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-compton-scattering",
+    "prompt": "Which slide definition matches “Compton Scattering”?",
+    "answer": "Interaction between an incident X-ray and a loosely bound electron in an outer shell of an atom in tissue",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 14,
+      "quote": "Compton Scattering (1) • Interaction between an incident X-ray and a loosely bound electron in an outer shell of an atom in tissue"
+    },
+    "options": [
+      "Interaction between an incident X-ray and a loosely bound electron in an outer shell of an atom in tissue",
+      "incident X-ray is completely absorbed and does not reach the detector",
+      "X-ray energy being converted into light by a CsI:TI scintillator",
+      "Direct absorption of X-ray photons to produce an electrical signal (no conversion to light)"
+    ]
+  },
+  {
+    "id": "xray-012",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-compton-scattering",
+    "prompt": "Interaction between an incident X-ray and a loosely bound electron in an outer shell of an atom in tissue",
+    "answer": "Compton Scattering",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 14,
+      "quote": "Compton Scattering (1) • Interaction between an incident X-ray and a loosely bound electron in an outer shell of an atom in tissue"
+    }
+  },
+  {
+    "id": "xray-013",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-k-edge",
+    "prompt": "Which slide definition matches “K-edge”?",
+    "answer": "an energy just higher than the K-shell binding energy of the particular atom (calcium for bone).",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 17,
+      "quote": "K-edge – an energy just higher than the K-shell binding energy of the particular atom (calcium for bone)."
+    },
+    "options": [
+      "an energy just higher than the K-shell binding energy of the particular atom (calcium for bone).",
+      "thickness reducing X-ray by half",
+      "Effective X-ray energy increases as passing through patients (greater attenuations at lower energy)",
+      "radiation energy (E) per kg of tissue."
+    ]
+  },
+  {
+    "id": "xray-014",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-k-edge",
+    "prompt": "an energy just higher than the K-shell binding energy of the particular atom (calcium for bone).",
+    "answer": "K-edge",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 17,
+      "quote": "K-edge – an energy just higher than the K-shell binding energy of the particular atom (calcium for bone)."
+    }
+  },
+  {
+    "id": "xray-015",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-half-value-layer",
+    "prompt": "Which slide definition matches “Half-value layer (HVL)”?",
+    "answer": "thickness reducing X-ray by half",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 17,
+      "quote": "Half-value layer (HVL) : thickness reducing X-ray by half"
+    },
+    "options": [
+      "thickness reducing X-ray by half",
+      "an energy just higher than the K-shell binding energy of the particular atom (calcium for bone).",
+      "radiation energy (E) per kg of tissue.",
+      "Effective X-ray energy increases as passing through patients (greater attenuations at lower energy)"
+    ]
+  },
+  {
+    "id": "xray-016",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-half-value-layer",
+    "prompt": "thickness reducing X-ray by half",
+    "answer": "Half-value layer (HVL)",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 17,
+      "quote": "Half-value layer (HVL) : thickness reducing X-ray by half"
+    },
+    "aliases": [
+      "Half-value layer",
+      "HVL"
+    ]
+  },
+  {
+    "id": "xray-017",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-contrast-agents",
+    "prompt": "Which slide definition matches “Contrast agents”?",
+    "answer": "chemical compounds that are introduced into the body in order to increase x-ray absorption within the anatomical regions",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 14,
+      "quote": "Contrast agents : chemical compounds that are introduced into the body in order to increase x-ray absorption within the anatomical regions"
+    },
+    "options": [
+      "chemical compounds that are introduced into the body in order to increase x-ray absorption within the anatomical regions",
+      "Direct absorption of X-ray photons to produce an electrical signal (no conversion to light)",
+      "Uses continuous X-ray imaging",
+      "consists of a detector plate and computed radiography (CR) reader digitizing the plate"
+    ]
+  },
+  {
+    "id": "xray-018",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-contrast-agents",
+    "prompt": "chemical compounds that are introduced into the body in order to increase x-ray absorption within the anatomical regions",
+    "answer": "Contrast agents",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 14,
+      "quote": "Contrast agents : chemical compounds that are introduced into the body in order to increase x-ray absorption within the anatomical regions"
+    }
+  },
+  {
+    "id": "xray-019",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-direct-conversion",
+    "prompt": "Which slide definition matches “Direct conversion DR detection”?",
+    "answer": "Direct absorption of X-ray photons to produce an electrical signal (no conversion to light)",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 7,
+      "quote": "Direct conversion DR detection - Direct absorption of X-ray photons to produce an electrical signal (no conversion to light)"
+    },
+    "options": [
+      "Direct absorption of X-ray photons to produce an electrical signal (no conversion to light)",
+      "consists of a detector plate and computed radiography (CR) reader digitizing the plate",
+      "Uses continuous X-ray imaging",
+      "Hybrid of planar radiography and CT"
+    ]
+  },
+  {
+    "id": "xray-020",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-direct-conversion",
+    "prompt": "Direct absorption of X-ray photons to produce an electrical signal (no conversion to light)",
+    "answer": "Direct conversion DR detection",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 7,
+      "quote": "Direct conversion DR detection - Direct absorption of X-ray photons to produce an electrical signal (no conversion to light)"
+    },
+    "aliases": [
+      "Direct conversion"
+    ]
+  },
+  {
+    "id": "xray-021",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-digital-fluoroscopy",
+    "prompt": "Which slide definition matches “Digital Fluoroscopy”?",
+    "answer": "Uses continuous X-ray imaging",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 18,
+      "quote": "Digital Fluoroscopy • Uses continuous X-ray imaging"
+    },
+    "options": [
+      "Uses continuous X-ray imaging",
+      "Hybrid of planar radiography and CT",
+      "X-ray energy being converted into light by a CsI:TI scintillator",
+      "Direct absorption of X-ray photons to produce an electrical signal (no conversion to light)"
+    ]
+  },
+  {
+    "id": "xray-022",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-digital-fluoroscopy",
+    "prompt": "Uses continuous X-ray imaging",
+    "answer": "Digital Fluoroscopy",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 18,
+      "quote": "Digital Fluoroscopy • Uses continuous X-ray imaging"
+    }
+  },
+  {
+    "id": "xray-023",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-tomosynthesis",
+    "prompt": "Which slide definition matches “Digital X-ray Tomosynthesis”?",
+    "answer": "Hybrid of planar radiography and CT",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 19,
+      "quote": "Digital X-ray Tomosynthesis • Hybrid of planar radiography and CT"
+    },
+    "options": [
+      "Hybrid of planar radiography and CT",
+      "A 2D projection of the tissues lying between the X-ray source and the detector",
+      "consists of a detector plate and computed radiography (CR) reader digitizing the plate",
+      "reconstruction of an image from a series of projections, typically performed by filtered backprojection"
+    ]
+  },
+  {
+    "id": "xray-024",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-tomosynthesis",
+    "prompt": "Hybrid of planar radiography and CT",
+    "answer": "Digital X-ray Tomosynthesis",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 19,
+      "quote": "Digital X-ray Tomosynthesis • Hybrid of planar radiography and CT"
+    }
+  },
+  {
+    "id": "xray-025",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-inverse-radon",
+    "prompt": "Which slide definition matches “Inverse Radon Transform”?",
+    "answer": "reconstruction of an image from a series of projections, typically performed by filtered backprojection",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 13,
+      "quote": "Inverse Radon Transform is reconstruction of an image from a series of projections, typically performed by filtered backprojection"
+    },
+    "options": [
+      "reconstruction of an image from a series of projections, typically performed by filtered backprojection",
+      "consists of a detector plate and computed radiography (CR) reader digitizing the plate",
+      "Hybrid of planar radiography and CT",
+      "Effective X-ray energy increases as passing through patients (greater attenuations at lower energy)"
+    ]
+  },
+  {
+    "id": "xray-026",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-inverse-radon",
+    "prompt": "reconstruction of an image from a series of projections, typically performed by filtered backprojection",
+    "answer": "Inverse Radon Transform",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 13,
+      "quote": "Inverse Radon Transform is reconstruction of an image from a series of projections, typically performed by filtered backprojection"
+    }
+  },
+  {
+    "id": "xray-027",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-beam-hardening",
+    "prompt": "Which slide definition matches “Beam Hardening”?",
+    "answer": "Effective X-ray energy increases as passing through patients (greater attenuations at lower energy)",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 17,
+      "quote": "Beam Hardening - Effective X-ray energy increases as passing through patients (greater attenuations at lower energy)"
+    },
+    "options": [
+      "Effective X-ray energy increases as passing through patients (greater attenuations at lower energy)",
+      "Higher X-ray beam intensities in the cathode side",
+      "Differential attenuation between bone and soft tissue",
+      "X-rays being deflected from its original path"
+    ]
+  },
+  {
+    "id": "xray-028",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-beam-hardening",
+    "prompt": "Effective X-ray energy increases as passing through patients (greater attenuations at lower energy)",
+    "answer": "Beam Hardening",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 17,
+      "quote": "Beam Hardening - Effective X-ray energy increases as passing through patients (greater attenuations at lower energy)"
+    }
+  },
+  {
+    "id": "xray-029",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-deterministic-effects",
+    "prompt": "Which slide definition matches “Deterministic effects”?",
+    "answer": "Direct cellular damage leading to a loss in tissue function.",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 20,
+      "quote": "Deterministic effects - Direct cellular damage leading to a loss in tissue function."
+    },
+    "options": [
+      "Direct cellular damage leading to a loss in tissue function.",
+      "Genetic mutations caused by chromosomal damage that can cause cancer",
+      "radiation energy (E) per kg of tissue.",
+      "chemical compounds that are introduced into the body in order to increase x-ray absorption within the anatomical regions"
+    ]
+  },
+  {
+    "id": "xray-030",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-deterministic-effects",
+    "prompt": "Direct cellular damage leading to a loss in tissue function.",
+    "answer": "Deterministic effects",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 20,
+      "quote": "Deterministic effects - Direct cellular damage leading to a loss in tissue function."
+    }
+  },
+  {
+    "id": "xray-031",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-stochastic-effects",
+    "prompt": "Which slide definition matches “Stochastic effects”?",
+    "answer": "Genetic mutations caused by chromosomal damage that can cause cancer",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 20,
+      "quote": "Stochastic effects - Genetic mutations caused by chromosomal damage that can cause cancer"
+    },
+    "options": [
+      "Genetic mutations caused by chromosomal damage that can cause cancer",
+      "Direct cellular damage leading to a loss in tissue function.",
+      "radiation energy (E) per kg of tissue.",
+      "chemical compounds that are introduced into the body in order to increase x-ray absorption within the anatomical regions"
+    ]
+  },
+  {
+    "id": "xray-032",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-stochastic-effects",
+    "prompt": "Genetic mutations caused by chromosomal damage that can cause cancer",
+    "answer": "Stochastic effects",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 20,
+      "quote": "Stochastic effects - Genetic mutations caused by chromosomal damage that can cause cancer"
+    }
+  },
+  {
+    "id": "xray-033",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-absorbed-dose",
+    "prompt": "Which slide definition matches “Absorbed dose (D)”?",
+    "answer": "radiation energy (E) per kg of tissue.",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 21,
+      "quote": "Absorbed dose (D) = radiation energy (E) per kg of tissue."
+    },
+    "options": [
+      "radiation energy (E) per kg of tissue.",
+      "Direct cellular damage leading to a loss in tissue function.",
+      "Genetic mutations caused by chromosomal damage that can cause cancer",
+      "thickness reducing X-ray by half"
+    ]
+  },
+  {
+    "id": "xray-034",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-absorbed-dose",
+    "prompt": "radiation energy (E) per kg of tissue.",
+    "answer": "Absorbed dose (D)",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 21,
+      "quote": "Absorbed dose (D) = radiation energy (E) per kg of tissue."
+    },
+    "aliases": [
+      "Absorbed dose"
+    ]
+  },
+  {
+    "id": "xray-035",
+    "topic": "xray",
+    "type": "definition",
+    "conceptId": "xray-indirect-conversion",
+    "prompt": "Which slide definition matches “Indirect conversion”?",
+    "answer": "X-ray energy being converted into light by a CsI:TI scintillator",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 5,
+      "quote": "Indirect conversion : X-ray energy being converted into light by a CsI:TI scintillator"
+    },
+    "options": [
+      "X-ray energy being converted into light by a CsI:TI scintillator",
+      "Direct absorption of X-ray photons to produce an electrical signal (no conversion to light)",
+      "Interaction between an incident X-ray and a loosely bound electron in an outer shell of an atom in tissue",
+      "incident X-ray is completely absorbed and does not reach the detector"
+    ]
+  },
+  {
+    "id": "xray-036",
+    "topic": "xray",
+    "type": "term",
+    "conceptId": "xray-indirect-conversion",
+    "prompt": "X-ray energy being converted into light by a CsI:TI scintillator",
+    "answer": "Indirect conversion",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 5,
+      "quote": "Indirect conversion : X-ray energy being converted into light by a CsI:TI scintillator"
+    }
+  },
+  {
+    "id": "xray-037",
+    "topic": "xray",
+    "type": "order",
+    "conceptId": "xray-characteristic-radiation",
+    "prompt": "Put the characteristic-radiation process in the slide’s order.",
+    "answer": [
+      "Collision of an electron with a K-shell electron in anode",
+      "K-shell electron ejection",
+      "filling of the hole by an electron from an outer (L or M) shell."
+    ],
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 10,
+      "quote": "Collision of an electron with a K-shell electron in anode  K-shell electron ejection  filling of the hole by an electron from an outer (L or M) shell."
+    }
+  },
+  {
+    "id": "xray-038",
+    "topic": "xray",
+    "type": "order",
+    "conceptId": "xray-photoelectric-attenuation",
+    "prompt": "Put the photoelectric-attenuation events in the slide’s order.",
+    "answer": [
+      "X-ray energy is absorbed by tissue",
+      "K- or L- shell electron is emitted",
+      "an electron from an higher energy level fills the “hole” with the emission of a characteristic X-ray (a few keV of energy, also absorbed by tissue)",
+      "incident X-ray is completely absorbed and does not reach the detector"
+    ],
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 12,
+      "quote": "X-ray energy is absorbed by tissue  K- or L- shell electron is emitted  an electron from an higher energy level fills the “hole” with the emission of a characteristic X-ray (a few keV of energy, also absorbed by tissue)  incident X-ray is completely absorbed and does not reach the detector"
+    }
+  },
+  {
+    "id": "xray-039",
+    "topic": "xray",
+    "type": "order",
+    "conceptId": "xray-detector-conversion-process",
+    "prompt": "Put the digital-detector energy conversions in the slide’s order.",
+    "answer": [
+      "A digital detector converting the X-ray energy into light",
+      "the light into a voltage using photodiodes",
+      "the voltage is digitized using analogue-to-digital converter"
+    ],
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 18,
+      "quote": "A digital detector converting the X-ray energy into light; the light into a voltage using photodiodes; the voltage is digitized using analogue-to-digital converter"
+    }
+  },
+  {
+    "id": "xray-040",
+    "topic": "xray",
+    "type": "order",
+    "conceptId": "xray-cr-acquisition-process",
+    "prompt": "Put the computed-radiography acquisition and reuse process in the slide’s order.",
+    "answer": [
+      "X-ray striking the detector",
+      "electrons being released and trapped in phosphor layer",
+      "the cassette being fed into and read by the CR reader",
+      "the plate being bleached to be reused."
+    ],
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 3,
+      "quote": "X-ray striking the detector  electrons being released and trapped in phosphor layer  the cassette being fed into and read by the CR reader  the plate being bleached to be reused."
+    }
+  },
+  {
+    "id": "xray-041",
+    "topic": "xray",
+    "type": "order",
+    "conceptId": "xray-cr-reader-process",
+    "prompt": "Put the CR-reader signal-conversion events in the slide’s order.",
+    "answer": [
+      "Laser returns the trapped electrons to the ground state, which emit blue light.",
+      "Photodiode converts the light into a voltage.",
+      "The voltage is amplified, filtered, and digitized."
+    ],
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 4,
+      "quote": "Laser returns the trapped electrons to the ground state, which emit blue light.  Photodiode converts the light into a voltage. The voltage is amplified, filtered, and digitized."
+    }
+  },
+  {
+    "id": "xray-042",
+    "topic": "xray",
+    "type": "order",
+    "conceptId": "xray-dsa-process",
+    "prompt": "Put digital subtraction angiography in the slide’s acquisition order.",
+    "answer": [
+      "Acquisition of a regular image",
+      "Injection of a bolus of iodinated contrast agent into the bloodstream",
+      "Acquisition of a second image",
+      "Subtraction between the two digital images"
+    ],
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 16,
+      "quote": "Acquisition of a regular image • Injection of a bolus of iodinated contrast agent into the bloodstream • Acquisition of a second image • Subtraction between the two digital images"
+    }
+  },
+  {
+    "id": "xray-043",
+    "topic": "xray",
+    "type": "order",
+    "conceptId": "xray-fan-beam-reconstruction",
+    "prompt": "Put the fan-beam reconstruction operations in the slide’s order.",
+    "answer": [
+      "Sorting the acquired data from different projections into a set of ‘synthetic projections’, as if it were parallel to the detector",
+      "Using filtered backprojection algorithm to reconstruct the image"
+    ],
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 15,
+      "quote": "Sorting the acquired data from different projections into a set of ‘synthetic projections’, as if it were parallel to the detector - Using filtered backprojection algorithm to reconstruct the image"
+    }
+  },
+  {
+    "id": "xray-044",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-xray-imaging-basis",
+    "prompt": "What is the basis of X-ray planar radiography and CT?",
+    "answer": "Differential absorption of X-rays by various tissues",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 2,
+      "quote": "Differential absorption of X-rays by various tissues"
+    },
+    "options": [
+      "Differential absorption of X-rays by various tissues",
+      "X-ray is deflected from its original path by an angle",
+      "Linear interpolation to find an estimate of the projection",
+      "Genetic mutations caused by chromosomal damage that can cause cancer"
+    ]
+  },
+  {
+    "id": "xray-045",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-xray-source",
+    "prompt": "What generates the X-rays in the X-ray tube?",
+    "answer": "Beam of high energy electrons striking the surface of a metal target",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 5,
+      "quote": "Beam of high energy electrons striking the surface of a metal target"
+    },
+    "options": [
+      "Beam of high energy electrons striking the surface of a metal target",
+      "Photodiode converts the light into a voltage.",
+      "Genetic mutations caused by chromosomal damage that can cause cancer",
+      "Linear interpolation to find an estimate of the projection"
+    ]
+  },
+  {
+    "id": "xray-046",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-focusing-cup",
+    "prompt": "What is the purpose of the negatively charged focusing cup?",
+    "answer": "to produce a narrow electron beam.",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 6,
+      "quote": "Negatively charged focusing cup to produce a narrow electron beam."
+    },
+    "options": [
+      "to produce a narrow electron beam.",
+      "reduce the patient dose and Compton scattered X-ray",
+      "reduce further the contributions of scattered X-rays to the image",
+      "increase x-ray absorption within the anatomical regions"
+    ]
+  },
+  {
+    "id": "xray-047",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-operator-controls",
+    "prompt": "Which is one of the three X-ray imaging parameters controlled by the operator?",
+    "answer": "accelerating voltage (kVp)",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 8,
+      "quote": "Three X-ray imaging parameters for the operator to control - accelerating voltage (kVp)"
+    },
+    "options": [
+      "accelerating voltage (kVp)",
+      "Bevel angle",
+      "grid ratio",
+      "tissue density"
+    ]
+  },
+  {
+    "id": "xray-048",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-collimator-position",
+    "prompt": "Where are the collimator sheets of lead placed?",
+    "answer": "between the X-ray source and the patient",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 19,
+      "quote": "Sheets of lead, called a collimator or a beam-restrictor, are placed between the X-ray source and the patient"
+    },
+    "options": [
+      "between the X-ray source and the patient",
+      "between the patient and the X-ray detector",
+      "at the junction of photodiodes",
+      "on a glass substrate"
+    ]
+  },
+  {
+    "id": "xray-049",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-grid-position",
+    "prompt": "Where is an anti-scatter grid placed to reduce Compton scattering effects?",
+    "answer": "between the patient and the X-ray detector",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 20,
+      "quote": "To reduce Compton scattering effects, an anti-scatter grid is placed between the patient and the X-ray detector"
+    },
+    "options": [
+      "between the patient and the X-ray detector",
+      "between the X-ray source and the patient",
+      "at the junction of photodiodes",
+      "on a glass substrate"
+    ]
+  },
+  {
+    "id": "xray-050",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-grid-dose-tradeoff",
+    "prompt": "What drawback of anti-scatter grids is stated on the slide?",
+    "answer": "Anti-scatter grids also stop the primary X-ray beams",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 21,
+      "quote": "Anti-scatter grids also stop the primary X-ray beams  increasing the overall patient dose."
+    },
+    "options": [
+      "Anti-scatter grids also stop the primary X-ray beams",
+      "No separate reader",
+      "No linear scan",
+      "Almost no signal from scattering"
+    ]
+  },
+  {
+    "id": "xray-051",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-compensation-filters",
+    "prompt": "Why does the torso need compensation filters?",
+    "answer": "The torso attenuates more x-rays in the middle than at its edges, simply because it is thicker in the middle.",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 22,
+      "quote": "The torso attenuates more x-rays in the middle than at its edges, simply because it is thicker in the middle."
+    },
+    "options": [
+      "The torso attenuates more x-rays in the middle than at its edges, simply because it is thicker in the middle.",
+      "X-ray source and detectors are rotated.",
+      "Almost no signal from scattering",
+      "A full set of projection data can be acquired in about 50msec."
+    ]
+  },
+  {
+    "id": "xray-052",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-dominant-interactions",
+    "prompt": "Which statement gives the low-energy versus high-energy dominance of the two interactions?",
+    "answer": "Photoelectric and Compton scattering effects are respectively dominant at low and high energy states.",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 17,
+      "quote": "Photoelectric and Compton scattering effects are respectively dominant at low and high energy states."
+    },
+    "options": [
+      "Photoelectric and Compton scattering effects are respectively dominant at low and high energy states.",
+      "High and low absorption of X-rays by bone and soft tissues, respectively",
+      "Cesium and iodine (CsI) have high attenuation coefficients.",
+      "Compton scattered X-rays provides background signal reducing the image contrast"
+    ]
+  },
+  {
+    "id": "xray-053",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-compton-energy-transfer",
+    "prompt": "What happens to energy during Compton scattering according to the slide?",
+    "answer": "Small fraction of energy is transferred to loosely-bound electron",
+    "source": {
+      "file": "Week04_XrayCT1_260927_220811.pdf",
+      "page": 14,
+      "quote": "Small fraction of energy is transferred to loosely-bound electron"
+    },
+    "options": [
+      "Small fraction of energy is transferred to loosely-bound electron",
+      "X-ray energy being converted into light by a CsI:TI scintillator",
+      "incident X-ray is completely absorbed and does not reach the detector",
+      "The light being converted into a voltage using 2D array of photodiodes"
+    ]
+  },
+  {
+    "id": "xray-054",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-snr-dose",
+    "prompt": "When SNR is doubled, what radiation-dose cost is given on the slide?",
+    "answer": "4 times the radiation dose",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 9,
+      "quote": "Twice the SNR  4 times of N  4 times the radiation dose"
+    },
+    "options": [
+      "4 times the radiation dose",
+      "Radiation dose as low as ~1/1000.of that for serial image acquisition",
+      "High radiation dose above a certain threshold level",
+      "50 mSv"
+    ]
+  },
+  {
+    "id": "xray-055",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-snr-current-time",
+    "prompt": "SNR is proportional to what function of tube current and exposure time?",
+    "answer": "square root of product of the two factors",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 10,
+      "quote": "The tube current and exposure time : SNR  square root of product of the two factors"
+    },
+    "options": [
+      "square root of product of the two factors",
+      "number of angles acquired over 360 degrees",
+      "number of incident X-rays",
+      "linear attenuation coefficient of water"
+    ]
+  },
+  {
+    "id": "xray-056",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-snr-voltage",
+    "prompt": "Which statement describes the effect of tube kVp on SNR?",
+    "answer": "the higher kVp the greater the tissue penetration of the higher energy X-rays, so the higher SNR (nonlinear effects)",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 10,
+      "quote": "the higher kVp the greater the tissue penetration of the higher energy X-rays, so the higher SNR (nonlinear effects)"
+    },
+    "options": [
+      "the higher kVp the greater the tissue penetration of the higher energy X-rays, so the higher SNR (nonlinear effects)",
+      "a large grid ratio attenuates a greater degree of Compton scattered X-rays, reduces SNR",
+      "Compton scattered radiation reaching detector increases linearly with FOV",
+      "the thicker the tissue, the greater the Compton scattered X-rays"
+    ]
+  },
+  {
+    "id": "xray-057",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-snr-tissue-thickness",
+    "prompt": "Which statement describes how patient tissue thickness affects SNR?",
+    "answer": "the greater the tissue thickness, the higher the X-ray attenuation due to bone, the lower the SNR",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 10,
+      "quote": "the greater the tissue thickness, the higher the X-ray attenuation due to bone, the lower the SNR"
+    },
+    "options": [
+      "the greater the tissue thickness, the higher the X-ray attenuation due to bone, the lower the SNR",
+      "the higher kVp the greater the tissue penetration of the higher energy X-rays, so the higher SNR (nonlinear effects)",
+      "Compton scattered radiation reaching detector increases linearly with FOV",
+      "DQE should be always less than 1."
+    ]
+  },
+  {
+    "id": "xray-058",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-snr-grid-ratio",
+    "prompt": "Which statement describes the effect of a large anti-scatter grid ratio on SNR?",
+    "answer": "a large grid ratio attenuates a greater degree of Compton scattered X-rays, reduces SNR",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 11,
+      "quote": "a large grid ratio attenuates a greater degree of Compton scattered X-rays, reduces SNR"
+    },
+    "options": [
+      "a large grid ratio attenuates a greater degree of Compton scattered X-rays, reduces SNR",
+      "Compton scattered radiation reaching detector increases linearly with FOV",
+      "the higher kVp the greater the tissue penetration of the higher energy X-rays, so the higher SNR (nonlinear effects)",
+      "the thicker the tissue, the greater the Compton scattered X-rays"
+    ]
+  },
+  {
+    "id": "xray-059",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-dqe-bound",
+    "prompt": "What constraint does the slide state for detector quantum efficiency?",
+    "answer": "DQE should be always less than 1.",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 11,
+      "quote": "DQE should be always less than 1."
+    },
+    "options": [
+      "DQE should be always less than 1.",
+      "The higher the dose the stronger the effects",
+      "High energy X-rays increases Compton scattering",
+      "The overall MTF is convolution of individual components."
+    ]
+  },
+  {
+    "id": "xray-060",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-cnr-fov",
+    "prompt": "How does Compton scattered radiation reaching the detector change with field of view?",
+    "answer": "Compton scattered radiation reaching detector increases linearly with FOV",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 13,
+      "quote": "Compton scattered radiation reaching detector increases linearly with FOV"
+    },
+    "options": [
+      "Compton scattered radiation reaching detector increases linearly with FOV",
+      "a large grid ratio attenuates a greater degree of Compton scattered X-rays, reduces SNR",
+      "the greater the tissue thickness, the higher the X-ray attenuation due to bone, the lower the SNR",
+      "DQE should be always less than 1."
+    ]
+  },
+  {
+    "id": "xray-061",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-needle-crystals",
+    "prompt": "What do the CsI:TI “needle crystals” do in an indirect-conversion DR detector?",
+    "answer": "channel light effectively, preventing it from spreading and blurring.",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 6,
+      "quote": "channel light effectively, preventing it from spreading and blurring."
+    },
+    "options": [
+      "channel light effectively, preventing it from spreading and blurring.",
+      "reduce the patient dose and Compton scattered X-ray",
+      "reduce further the contributions of scattered X-rays to the image",
+      "increase x-ray absorption within the anatomical regions"
+    ]
+  },
+  {
+    "id": "xray-062",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-contrast-elements",
+    "prompt": "Which pair of elements is used for the contrast agents discussed in the lecture?",
+    "answer": "Iodine (Z=53) and barium (Z=56)",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 14,
+      "quote": "Iodine (Z=53) and barium (Z=56)"
+    },
+    "options": [
+      "Iodine (Z=53) and barium (Z=56)",
+      "Cesium and iodine (CsI)",
+      "Parallel strips of lead foil with aluminium as a spacer",
+      "Materials such as amorphous selenium"
+    ]
+  },
+  {
+    "id": "xray-063",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-barium-use",
+    "prompt": "For which region is barium contrast used exclusively?",
+    "answer": "Exclusively to enhance contrast for gastrointestinal (GI) tract",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 15,
+      "quote": "Exclusively to enhance contrast for gastrointestinal (GI) tract"
+    },
+    "options": [
+      "Exclusively to enhance contrast for gastrointestinal (GI) tract",
+      "Enhance contrast for blood vessels, heart chambers, tumors, infections, kidney function, etc",
+      "Detection of lung nodules and cancers",
+      "Internal bleeding, tissue edema, skull fracture"
+    ]
+  },
+  {
+    "id": "xray-064",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-mammography-target",
+    "prompt": "What is digital mammography used to detect?",
+    "answer": "small tumors or micro-calcifications in the breast.",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 17,
+      "quote": "Used to detect small tumors or micro-calcifications in the breast."
+    },
+    "options": [
+      "small tumors or micro-calcifications in the breast.",
+      "Internal bleeding, tissue edema, skull fracture",
+      "lung nodules and cancers",
+      "stenoses and clotting of arteries and veins"
+    ]
+  },
+  {
+    "id": "xray-065",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-mammography-quality",
+    "prompt": "Which image-quality requirement is stated for detecting small lesions in digital mammography?",
+    "answer": "High spatial resolution and CNR are necessary to detect the small lesions (typically < 1mm)",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 17,
+      "quote": "High spatial resolution and CNR are necessary to detect the small lesions (typically < 1mm)"
+    },
+    "options": [
+      "High spatial resolution and CNR are necessary to detect the small lesions (typically < 1mm)",
+      "DQE should be always less than 1.",
+      "High energy X-rays increases Compton scattering",
+      "The overall MTF is convolution of individual components."
+    ]
+  },
+  {
+    "id": "xray-066",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-direct-absorption-efficiency",
+    "prompt": "Which limitation of direct-conversion DR detection is stated on the slide?",
+    "answer": "X-ray absorption is not as efficient as CsI:TI",
+    "source": {
+      "file": "Week05_XrayCT2_260929_091950.pdf",
+      "page": 7,
+      "quote": "X-ray absorption is not as efficient as CsI:TI"
+    },
+    "options": [
+      "X-ray absorption is not as efficient as CsI:TI",
+      "Almost no signal from scattering",
+      "No separate reader",
+      "High spatial resolution and high acquisition speed"
+    ]
+  },
+  {
+    "id": "xray-067",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-ct-first-generation",
+    "prompt": "Which detector arrangement is listed for first-generation CT?",
+    "answer": "A single detector",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 3,
+      "quote": "A single detector"
+    },
+    "options": [
+      "A single detector",
+      "A larger ring of stationary detectors",
+      "Multiple parallel rows of detectors.",
+      "An array with a large number of detectors covering the whole image region with the source held in a single position"
+    ]
+  },
+  {
+    "id": "xray-068",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-ct-second-generation",
+    "prompt": "Which detector arrangement is listed for second-generation CT?",
+    "answer": "A detector array arranged along a line or a circle",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 4,
+      "quote": "A detector array arranged along a line or a circle"
+    },
+    "options": [
+      "A detector array arranged along a line or a circle",
+      "A single detector",
+      "Multiple parallel rows of detectors.",
+      "A larger ring of stationary detectors"
+    ]
+  },
+  {
+    "id": "xray-069",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-ct-third-generation",
+    "prompt": "What scan motion is listed for third-generation CT?",
+    "answer": "Rotation of the source and the detector",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 5,
+      "quote": "Rotation of the source and the detector"
+    },
+    "options": [
+      "Rotation of the source and the detector",
+      "Linear scan and then rotation of the source and the detector",
+      "A stationary ring of detectors.",
+      "A single rotating source with no collimation"
+    ]
+  },
+  {
+    "id": "xray-070",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-ct-fourth-generation",
+    "prompt": "Which detector arrangement is listed for fourth-generation CT?",
+    "answer": "A larger ring of stationary detectors",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 6,
+      "quote": "A larger ring of stationary detectors"
+    },
+    "options": [
+      "A larger ring of stationary detectors",
+      "A single detector",
+      "A detector array arranged along a line or a circle",
+      "Multiple parallel rows of detectors."
+    ]
+  },
+  {
+    "id": "xray-071",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-ct-fifth-generation",
+    "prompt": "What is fifth-generation CT also known as?",
+    "answer": "electron beam computed tomography(EBCT)",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 7,
+      "quote": "Also known as electron beam computed tomography(EBCT)"
+    },
+    "options": [
+      "electron beam computed tomography(EBCT)",
+      "Helical CT",
+      "Multi-slice CT scanners",
+      "Digital X-ray Tomosynthesis"
+    ]
+  },
+  {
+    "id": "xray-072",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-ct-sixth-generation",
+    "prompt": "What is the name given to sixth-generation CT on the slide?",
+    "answer": "Helical CT",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 8,
+      "quote": "Sixth Generation CT • Helical CT"
+    },
+    "options": [
+      "Helical CT",
+      "electron beam computed tomography(EBCT)",
+      "Multi-slice CT scanners",
+      "Digital X-ray Tomosynthesis"
+    ]
+  },
+  {
+    "id": "xray-073",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-ct-seventh-generation",
+    "prompt": "What is the name given to seventh-generation CT on the slide?",
+    "answer": "Multi-slice CT scanners",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 10,
+      "quote": "Seventh Generation CT • Multi-slice CT scanners"
+    },
+    "options": [
+      "Multi-slice CT scanners",
+      "Helical CT",
+      "electron beam computed tomography(EBCT)",
+      "Digital X-ray Tomosynthesis"
+    ]
+  },
+  {
+    "id": "xray-074",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-ct-units",
+    "prompt": "In what units are CT numbers represented?",
+    "answer": "Hounsfield units (HU)",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 14,
+      "quote": "CT numbers are represented in Hounsfield units (HU)"
+    },
+    "options": [
+      "Hounsfield units (HU)",
+      "grays (Gy)",
+      "sieverts (Sv)",
+      "millesieverts (mSv)"
+    ]
+  },
+  {
+    "id": "xray-075",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-dual-source-benefit",
+    "prompt": "What quantitative change in temporal resolution is given for dual-source CT?",
+    "answer": "temporal resolution increases by a factor of 2",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 18,
+      "quote": "Dual-source CT - Adding a second X-ray tube/detector into the scanner - Reducing rotation angle  temporal resolution increases by a factor of 2"
+    },
+    "options": [
+      "temporal resolution increases by a factor of 2",
+      "Fast 3D imaging",
+      "Dramatic decrease in scan time",
+      "Higher detection efficiency than 3G CT"
+    ]
+  },
+  {
+    "id": "xray-076",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-dual-energy-example",
+    "prompt": "Which clinical example is given for dual-energy CT?",
+    "answer": "distinguish bone from contrast agent (e.g. differentiate microcalcifications)",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 18,
+      "quote": "Dual-energy CT - Two different sources having two different energy levels. - Typically kVp of 140 keV and 80 keV. - Clinical example : distinguish bone from contrast agent (e.g. differentiate microcalcifications)"
+    },
+    "options": [
+      "distinguish bone from contrast agent (e.g. differentiate microcalcifications)",
+      "Chronic and acute head and brain scans",
+      "Detection of lung nodules and cancers",
+      "Exclusively to enhance contrast for gastrointestinal (GI) tract"
+    ]
+  },
+  {
+    "id": "xray-077",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-detector-calibration",
+    "prompt": "How are differences in individual detector and channel sensitivities corrected?",
+    "answer": "correction with a calibration scan for a phantom with uniform attenuation coefficient.",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 17,
+      "quote": "Differences in sensitivities of individual detectors and channels : correction with a calibration scan for a phantom with uniform attenuation coefficient."
+    },
+    "options": [
+      "correction with a calibration scan for a phantom with uniform attenuation coefficient.",
+      "Filtering or correction algorithm based on distance of X-ray beams to travel in the tissue.",
+      "Using filtered backprojection algorithm to reconstruct the image",
+      "Linear interpolation to find an estimate of the projection"
+    ]
+  },
+  {
+    "id": "xray-078",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-deterministic-threshold",
+    "prompt": "Which statement describes the radiation-dose threshold for deterministic effects?",
+    "answer": "High radiation dose above a certain threshold level",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 20,
+      "quote": "Deterministic effects - Direct cellular damage leading to a loss in tissue function. - High radiation dose above a certain threshold level"
+    },
+    "options": [
+      "High radiation dose above a certain threshold level",
+      "Can occur at a low radiation dose (no threshold level)",
+      "Low radiation dose is important to avoid tissue damage.",
+      "Radiation dose as low as ~1/1000.of that for serial image acquisition"
+    ]
+  },
+  {
+    "id": "xray-079",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-stochastic-threshold",
+    "prompt": "Which statement describes the radiation-dose threshold for stochastic effects?",
+    "answer": "Can occur at a low radiation dose (no threshold level)",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 20,
+      "quote": "Stochastic effects - Genetic mutations caused by chromosomal damage that can cause cancer - The higher the dose the stronger the effects - Can occur at a low radiation dose (no threshold level)"
+    },
+    "options": [
+      "Can occur at a low radiation dose (no threshold level)",
+      "High radiation dose above a certain threshold level",
+      "Low radiation dose is important to avoid tissue damage.",
+      "Radiation dose as low as ~1/1000.of that for serial image acquisition"
+    ]
+  },
+  {
+    "id": "xray-080",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-absorbed-dose-unit",
+    "prompt": "Which unit is specified for absorbed dose D?",
+    "answer": "grays (Gy) = 1 Joule / kg",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 21,
+      "quote": "Unit of D : grays (Gy) = 1 Joule / kg"
+    },
+    "options": [
+      "grays (Gy) = 1 Joule / kg",
+      "Hounsfield units (HU)",
+      "sieverts (Sv)",
+      "millesieverts (mSv)"
+    ]
+  },
+  {
+    "id": "xray-081",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-dose-unit-convention",
+    "prompt": "Which unit is conventionally used mostly for stochastic effects?",
+    "answer": "sievert",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 21,
+      "quote": "sieverts (Sv) or millesieverts (mSv) • Conventionally “sievert” is used mostly for stochastic effects"
+    },
+    "options": [
+      "sievert",
+      "grays",
+      "Hounsfield units",
+      "Joule"
+    ]
+  },
+  {
+    "id": "xray-082",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-helical-motion",
+    "prompt": "What happens to the patient table during helical CT?",
+    "answer": "The patient table sets in motion so that the patient slides through the source-detector plane, while the tube is rotating and acquiring projection data.",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 8,
+      "quote": "The patient table sets in motion so that the patient slides through the source-detector plane, while the tube is rotating and acquiring projection data."
+    },
+    "options": [
+      "The patient table sets in motion so that the patient slides through the source-detector plane, while the tube is rotating and acquiring projection data.",
+      "Linear scan and then rotation of the source and the detector",
+      "Rotation of the source and the detector",
+      "A stationary ring of detectors."
+    ]
+  },
+  {
+    "id": "xray-083",
+    "topic": "xray",
+    "type": "choice",
+    "conceptId": "xray-beam-hardening",
+    "prompt": "What apparent image effect is stated for beam hardening?",
+    "answer": "Apparent decrease in CT number in the center of the body",
+    "source": {
+      "file": "Week06_XrayCT3_261006_092454.pdf",
+      "page": 17,
+      "quote": "Beam Hardening - Effective X-ray energy increases as passing through patients (greater attenuations at lower energy)  Apparent decrease in CT number in the center of the body"
+    },
+    "options": [
+      "Apparent decrease in CT number in the center of the body",
+      "High spatial resolution and high acquisition speed",
+      "High and low absorption of X-rays by bone and soft tissues, respectively",
+      "High energy X-rays increases Compton scattering"
+    ]
+  }
+]

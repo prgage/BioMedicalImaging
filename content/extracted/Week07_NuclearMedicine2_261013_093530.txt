@@ -1,0 +1,294 @@
+=== PDF PAGE 1 ===
+BiS 452
+     Biomedical Imaging
+         Fall 2026
+            Week 7
+       Nuclear Medicine 2
+          Sung-Hong Park, PhD
+Dept. of Bio and Brain Engineering, KAIST
+
+                                            1
+
+=== PDF PAGE 2 ===
+Gamma Camera
+
+
+
+
+• Collimator, Scintillation Crystal, and Photomultiplier Tubes,
+  Pulse Height Analyzer, Anger Position Network, …                2
+
+=== PDF PAGE 3 ===
+Collimator (1)
+• Similar to anti-scatter grid in X-ray imaging
+• -rays from any direction of body  Higher degree
+  of collimation is needed in nuclear medicine
+• High attenuation of -rays within the body
+• High proportion of -rays not being detected
+  (>99.9%)
+• Basic 6 Designs : Parallel hole, slanthole, converging,
+  diverging, fan-beam, and pinhole.
+• Different shapes provide different effects on SNR,
+  CNR, and spatial resolution
+                                                            3
+
+=== PDF PAGE 4 ===
+Collimator (2)
+•       Parallel hole collimator
+
+
+
+
+    -     Surface produce higher spatial resolution
+          than center
+    -     Increasing spatial resolution : increasing L,
+                                                                              pinhole
+          decreasing d, gamma camera closer to the
+          patient.
+•       Slant-hole collimator : tilting angle. breast, cardiac imaging
+•       Converging collimator : focused toward body. Spatial resolution 
+•       Diverging collimator : inverse of converging type. FOV  (e.g. Whole body imaging)
+•       Fan-beam collimator : converging + parallel (head-foot), brain and heart.
+•       Pinhole collimator : very small objects such as thyroid and parathyroid 4
+
+=== PDF PAGE 5 ===
+Scintillation Crystal
+• -rays not absorbed in the body are detected in the scintillation
+  crystal and then converted into light.
+• The detector is a large single crystal of thallium-activated
+  sodium iodide (NaI(Tl)) with 40-50 cm diameter
+• -rays lose energy through photoelectric and Compton
+  interactions
+   population of excited electronic states
+   de-excitation ~230 nanoseconds later with emission of
+    photons with wavelength 415 nm and energy of ~4 eV (blue
+    light)
+   The amount of light is proportional to energy of -rays.
+• The thickness of scintillation crystal (~1cm) involves the tradeoff
+  between the spatial resolution and sensitivity (i.e., SNR). How?
+                                                                   5
+
+=== PDF PAGE 6 ===
+Photomultiplier Tube (PMT) (1)
+• Every -ray hitting the scintillator generates a few
+   thousand photons with low energy (order of 1 eV)
+
+• Photomultiplier tube (PMT) amplifies and converts
+   the weak light signals into electrical signals.
+
+• Each PMT has diameter of 23cm
+
+• PMTs are hexagonally-close-packed.
+
+
+                                                         6
+
+=== PDF PAGE 7 ===
+Photomultiplier Tube (PMT) (2)
+•   Things happening in each PMT
+     Photons from scintillation crystal
+     Photoelectric interaction in a photocathode in PMT
+     Free electrons are generated and accelerated to a metal
+      plate called dynode at 300V (1st stage amplification)
+     Several secondary electrons
+      per incident electron
+     Repetition of amplification
+      10 times at 100V
+     105106 electrons per
+      incident electron
+     Amplified current at output
+                                                                7
+
+=== PDF PAGE 8 ===
+Anger Position Network (1)
+• A single scintillation event produces a flash of light  response
+  from many photomultiplier tubes.
+• The position (X,Y) of a scintillation event is encoded by the fact
+  that the amplitude of each tube’s response is inversely
+  proportional to its distance.
+• (0.0) : center of the crystal
+• k=1, …, K : indices for the photomultiplier tubes
+• (xk,yk) : positions of the photomultiplier tubes
+• ak : amplitudes of the tubes’ response to a scintillation event
+  can be viewed as samples of 2D distribution of light
+• Center of mass calculation to estimate (X,Y)
+
+                                                                   8
+
+=== PDF PAGE 9 ===
+Anger Position Network (2)
+• The total mass Z (the mass of the light distribution), which
+  is also proportional to the total light output (Z-pulse).
+
+
+
+• The center of mass (X,Y) are calculated as
+
+
+
+• Above (X,Y,Z) represent the “heart” of an Anger camera.
+• Represent the location of the scintillation event (X,Y) and
+  the total light output (Z).
+
+
+                                                                 9
+
+=== PDF PAGE 10 ===
+Anger Position Network (3)
+• Example : Consider an Anger camera with
+  3 x 3 photomultiplier tubes. The recorded
+  pulse heights of the tubes are 5, 10, 15, 10,
+  40, 30, 0, 5, 10 in the order of the tube
+  numbers.
+• (Q) What is the value of the Z-pulse?
+  What is the position of the event?
+
+
+
+
+                                                  10
+
+=== PDF PAGE 11 ===
+Pulse Height Analyzer and Gating Circuit
+• A Compton scattered photon within the patient can be also detected
+  in the detector through the collimator.  mis-interpretation of the
+  source location
+• Compton-scattered photons can be distinguished from those that
+  arrive directly through a pulse height analyzer.
+   analyzing the energy deposited in the crystal via the Z-pulse, whose
+  height is proportional to the total energy deposited in the crystal.
+• Gating circuit : adjusting “offset pulse height windows” for
+  better uniformity
+
+
+
+
+                                                                      11
+
+=== PDF PAGE 12 ===
+Acquisition Mode
+     • (a) list mode acquisition : continuous
+       recording of (X,Y,Z,t)  too much data
+     • (b) static frame mode acquisition : Finite
+       collection of discrete pixels  starting from
+       zero image and then incrementing the pixel
+       containing (X,Y) with each scintillation event
+     • (c) dynamic frame mode acquisition :
+       temporal succession of frame mode images.
+     • (d) multiple-gated acquisition :
+       Dynamic frame mode acquisition between
+       consecutive triggering signals (typically ECG).
+       Static frame mode acquisition (accumulation of
+       event counts) over the triggering signals.
+     • (e) whole body acquisition :
+       A series of static frame mode acquisitions in
+       space, covering the whole body            12
+
+=== PDF PAGE 13 ===
+Image Quality of Nuclear Medicine
+• High intrinsic contrast because of no background -ray
+  emission from the body.
+• Large proportion of -rays are scattered in the body.
+• Severe collimation is required.
+• Small number of recorded events compared to X-rays
+• SNR is much lower than X-rays
+• Significant depth-dependent broadening induced by
+  collimation
+• Low-pass filtering to compensate for SNR further degrades
+  the spatial resolution.
+                                                              13
+
+=== PDF PAGE 14 ===
+Imaging Quality (1) SNR
+•                   where N represents the total number of
+    detected -rays. ( the same as X-ray imaging)
+• Factors affecting SNR
+    - The amount of radiotracer administered,
+    - The time after administration at which imaging begins
+    - The amount of radiotracer accumulating in the organ of interest
+
+    - Total time of the scan
+    - Intrinsic sensitivity of gamma camera (collimator
+       efficiency, detector efficiency)
+    - Post-acquisition image filtering
+                                                                        14
+
+=== PDF PAGE 15 ===
+Imaging Quality (1) SNR (cont.)
+• Collimator sensitivity : the longer the collimator holes (Leff),
+  fewer gamma ray photons will reach the scintillator crystal.
+
+
+
+
+  No dependence on z : Large z means larger area to pass a
+hole, which compensates for inverse square low of intensity
+• Detector efficiency : The thicker the crystals, the higher the
+  sensitivity (more photons are detected), but the poorer the
+  spatial resolution due to complex interaction between the
+  crystal, the photomultiplier tubes, etc.
+    Scintillation detectors typically have 10-50% efficiency for
+electromagnetic radiation.                                        15
+
+=== PDF PAGE 16 ===
+Imaging Quality (2) Resolution
+• Combination of two major instrument components
+
+
+
+
+• Gamma camera : intrinsic spatial resolution of gamma camera
+  - Thickness of the scintillation crystal
+  - Intrinsic resolution of the Anger position encoder
+  - Typical Rgamma values lie in the range of 3mm5mm.
+• Collimator
+  - Collimator type, depth within the body of the organ
+
+                                                            16
+
+=== PDF PAGE 17 ===
+Imaging Quality (2) Resolution (cont.)
+
+• Collimator resolution
+
+
+
+   d: collimator hole diameter,
+   Leff : effective collimator hole length,
+    Collimator resolution gets worse with z but better with Leff.
+
+
+• Intrinsic resolution : error in estimation of (X,Y)  Compton
+  scattering in scintillation crystal, statistical fluctuation (noise)
+
+                                                                         17
+
+=== PDF PAGE 18 ===
+Clinical Applications of Planar
+                Scintigraphy (1)
+• Previous brain scans performed with planar scintigraphy
+  has largely replaced by PET, CT, and MRI, and
+  ventilation/perfusion scans for evaluating pulmonary
+  embolism by multi-detector CT.
+• Major clinical application of planar scintigraphy is whole body
+  bone scanning : 20% of all nuclear medicine scans.
+
+• Planar scintigraphy scans of thyroid (갑상선), gastrointestinal
+  (GI) tract, liver and kidney with contrast agents
+                                                                18
+
+=== PDF PAGE 19 ===
+Clinical Applications of Planar
+               Scintigraphy (2)
+• Whole body scanning using 99mTc
+  phosphonates (e.g. hydroxymethylene-
+  diphosphonate, HMDP, Osteoscan) for
+  detecting bone tumors and soft-tissue tumors
+  deforming and remodeling bone structure.
+
+• 23 hours after injection of the radiotracer.
+
+• Further localized scans are performed when
+  any suspected tumors are detected.
+
+• Signal voids in tumors (no delivery of tracers)   19

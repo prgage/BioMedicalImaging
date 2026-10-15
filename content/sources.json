@@ -1,0 +1,853 @@
+[
+  {
+    "id": "Week01_1_Introduction_261014_210018",
+    "file": "Week01_1_Introduction_261014_210018.pdf",
+    "pageCount": 23,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n      Biomedical Imaging\n          Fall 2026\n               Week 1\n1. Introduction to Biomedical Imaging\n               Systems\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "Syllabus (1)\n• Course Instructor : Sung-Hong Park, PhD\n  Dept. of Bio and Brain Engineering / KAIST\n  Room : 1002 in E16 Building,\n  Tel : 4312 (office), 4352 (lab.)\n  Email : sunghongpark@kaist.ac.kr\n\n• Teaching Assistants\n  HyeRyeong Choi (최혜령, Tel. 4352, hyeryeongchoi@kaist.ac.kr)\n  Youngeun Jeon (전영은, Tel. 4352, jeonye96@kaist.ac.kr)\n  Wooseung Kim (김우승, Tel. 4352, wooseung.kim@kaist.ac.kr)\n                                                          2"
+      },
+      {
+        "page": 3,
+        "text": "Syllabus (2)\n• Class hours : AM 9:00-10:15 on Tuesday and Thursday\n• Classroom : Room 205, Chung-Moon-Soul Building\n  (E16)\n• Credit : 3 (3:0:3)\n• Goals : The goal of this course is to help students\n  understand biomedical imaging systems including X-ray,\n  CT, SPECT, PET, Ultrasound, and MRI. The course covers\n  the physics underlying these imaging modalities,\n  fundamental theories for signals and systems, image\n  reconstruction algorithms such as fast Fourier\n  transform and filtered back projection, etc.\n                                                           3"
+      },
+      {
+        "page": 4,
+        "text": "Syllabus (3) Education 3.0\n• The course will be conducted in an Education 4.0\n  format, which emphasizes flipped learning and active\n  participation.\n• In the first week, conventional in-class lectures will\n  be provided.\n• From the second week onward, there will be no\n  conventional lectures. Students are expected to\n  watch pre-recorded video lectures in advance and\n  participate in in-class discussions.\n• Students must complete the video lectures before\n  the upcoming class on Tuesday (or Thursday) to\n  actively engage in the discussions.\n                                                           4"
+      },
+      {
+        "page": 5,
+        "text": "Syllabus (4) Education 3.0\n• Homework submission is not required. Instead, there will be a\n  short quiz based on the homework content during each\n  Thursday (or Tuesday) session.\n• Students may ask questions and discuss the lecture content\n  and homework problems with the instructor during the\n  Tuesday (or Thursday) class, in preparation for the quiz. Each\n  quiz will last about 10-20 minutes.\n• The schedule for Tuesday and Thursday classes may be\n  swapped, depending on circumstances such as holidays.\n• Students are encouraged to ask questions and engage in\n  discussions via the KLMS website. The instructor and TAs will\n  respond to the questions.\n• Please familiarize yourself with KLMS (http://edu3.kaist.ac.kr)5"
+      },
+      {
+        "page": 6,
+        "text": "Syllabus (5)\n• Grading : Quiz (Homework) 30%, mid-term exam\n  30%, final exam 30%, attendance and attitude 10%\n• Office hours : After the class hours or to be\n  determined by appointment\n• Textbook : Introduction to Medical Imaging: Physics,\n  Engineering, and Clinical Applications, Nadine Barrie\n  Smith and Andrew Webb, ISBN : 9780521190657\n   and lecture slides\n(References : Medical imaging signals and systems, Jerry L\nPrince and Jonathan M Links (international edition), ISBN-13 :\n978-0130653536)\n                                                                 6"
+      },
+      {
+        "page": 7,
+        "text": "Syllabus (6)\n• Contents\n- Introduction to biomedical imaging systems (0.5\n  week)\n- Signals and systems, image reconstruction (1.5\n  weeks)\n- Image quality (1 week)\n- X-ray and CT (3 weeks)\n- Planar Scintigraphy, SPECT, PET (2 weeks)\n- Ultrasound (2 weeks)\n- Basic MRI Physics (3 weeks)\n                                                    7"
+      },
+      {
+        "page": 8,
+        "text": "How can we see inside the human\n            body?\n\n   • Surgery\n\n   • Endoscopy\n\n   • Biomedical Imaging\n\n                                  8"
+      },
+      {
+        "page": 9,
+        "text": "Beauty of Biomedical Imaging\n• Noninvasive !!!\n- Ultrasound, MRI (completely noninvasive)\n- X-ray, CT, SPECT, PET (radiation exposure,\n  still considered noninvasive).\n\n• Physiology, Metabolism, and Function\n- SPECT, PET, Diffusion/Perfusion MRI, fMRI\n\n                                               9"
+      },
+      {
+        "page": 10,
+        "text": "Biomedical Imaging Modalities\n• Radiographic imaging (X-ray, CT)\n - transmission of X-rays through the body\n\n• Nuclear medicine (planar scintigraphy, SPECT, PET)\n - Emission of gamma rays from radiotracers in the body\n\n• Ultrasound\n - Reflection of ultrasonic waves within the body\n\n• MRI\n - Precession of spin systems in a large magnetic field\n                                                          10"
+      },
+      {
+        "page": 11,
+        "text": "Projection and Tomographic Imaging\n• Projection imaging                  • Tomographic imaging\n  (e.g. X-ray, Planar                (e.g. CT, SPECT, PET, MRI)\n    scintigraphy)\n\n                           Scan\n                        Directions\n                                        Axial      coronal     sagittal\n\n\n\n                           Axial\n                           Brain\n                          Images\n\n                                         CT            MRI           PET\n                           • Axial is sometimes called transaxial or transverse.\n                                                                            11"
+      },
+      {
+        "page": 12,
+        "text": "History of Medical Imaging (1)\n        Radiographic Imaging\n• The first medical image using X-ray published by\n  Wilhelm Conrad Roentgen in 1895\n• The first clinical use of X-ray in 1896\n• The first cross-sectional (tomographic) imaging\n  using true computed tomography by Godfrey\n  Hounsfield in 1972\n• The mathematical methods for image\n  reconstruction for CT was developed a decade\n  earlier by Allan Cormack.\n                                                     12"
+      },
+      {
+        "page": 13,
+        "text": "History of Medical Imaging (2)\n          Nuclear Medicine\n• Discovery of radioactivity by Antoine Henri\n  Becquerrel in 1896, mostly used for cancer\n  therapy initially\n• Radioactive tracers to study physiology by George\n  de Hevesy in 1923 (Father of nuclear medicine)\n• First imaging system in nuclear medicine\n  (rectilinear scanner) by Benedict Cassen in 1949\n• Modern Anger scintillation camera developed by\n  Hal Anger in 1952\n                                                      13"
+      },
+      {
+        "page": 14,
+        "text": "History of Medical Imaging (3)\n              Ultrasound\n• Description of interaction of acoustic waves with\n  media by Lord John Rayleigh over 100 years ago\n• Modern ultrasound imaging from World War II\n  Navy sonar technology.\n• A-mode and B-mode scans in 1960s\n\n\n\n\n                                                      14"
+      },
+      {
+        "page": 15,
+        "text": "History of Medical Imaging (4)\n    Magnetic Resonance Imaging\n• Description of nuclear magnetic resonance\n  phenomenon by Felix Bloch and Edward Purcell\n  (1952 Nobel Prize in physics)\n• Suggestion of using magnetic resonance in\n  medical imaging by Raymond Damadian in 1971\n• Demonstration of imaging with magnetic\n  resonance by Paul Lauterbur in 1973\n\n\n                                                 15"
+      },
+      {
+        "page": 16,
+        "text": "Projection Radiography (X-ray)\n   • A form of electromagnetic radiation\n   • Wavelength : 0.01−10 nm\n   • Can penetrate solid objects\n   • Used for diagnostic imaging or crystallography\n\n\n\n\nX-ray image by Wilhelm Röentgen     X-ray crystallography\n The first Nobel prize in Physics        (snowflake)        16"
+      },
+      {
+        "page": 17,
+        "text": "Computed Tomography (CT)\n• A series of 2D X-ray images taken along a single axis of\nrotation\n• Uses a special tomographic reconstruction algorithm\n(filtered back projection, Radon transform)\n• Reduction of radiation dose while maintaining image quality\n\n\n\n\n                                               Human brain\n                                               CT images\n                                               after injection\n                                               of contrast agent\n\n\n\n                                                                   17"
+      },
+      {
+        "page": 18,
+        "text": "Single Photon Emission Computed\n          Tomography (SPECT)\n• Planar scitigraphy : imaging performed with a gamma camera\n  after injection of radionuclide\n• SPECT : A series of 2D images taken with gamma camera(s)\n  from multiple angles.\n• Uses a special tomographic reconstruction algorithm (filtered\n  back projection, Radon transform)\n• Regional cerebral blood flow (e.g. diagnosis of Alzheimer’s\n  disease).\n                                          Human brain\n                                          SPECT image\n                                      taken after injection\n                                        of a radionuclide\n                                       (technetium-99m)\n                                                              18"
+      },
+      {
+        "page": 19,
+        "text": "Positron Emission Tomography (PET)\n• Detecting pairs of gamma rays emitted by a positron-emitting\n  radionuclide (tracer).\n• Fluorodeoxyglucose (FDG), an analogue of glucose, in\n  combination with PET provides information of regional\n  metabolic activity. (e.g. imaging of cancer metastasis)\n• PET-CT or PET-MRI combinations\n\n\n\n                                    Human brain\n                                      PET image\n                                 taken after injection\n                                       of FDG\n\n\n\n                                                             19"
+      },
+      {
+        "page": 20,
+        "text": "Ultrasound\n• Cyclic sound pressure with a frequency greater\nthan the upper limit of human hearing (20 kHz)\n• Measures reflection of ultrasound for imaging\n\n\n\n\n                                    Human embryo\n                                    at 14 weeks\n\n\n\n\n                                                   20"
+      },
+      {
+        "page": 21,
+        "text": "Magnetic Resonance Imaging\n• Aligning hydrogen atoms along a strong magnetic field\n• Providing radio frequency (RF) energy through an RF\ncoil to cause magnetic resonance and to receive RF\nsignals.\n• Distinct from other imaging modalities, MRI provides\nvarious soft tissue contrast depending on scan\nparameters and imaging methods (MRI pulse\nsequences).\n\n\n\n                                   Human Knee MRI image\n\n                                                          21"
+      },
+      {
+        "page": 22,
+        "text": "Electromagnetic Spectrum\n\n\n\n\n             MRI\nUltrasound\n\n\n\n                                   22"
+      },
+      {
+        "page": 23,
+        "text": "Summary\n• Biomedical imaging relies on noninvasive\ntechniques to image anatomy, physiology,\nand function\n• Each imaging modality provides different\ninformation.\n• Four main imaging modalities that will be\ndiscussed in this course are radiographic\nimaging, nuclear medicine, ultrasound, and\nmagnetic resonance imaging.\n                                              23"
+      }
+    ]
+  },
+  {
+    "id": "Week01_2_SignalsSystems_261014_213214",
+    "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+    "pageCount": 25,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n             Week 1\n     2. Signals and Systems\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "Continuous vs Discrete Signals\n• A continuous signal (waveform) x(t) has values for all\npoints in some (possibly infinite) interval.\n• A discrete signal (data sequence) x[n] has values for\nonly discrete points.\n\n\n\n\n                                                       2"
+      },
+      {
+        "page": 3,
+        "text": "Input Scaling\n\n\n\n\n                3"
+      },
+      {
+        "page": 4,
+        "text": "Input Reversal\n\n\n\n\n• The same as input scaling, but with b = 1\n\n\n                                               4"
+      },
+      {
+        "page": 5,
+        "text": "Input Shift\n\n\n\n\n              5"
+      },
+      {
+        "page": 6,
+        "text": "Point Impulse (Unit Impulse)\n p(t)                                     (t)\n          1/           0\n                                                   1 (area)\n                  t                                     t\n/2      /2\n• infinite at t=0\n• zero when t0\n• Sum of total area is 1.\n• often called Dirac delta function and denoted as (t).\n• Any pulse that has area 1 and is too short and too high\nto be displayed.\n• The definition of (t) doesn’t have to be based on a\nrectangular shape (e.g. Gaussian, sinc).                      6"
+      },
+      {
+        "page": 7,
+        "text": "Shifted Impulse and Sampling\nShifted Impulse                       Sampling Property\n                                        x(t) (t)\n  (t)               x(t)           = x() (t)\n\n\n            1 (area)                               x() (area)\n              t                   t                  t\n                                             \n\n\n                                                          7"
+      },
+      {
+        "page": 8,
+        "text": "Two-Dimensional Signals\n\n             • Pixel : 2D\n             • Voxel : 3D\n             • In this chapter, 2D\n               signals will be\n               discussed extensively.\n             • Restriction to 1D or\n               extension to 3D is\n               straightforward in\n               most cases.\n\n                                    8"
+      },
+      {
+        "page": 9,
+        "text": "2D Point Impulse (Unit Impulse)\n\n\n1D\n\n\n\n\n2D\n\n                                  9"
+      },
+      {
+        "page": 10,
+        "text": "2D Point Impulse (Unit Impulse) (cont.)\n\n                                    Shifted\n Point\n                                     Point\nImpulse\n                                   Impulse\n\n\n  Line                             Sampling\nImpulse                            Function\n\n\n                                       10"
+      },
+      {
+        "page": 11,
+        "text": "Properties of 2D Point Impulse\n\nSifting Property\n\n\n\nScaling Property\n\n\n Even Function\n                                      11"
+      },
+      {
+        "page": 12,
+        "text": "Line Impulse\n                                   A linelike object is\n                                   useful to assess\n                                   resolution of a\n                                   projection imaging\n                                   system.\n\n\n\n\n 1-D impulse function “spread out” on the line L(l,)\n                                                          12"
+      },
+      {
+        "page": 13,
+        "text": "Impulse Train (Comb) and Sampling\n              Functions\n              • Sampling : Picking off values on a grid\n                or matrix of points\n              • Typical sampling points\n                CT : 1024 x 1024, MRI : 256 x 256\n\n\n\n\nSampling\nFunctions\n                                                   13"
+      },
+      {
+        "page": 14,
+        "text": "Rect and Sinc Functions\n\n\n\n\n                          14"
+      },
+      {
+        "page": 15,
+        "text": "Exponential and Sinusoidal Signals\n\n\n\n\n                                 15"
+      },
+      {
+        "page": 16,
+        "text": "Separable Signals\n\n\n Examples\n\n\n\n\n• For separable signals, 2D operations reduce to\n  simpler consecutive 1D operations.\n                                                   16"
+      },
+      {
+        "page": 17,
+        "text": "Periodic Signals\n• f(x,y) is a periodic signal if there exist two\n  positive constants X and Y such that\n\n\n• Examples\n\n\n\n\n                                                   17"
+      },
+      {
+        "page": 18,
+        "text": "Systems\n• Classified according to the types of input and output signals\n• Continuous system has continuous inputs and outputs.\n   – AM or FM radio\n   – Many biological signals are continuous in itself.\n   – etc\n\n• Discrete system has discrete inputs and outputs.\n   – PC computer\n   – Many devices for biological signals and images record data\n     as discrete.\n   – etc\n                                                                  18"
+      },
+      {
+        "page": 19,
+        "text": "Linear Systems\n\n\n\n\n                 19"
+      },
+      {
+        "page": 20,
+        "text": "System Properties: Shift Invariance\n    • A system is shift-invariant if a shift in the input produces\n    the same shift in the output. For a system F\n                             g(x,y)=F(f(x,y))\n    implies that\n                             g(x-x0,y-y0)=F(f(x-x0,y-y0))\n    for any shift x0 and y0.\n\n    • Also implies that the delay x0 and y0 and the system F are\n    commutable.\n\nf    Delay                   g             f                   Delay          g\n                      F                            F\n     (x0,y0)                                                   (x0,y0)\n                                                                         20"
+      },
+      {
+        "page": 21,
+        "text": "Unit Impulse Response & Convolution\n\n • Unit impulse : building block of every waveform\n\n • Response of a linear shift-invariant (LSI) system\n to an impulse completely defines input-output\n properties of the system (impulse response).\n\n • The response of every LTI system to any input is\n convolution between the input and the impulse\n response.\n\n                                                       21"
+      },
+      {
+        "page": 22,
+        "text": "Unit Impulse Response& Convolution\n                     (1D Signals)\n• Signal representation as an integral of shifted impulses\n\n\n\n                                            h(t): output of system F\nx(t)              F            y(t)         for point impulse input\n               ( h(t) )                      Impulse response or\n                                            point spread function of F\n\n\n\n\n                                        Linearity\n                                        Time invariance\n       y(t) = x(t) ∗ h(t)             (Convolution)              22"
+      },
+      {
+        "page": 23,
+        "text": "Unit Impulse Response& Convolution\n                         (2D Signals)\n• For a system F, g(x,y)=F(f(x,y))\n• Let’s denote by h(x,y;,) the output of the system F to\ninput (x-,y-), i.e., h(x,y;,)=F((x-,y-))\n Impulse response or point spread function of system F\n     𝑔 𝑥, 𝑦   𝐹 𝑓 𝑥, 𝑦\n       𝐹         𝑓 𝜉, 𝜂 𝛿 𝑥      𝜉, 𝑦     𝜂 𝑑𝜉𝑑𝜂\n                                                        Linear\n              𝑓 𝜉, 𝜂 ⋅ 𝐹 𝛿 𝑥      𝜉, 𝑦     𝜂   ⋅ 𝑑𝜉𝑑𝜂\n                                                          Shift\n              𝑓 𝜉, 𝜂 ⋅ ℎ 𝑥      𝜉, 𝑦     𝜂 ⋅ 𝑑𝜉𝑑𝜂       Invariant\n     𝑔 𝑥, 𝑦   𝑓 𝑥, 𝑦 ∗ ℎ 𝑥, 𝑦\n\n                                                                 23"
+      },
+      {
+        "page": 24,
+        "text": "Convolution Properties\n• Commutativity\n\n\n\n• Superposition\n\n\n• Associativity\n\n\n\n\n                               24"
+      },
+      {
+        "page": 25,
+        "text": "Bounded Input Bounded Output (BIBO)\n              Stability\n  • An LSI system is stable if and only if h(x,y) is\n  absolutely integrable.\n\n\n\n\n   BIBO stability is important for accuracy and\n  diagnostic utility of biomedical imaging systems.\n\n\n                                                       25"
+      }
+    ]
+  },
+  {
+    "id": "Week02_SignalsSystems2_261014_234118",
+    "file": "Week02_SignalsSystems2_261014_234118.pdf",
+    "pageCount": 34,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n               Week 2\n  1. Fourier Transform\n  2. Sampling\n  3. Filtered Backprojection\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "Fourier Transform\n\n\n\n\n                    2"
+      },
+      {
+        "page": 3,
+        "text": "Fourier Transform\n• Fourier transform is an integral part of image\nprocessing for all the biomedical imaging modalities\nthat we will discuss.\n• Fourier transform : Decomposition of a signal into\ncomplex exponential signals\n\n                                    Fourier Transform\n\n                                   Inverse Fourier Transform\n\n\n  For MRI,\n\n                                                         3"
+      },
+      {
+        "page": 4,
+        "text": "Fourier Transform Pairs (1)\n\n\n\n\n                              4"
+      },
+      {
+        "page": 5,
+        "text": "Fourier Transform Pairs (2)\n\n\n\n\n                              5"
+      },
+      {
+        "page": 6,
+        "text": "Fourier Transform and MRI Images\n\n     Images\n\n\n       FT\n       \n\n\n\n Frequency Domain\n     (K-space)\n\n\n\n\n• Slow signal variation in space (image)  low frequencies (middle)\n• Fast signal variation in space (image)  high frequencies (edge)6"
+      },
+      {
+        "page": 7,
+        "text": "Linearity\n\nIf\n\n\nLinearity\n\n\n\n\n                        7"
+      },
+      {
+        "page": 8,
+        "text": "Scaling\n\nIf\n\n\n Scaling Property\n\n* If a=b=-1, then\n\n Reversing a signal in space also reverses\nits Fourier transform.\n\n                                              8"
+      },
+      {
+        "page": 9,
+        "text": "Convolution\n\n     If\n\n\nConvolution 1\n\n\nConvolution 2\n\n\n\n\n                              9"
+      },
+      {
+        "page": 10,
+        "text": "Properties of Fourier Transform\n\n\n\n\n                                  10"
+      },
+      {
+        "page": 11,
+        "text": "Example\n\n(Q) Calculate FT of\n\n\n\n\n                                Scaling\n\n                                Translation\n\n\n\n\n                                          11"
+      },
+      {
+        "page": 12,
+        "text": "Separability\nThe 2D FT\ncan be calculated using two simpler 1D FTs, as follows.\n\n•\n\n•\n\n\n\n\n                                                    12"
+      },
+      {
+        "page": 13,
+        "text": "System Input-Output Relationship\n              f(x,y)         System        g(x,y)\n              F(u,v)   h(x,y)  H(u,v)    G(u,v)\n\n\n• Decomposition of a signal into point impulses  Convolution\n\n\n\n• Decomposition of a signal into complex exponential signals\n  Fourier transform\n\n\n\n\n                                                               13"
+      },
+      {
+        "page": 14,
+        "text": "Sampling\n\n\n\n\n           14"
+      },
+      {
+        "page": 15,
+        "text": "Sampling (1)\n• Sampling (digitization) : To electronically store and\nprocess continuous signals using computers, we must\ntransform them into collections of numbers.\n• f(x,y) : 2D continuous signal,\n• fd(m,n) : f(mx, ny),        for m,n = 0,1,2,…\n• x, y : sampling periods\n• 1/x, 1/y : sampling frequencies\n\n\n\n\n                                                          15"
+      },
+      {
+        "page": 16,
+        "text": "Sampling (2)\n\n\n\n\n• Fewer samples : x and y , number of detectors ,\nscan time needed by a single detector , signal storage\nand processing requirement , partial volume effects \n\n                                                     16"
+      },
+      {
+        "page": 17,
+        "text": "Impulse Train (Comb) and Sampling\n              Functions\n              • Sampling : Picking off values on a grid\n                or matrix of points\n              • Typical sampling points\n                CT : 1024 x 1024, MRI : 256 x 256\n\n\n\n\nSampling\nFunctions\n                                                   17"
+      },
+      {
+        "page": 18,
+        "text": "Sampling (3)\n\n\n\n\n• Given the discrete signal fd(m,n), we can calculate the\ncontinuous signal fs(x,y).\n• If we can reconstruct f(x,y) from fs(x,y), then we can also\nreconstruct f(x,y) from fd(m,n).\n• Relationship between f(x,y) and fs(x,y) determines the\nsampling property.                                              18"
+      },
+      {
+        "page": 19,
+        "text": "Sampling (4)\n\n\n\n\n• The spectrum Fs(u,v) is calculated by shifting the spectrum\nF(u,v) to locations (m/x, n/y), for all m and n, and adding all\nshifted spectra and dividing the result by xy.                  19"
+      },
+      {
+        "page": 20,
+        "text": "Nyquist Sampling Theorem\n • Highest frequencies present in f(x,y) in the x and y\n   directions are U and V,\nx  1/2U and y  1/2V          x > 1/2U and y > 1/2V\n\n\n\n\n • Nyquist sampling rate : maximum allowed x and y\n   without aliasing, i.e., x=1/2U and y=1/2V\n • If sampling rate  Nyquist sampling rate, f(x,y) can be\n   reconstructed from fs(x,y)                                20"
+      },
+      {
+        "page": 21,
+        "text": "Backprojection, Sinograms, and\n    Filtered Backprojection\n\n\n\n\n                                 21"
+      },
+      {
+        "page": 22,
+        "text": "Rationale\n• CT, SPECT, and PET require reconstruction of a 2D\n  image from a series of 1D projections.\n• Formation of a series of 1D projections from a 2D\n  object  2D Radon transform\n• Sinogram : 2D pictorial display of 2D Radon\n  transform\n• Backprojection and Filtered backprojection\n  (inverse Radon transform) : Reconstruction of the\n  original 2D object from a series of 1D projections.\n• The theory can also be applied to MRI.                22"
+      },
+      {
+        "page": 23,
+        "text": "2D Radon Transform\n• 2D Radon transform\n\n\n\n\n• f(x,y) : object that we wish to reconstruct\n• g(l,) is called 2D Radon transform of f(x,y).\n\n                                                   23"
+      },
+      {
+        "page": 24,
+        "text": "An Example of Radon Transform\n• What is the 2D Radon Transform of the following\n  signal?\n\n\n\n(Answer) Circularly symmetric  The\nprojections are independent of the angle.\n\n\n\n\n                                                    24"
+      },
+      {
+        "page": 25,
+        "text": "Sinogram\n• Sinogram : an image of g(l,) with l and  as\n  rectilinear coordinates\n• Pictorial representation of the Radon transform\n  of f(x,y)\n\n\n\n\n                                                    25"
+      },
+      {
+        "page": 26,
+        "text": "Backprojection\n• Backprojection image : Assigning the same\n  intensity along the projection line\n\n• Backprojection summation image : Laminogram\n\n\n  Backprojection Laminogram\n\n                                • Not correct\n                                • Blurring\n\n                                                26"
+      },
+      {
+        "page": 27,
+        "text": "Projection-Slice Theorem (1)\n• Relationship between 1D FT of a projection and\n  2D FT of the object.\n• Let’s define the 1D FT of a projection, G(,)\n\n\n\n\n                                                   27"
+      },
+      {
+        "page": 28,
+        "text": "Projection-Slice Theorem (2)\n\n\n\n\n•   1D FT of a projection is a slice of the 2D FT of the object.\n•   1D FT of the projection equals a line passing through the\n    origin of the 2D FT of the object at the same angle.\n                                                               28"
+      },
+      {
+        "page": 29,
+        "text": "Fourier Method for Reconstruction\n\n• Sinogram ( g(l,) )\nApplying 1D FT to each projection to get G(,)\nGetting F(u,v) in Polar coordinate ( F(,) )\n Getting F(u,v) in Cartesian coordinate ( F(cos,sin) )\n Applying inverse 2D FT to get f(x,y)\n                        •   Not widely used in CT due to\n                            practical problems of\n                            interpolating polar data onto\n                            a Cartesian grid and need to\n                            use the inverse 2D FT           29"
+      },
+      {
+        "page": 30,
+        "text": "Filtered Backprojection\n\n                                                           (Polar coordinate)\n\n                                                 (Projection-slice theorem)\n\n                                                   (and some works!!!)\n\n\n\n•   The FT of the projection g(l,) is multiplied by a high-pass filter\n    (ramp function) and inverse Fourier transformed.\n•   The filtered projection is backprojected (i.e., l=xcos+ysin), followed\n    by summation of all filtered projections.\n•   Significant improvements over Fourier method in speed and flexibility.\n•   Similar to Laminogram except the multiplication of       (that’s the\n                                                                          30\n    reason why Laminogram provides an image similar to the original one)."
+      },
+      {
+        "page": 31,
+        "text": "Convolution Backprojection\n                                           (Filtered backprojection)\n\n                                       (Convolution property of FT)\n\n\n\n\n•   Convolution integral vs a pair of FTs with a multiplication\n    of a filter in-between.\n•   If the impulse response is narrow, convolution\n    backprojection is more efficient.\n                                                               31"
+      },
+      {
+        "page": 32,
+        "text": "Windowing for Backprojection\n• c(l) does not exist, since  is not integrable  its\n  inverse FT is undefined.\n• Also     emphasizes noises and suppresses DC\n  signals.\n• In practice,     is windowed with a square,\n  Hamming, or cosine function.\n\n• It is customary to set the filter value (      ) at\n  =0 to a nonzero value, in order to reconstruct a\n  correct average image value.\n                                                        32"
+      },
+      {
+        "page": 33,
+        "text": "Reconstruction Steps (1)\n    • Three major steps for reconstruction of an image\n      from its sinogram.\n      1. Filtering, 2. Backprojection, 3. Summation\n\n\n\n1\n\n\n\n\n2\n                                           3             33"
+      },
+      {
+        "page": 34,
+        "text": "Reconstruction Steps (2)\n1. Windowed ramp filter\n  - In Fourier method, sampling rate is inversely\nproportional to    .  needs compensation with a ramp filter\n  - Filtered backprojection : implemented in frequency domain\n  - Convolution backprojection : implemented with convolution\n  - The background value is zero and there are negative values.\n\n2. Negative backprojection values permit the\nreconstruction of a zero value outside the region of\nthe object.\n3. Summation can be performed as an accumulator.\n Time and memory efficient processing                        34"
+      }
+    ]
+  },
+  {
+    "id": "Week03_ImageQuality_261014_234710",
+    "file": "Week03_ImageQuality_261014_234710.pdf",
+    "pageCount": 20,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n             Week 3\n          Image Quality\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "Quantitative Image Qualities\nImportant for Clinical Diagnosis (1)\n\n• Spatial Resolution\n\n• Signal-to-Noise Ratio (SNR)\n\n• Contrast-to-Noise Ratio (CNR)\n\n\n\n\n                                       2"
+      },
+      {
+        "page": 3,
+        "text": "Quantitative Image Qualities\nImportant for Clinical Diagnosis (2)\n\n\n\n\n                                       3"
+      },
+      {
+        "page": 4,
+        "text": "Quantitative Assessment of\n      Diagnostic Quality (1)\n• Sensitivity : the number of true positives divided by the\n  sum of the true positives and false negatives\n\n• Specificity : the number of true negatives divided by the\n  sum of the number of true negatives and false positives\n\n• Accuracy : the number of correct diagnoses divided by\n  the total number of diagnoses\n\n\n                                                              4"
+      },
+      {
+        "page": 5,
+        "text": "Quantitative Assessment of\n       Diagnostic Quality (2)\n• Receiver Operating Characteristic (ROC) Curve\n\n\n\n\n                                                  5"
+      },
+      {
+        "page": 6,
+        "text": "Spatial Resolution\n             (1) Spatial Frequencies\n• Spatial Resolution : the smallest distance between two\n  features such that they can be individually resolved rather\n  than appearing as one larger shape.\n• Two factors affecting the resolving power of medical imaging\n  modality :\n  1. the instrumentation used to form the image\n  2. the quantity of data that is acquired (matrix size)\n\n\n\n\nFigure 1.3                                                       6"
+      },
+      {
+        "page": 7,
+        "text": "Spatial Resolution\n        (2) Line Spread Function\n• Line Spread Function (LSF) : Measurement of 1D projection\n  of an medical imaging system\n• Width of line spread function : full-width at half maximum\n  (FWHM), considered as the best spatial resolution.\n\n\n\n\n                                                               7"
+      },
+      {
+        "page": 8,
+        "text": "Spatial Resolution\n  (2) Line Spread Function (cont.)\n                            • Well-approximated as a Gaussian function\n\n\n\n\n• 2.36 times the standard deviation of LSF is the resolution\n  limitation of the imaging system.\n                                                                  8"
+      },
+      {
+        "page": 9,
+        "text": "Spatial Resolution\n           (3) Point Spread Function\n • The line spread function is one dimensional.\n • point spread function (PSF) : 3D definition of LSF. output image of a\n   3D point impulse\n\n\n\n\n• h(x,y,z) : PSF, O(x,y,z) : object, I(x,y,z) : output image\n• h(x,y,z) : determined by instrumentation and data sampling               9"
+      },
+      {
+        "page": 10,
+        "text": "Spatial Resolution\n (4) Modulation Transfer Function\n• The most commonly used measure of spatial resolution\n• Frequency-dependent measure\n• Imaging systems have a finite spatial resolution  higher\n  frequencies are attenuated to some degree.\n• Modulation transfer function (MTF) is the Fourier transform of PSF.\n\n\n\n\n• kx, ky, kz : spatial frequencies (lines/mm)\n• x, y, z : spatial dimensions (mm)\n                                                                    10"
+      },
+      {
+        "page": 11,
+        "text": "Spatial Resolution\n (4) MTF (cont.)\n\n\n\n\n                     11"
+      },
+      {
+        "page": 12,
+        "text": "Signal to Noise Ratio (SNR)\n\n\n\n\n• Noise : any type of random fluctuation in an image\n• Noise can be modeled with a random variable in many\ndifferent ways.\n  - Continuous (e.g. Uniform, Gaussian)\n  - Discrete (e.g. Poisson)\n  - Independent\n                                                        12"
+      },
+      {
+        "page": 13,
+        "text": "Signal to Noise Ratio (SNR) (cont.)\n• SNR definition : Relative strength of signal f with respect to\nthat of noise N.\n\n\n\n\n• Amplitude(f) is typically measured as mean of the region of\ninterest.\n\n• Amplitude(N) is typically measured as standard deviation of\nthe region with no meaningful signal or the temporal standard\ndeviation of the region of interest for repeated scans.\n                                                                   13"
+      },
+      {
+        "page": 14,
+        "text": "Contrast to Noise Ratio\n• Contrast to noise ratio is often more important for clinical\ndiagnosis.\n• The most common definition of contrast\n\n\n\n• CAB : contrast between tissues A and B\n• SA and SB : signals from tissues A and B\n• Contrast to noise ratio (CNR)\n\n\n\n\n• CNR depends on contrast, SNR, and the spatial resolution\n(partial volume effects).                                        14"
+      },
+      {
+        "page": 15,
+        "text": "SNR (CNR), Spatial Resolution, and\n          Scan Time in MRI\n\n\n              SNR               Spatial\n             (CNR)            Resolution\n\n\n                     Scan Time\n\n\n• We can enhance one of them at the cost of the others.\n                                                      15"
+      },
+      {
+        "page": 16,
+        "text": "Filtering (1)\n• Low-pass filter : SNR , resolution \n• High-pass filter : SNR , resolution \n• Edge enhancement (spatial derivative, good for segmentation)\n\n\n\n\n                                                             16"
+      },
+      {
+        "page": 17,
+        "text": "Filtering (2)\n• Filtering can be performed as convolution of an image with a\nspecified filter “kernel”.\n\n\n\n\n                                                                 17"
+      },
+      {
+        "page": 18,
+        "text": "Analogue to Digital Converters\n• Converting analogue signals to digital images, in order to\nprocess, store, and transfer them using computers.\n\n\n\n\n                                                               18"
+      },
+      {
+        "page": 19,
+        "text": "Dynamic Range\n• Number of color levels or graytone levels used to express an\nmedical image\n\n\n\n\n                                                                 19"
+      },
+      {
+        "page": 20,
+        "text": "Artifacts and Distortion\n• Artifacts : Features that do not represent valid\nanatomical or functional objects.\n• Variety of sources of artifacts\n• Each imaging modality has different sources of artifacts.\n• Examples : subject motion, metallic materials, etc\n• Distortion : inability of a medical imaging system to\ngive an accurate impression of the shape, size, and/or\nposition of objects of interest.\n\n\n\n\n                                                              20"
+      }
+    ]
+  },
+  {
+    "id": "Week04_XrayCT1_260927_220811",
+    "file": "Week04_XrayCT1_260927_220811.pdf",
+    "pageCount": 23,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n              Week 4\nX-ray Planar Radiography and CT 1\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "Introduction (1)\n• Differential absorption of X-rays by various\n  tissues are basis of X-ray planar radiography\n  and Computed Tomography (CT)\n\n• X-ray planar radiography is widely used for\n  diagnosis of bone fracture, masses in lung\n  cancer/emphysema, kidney stones, diseases\n  of gastrointestinal (GI) tract\n\n                                                  2"
+      },
+      {
+        "page": 3,
+        "text": "Introduction (2) Planar Radiography\n\n\n\n\n•   A 2D projection of the tissues lying between the X-ray source and the\n    detector\n•   High and low absorption of X-rays by bone and soft tissues, respectively\n•   Anti-scatter grid : ensure minimal contributions of scattered X-rays\n                                                                             3\n•   X-ray fluoroscopy, digital mammography, digital subtraction angiogrpahy, …"
+      },
+      {
+        "page": 4,
+        "text": "Introduction (3) CT\n\n\n\n\n• X-ray source and a bank of X-ray detectors are rotated in synchrony\n  around the patient.\n• High spatial resolution and high acquisition speed\n• High radiation dose\n                                                                    4"
+      },
+      {
+        "page": 5,
+        "text": "X-ray Tube (1)\n\n\n\n\n•   X-ray source for both planar radiography and CT\n•   Beam of high energy electrons striking the surface of a metal target\n•   High voltage between cathode and anode (25140 kVp)\n•   High temperature at the cathode (~220C) to release electrons\n•   High velocities for the released electrons to strike the athode\n•   Rotating anode with high atomic number is used to effectively\n    generate X-rays (1%) by the striking electrons and reduce heat (99%).5"
+      },
+      {
+        "page": 6,
+        "text": "X-ray Tube (2)\n\n       • Negatively charged focusing\n         cup to produce a narrow\n         electron beam.\n\n       • Typically two cathode filaments\n         of different lengths are used, to\n         selectively use in either a fine\n         or a broad focus application.\n\n\n                                             6"
+      },
+      {
+        "page": 7,
+        "text": "X-ray Tube (3)\n\n\n\n\n• focal spot size (electron beam width) F, Bevel angle , effective\n  focal spot size f :    f = F sin \n• Typical values :  = 1215, f = 0.61.2mm (planar radiography)\n• Coverage = 2  (source to patient distance)  tan \n• Higher X-ray beam intensities in the cathode side : Heel effect     7"
+      },
+      {
+        "page": 8,
+        "text": "X-ray Tube (4)\n• Three X-ray imaging parameters for the operator to control\n\n  - accelerating voltage (kVp) : 140 kV (bone, chest), 25 kV (digital\n  mammography)\n\n  - tube current (mA) : 50400 mA (planar radiography), 1000mA (CT)\n\n  - exposure time\n\n• Safety : Maximum power dissipated in an exposure time of 0.1sec\n\n  - example : maximum power rating of 10 kW\n\n     125 kV with a tube current of 1A can be operated for ~78ms.\n\n                                                                        8"
+      },
+      {
+        "page": 9,
+        "text": "X-ray Energy Spectrum (1)\n\n               • X-ray tubes generate X-rays with a\n                 wide range of energies.\n\n               • Bremsstrahlung : Responsible for the\n                 wide X-ray spectrum. Energy loss of\n\n     kVp=140     electrons by attractive forces by\n                 positively charged nucleus and then\n                 conversion into an X-ray.\n\n\n\n                                                       9"
+      },
+      {
+        "page": 10,
+        "text": "X-ray Energy Spectrum (2)\n• Characteristic radiation : Sources of sharp peaks in the spectrum.\n   Collision of an electron with a K-shell electron in anode  K-shell\n   electron ejection  filling of the hole by an electron from an\n   outer (L or M) shell.\n\n\n\n\n                                                                         10"
+      },
+      {
+        "page": 11,
+        "text": "Interactions of X-ray with the body\n• For high SNR and CNR\n  - Transmission of sufficient X-rays through the body\n  - Differences in X-ray absorption by different tissues\n  - Minimizing contributions of scattered X-rays\n\n\n• Two mechanisms of interactions of X-rays with body\n   - Photoelectric interaction : Differential attenuation between bone\n   and soft tissue\n   - Compton scattering : X-rays being deflected from its original path\n\n                                                                     11"
+      },
+      {
+        "page": 12,
+        "text": "Photoelectric Attenuation (1)\n\n\n\n• One mechanism for tissue to absorb X-rays\n• Similar to characteristic radiation\n• X-ray energy is absorbed by tissue  K- or L- shell electron is\n   emitted  an electron from an higher energy level fills the “hole”\n   with the emission of a characteristic X-ray (a few keV of energy,\n   also absorbed by tissue)  incident X-ray is completely absorbed\n   and does not reach the detector                                     12"
+      },
+      {
+        "page": 13,
+        "text": "Photoelectric Attenuation (2)\n• Probability of a photoelectric interaction\n\n\n\n\n• E : energy of the incident X-ray\n• Zeff : effective atomic number of the tissue (tissue : ~7.4 , lipid :\n   ~6.9, bone : ~13.8)\n•  : tissue density (relative densities of tissue, lipid, bone is\n   1:0.9:1.85)\n• The probability can explain the contrast between different tissues.\n\n                                                                          13"
+      },
+      {
+        "page": 14,
+        "text": "Compton Scattering (1)\n• Interaction between an incident X-ray and a loosely bound\n   electron in an outer shell of an atom in tissue\n• Small fraction of energy is transferred to loosely-bound electron\n• X-ray is deflected from its original path by an angle .\n\n\n\n\n                                                                      14"
+      },
+      {
+        "page": 15,
+        "text": "Compton Scattering (2)\n                                   • m0 : rest mass of the ejected\n                                      electron\n                                   • c : speed of light\n                                   • h : Planck constant\n\n\n\n\n• The case of EX,scat = 70 keV \n• Small changes in the energy\n   relative to the large\n   deflection angle\n                                                                     15"
+      },
+      {
+        "page": 16,
+        "text": "X-ray Attenuation Coefficients (1)\n• Attenuation of X-ray has been experimentally\n  determined to be an exponential process.\n• (E) : attenuation coefficient as a function of X-ray\n  energy, E.\n• N0 : number of incident X-rays\n\n\n\n\n                                                          16"
+      },
+      {
+        "page": 17,
+        "text": "X-ray Attenuation Coefficients (2)\n  • Mass attenuation coefficient : / (cm2/g-1)\n                                             • Photoelectric and\n                                                Compton scattering\n                                                effects are\n                                                respectively\n                                                dominant at low and\n                                                high energy states.\n\n• Sharp discontinuities for bone : K-edge – an energy just higher\n  than the K-shell binding energy of the particular atom (calcium\n  for bone). 5–8 times higher photoelectric interactions.\n• Half-value layer (HVL) : thickness reducing X-ray by half (ln2/) 17"
+      },
+      {
+        "page": 18,
+        "text": "Instrumentation for Planar\n               Radiography (1)\n• Basic components for planar X-ray radiography other than\n  the X-ray tube are\n  - A collimator to reduce the patient dose and Compton\n     scattered X-ray\n  - An anti-scatter grid to reduce further the contributions\n     of scattered X-rays to the image\n  - A digital detector converting the X-ray energy into light;\n     the light into a voltage using photodiodes; the voltage is\n     digitized using analogue-to-digital converter\n                                                                  18"
+      },
+      {
+        "page": 19,
+        "text": "Instrumentation for Planar\n        Radiography (2) Collimators\n• Collimators\n  - The X-ray beams can be wider than the field-of-view\n     (FOV), which is being imaged.\n      unnecessarily high patient dose\n      Compton scattered X-rays contributing to the image\n        from outside the FOV.\n  - Sheets of lead, called a collimator or a beam-restrictor,\n     are placed between the X-ray source and the patient\n\n\n\n\n                                                                19"
+      },
+      {
+        "page": 20,
+        "text": "Instrumentation for Planar\n    Radiography (3) Anti-scatter grids\n• Anti-scatter grids\n  - Compton scattered X-rays provides background signal\n     reducing the image contrast\n  - To reduce Compton scattering effects, an anti-scatter\n     grid is placed between the patient and the X-ray detector.\n          Without anti-scatter grid   With anti-scatter grid\n\n\n\n\n                                                                  20"
+      },
+      {
+        "page": 21,
+        "text": "Instrumentation for Planar\n      Radiography (3) Anti-scatter grids\n• Anti-scatter grids (cont.)\n   - Parallel strips of lead foil with aluminium as a spacer\n     between the strips.\n   - thickness (t), length (h),\n   and separation (d) of strips.\n   - grid ratio = h / d\n   - grid freq. = 1/(d+t)\n   - Typical grid ratio : 4:1 to 16:1\n   - Typical grid frequency : 5-7 lines mm-1\n   - Anti-scatter grids also stop the primary X-ray beams\n      increasing the overall patient dose.                    21"
+      },
+      {
+        "page": 22,
+        "text": "Instrumentation for Planar\n    Radiography (4) Compensation Filters\n• Sometimes we may want to artificially change the natural\n  attenuation of the body prior to detecting the x-rays\n• Thick body parts or dense materials (e.g. metal of bone) stop\n  more x-rays than thinner body parts and normal soft tissues.\n• The torso attenuates more x-rays in the middle than at its\n  edges, simply because it is thicker in the middle.\n   need compensation filters\n\n\n\n\n                                                                  22"
+      },
+      {
+        "page": 23,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "id": "Week05_XrayCT2_260929_091950",
+    "file": "Week05_XrayCT2_260929_091950.pdf",
+    "pageCount": 18,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n              Week 5\n          X-ray and CT 2\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "X-ray Detectors (1)\n• Traditional X-ray film is a thing of the past now.\n• These days most X-ray images are recorded,\n   stored, and transmitted as digital images.\n• Two types of digital detectors\n  - computed radiography : cheaper, widespread\n  - digital radiography : the cost decreases. It\nmay supersede computed radiography soon\n\n\n                                                   2"
+      },
+      {
+        "page": 3,
+        "text": "X-ray Detectors (2)\n            Computed Radiography\n• consists of a detector plate and computed radiography (CR)\n  reader digitizing the plate\n• CR plate\n  - thin layer of phosphor crystals composed of BaFX:Eu2+.\n  - Size and thickness of 18x24 cm2 and 140 m for\n     mammography and 35x43 cm2 and 230 m for chest\n     radiography\n  - surrounded by a light-tight cassette transparent to X-rays.\n• X-ray striking the detector  electrons being released and\n  trapped in phosphor layer  the cassette being fed into and\n  read by the CR reader  the plate being bleached to be\n  reused.\n                                                                  3"
+      },
+      {
+        "page": 4,
+        "text": "X-ray Detectors (2)\n       Computed Radiography (cont.)\n• CR reader\n  - Many types of readers exist.\n  - A line-scan CR reader\n\n\n\n\n  - An array of laser diode and a small focusing lens  Laser\n    returns the trapped electrons to the ground state, which\n    emit blue light.  Photodiode converts the light into a\n    voltage. The voltage is amplified, filtered, and digitized.   4"
+      },
+      {
+        "page": 5,
+        "text": "X-ray Detectors (3)\n                Digital Radiography\n• Two types of digital radiography, indirect conversion (the most\n  common) and direct conversion\n• Indirect conversion : X-ray energy being converted into light\n  by a CsI:TI scintillator  The light being converted into a\n  voltage using 2D array of photodiodes\n• Cesium and iodine (CsI) have high attenuation coefficients.\n                                 • No separate reader\n                                 • The voltage is stored in\n                                   capacitors at the junction of\n                                   photodiodes, which are read\n                                   by a multiplexer.\n                                 • The signals are amplified and\n                                   digitized.                    5"
+      },
+      {
+        "page": 6,
+        "text": "X-ray Detectors (3)\n           Digital Radiography (cont.)\n• Indirect conversion DR detector\n\n\n\n\n   - many, thin, rod-shaped CsI:TI “needle crystals” (0.5-m\n     diameter), channel light effectively, preventing it from spreading\n     and blurring.\n   - Flat panel detector (FPD) underneath the CsI:TI layer consists of\n     thin-film amorphous silicon transistor (TFT), the same as\n     computer screen.\n   - TFT is fabricated on a glass substrate.\n   - Each detector consists of a fabricated photodiode, storage\n     capacitor, and TFT switch.\n                                                                      6"
+      },
+      {
+        "page": 7,
+        "text": "X-ray Detectors (3)\n          Digital Radiography (cont.)\n• Direct conversion DR detection\n\n  - Direct absorption of X-ray photons to produce an electrical\n     signal (no conversion to light)\n\n  - X-ray absorption is not as efficient as CsI:TI\n\n  - Materials such as amorphous selenium are layered on top\n     of an amorphous si-H array.\n\n  - Many materials are being tested, but the properties of\n     indirect conversion detectors are favorable at this point.\n                                                                  7"
+      },
+      {
+        "page": 8,
+        "text": "Quantitative Characteristics of Planar\n          X-ray Images (1) SNR\n• Signal to noise ratio (SNR)\n  - X-ray imaging with no object  noise\n  - Poisson distribution of noise :\n\n\n                                      -\n                                      -  : mean value\n                                      -\n\n\n                                                         8"
+      },
+      {
+        "page": 9,
+        "text": "Quantitative Characteristics of Planar\n    X-ray Images (1) SNR (cont.)\n• Signal to noise ratio (SNR) (cont.)\n   - Plots of P(N) vs N\n   - For large N, the graph\napproaches the delta function.\n   - N\n   -\n\n\n   - Twice the SNR  4 times of N  4 times the radiation\n       dose\n                                                            9"
+      },
+      {
+        "page": 10,
+        "text": "Quantitative Characteristics of Planar\n    X-ray Images (1) SNR (cont.)\n• Operational factors affecting SNR\n  - The tube current and exposure time : SNR  square root of\n     product of the two factors\n  - The tube kVp : the higher kVp the greater the tissue\n     penetration of the higher energy X-rays, so the higher SNR\n     (nonlinear effects)\n  - The patient size and part of the body being imaged : the\n     greater the tissue thickness, the higher the X-ray\n     attenuation due to bone, the lower the SNR\n                                                               10"
+      },
+      {
+        "page": 11,
+        "text": "Quantitative Characteristics of Planar\n    X-ray Images (1) SNR (cont.)\n• Operational factors affecting SNR (cont.)\n  - The geometry of the anti-scatter grid : a large grid ratio\n     attenuates a greater degree of Compton scattered X-rays,\n     reduces SNR\n  - The detector quantum efficiency (DQE) :\n     SNRin and SNRout : input SNR to and output SNR from the\n     detector, respectively.\n     DQE should be always less than 1.\n     DQE : 0.25, 0.12, 0.4 and 0.8 for standard CR detector, high resolution\n     CR plate, dual-sided read CR, CsBr:Eu2+ plate, respectively.\n                                                                               11"
+      },
+      {
+        "page": 12,
+        "text": "Quantitative Characteristics of Planar\n  X-ray Images (2) Spatial Resolution\n• The size of the effective X-ray focal spot and the relative\n  distances X-ray tube and the patient, and the X-ray tube and\n  the detector.\n\n\n\n\n• The properties of the X-ray detector\n   - Whether the detector is single or double sided.\n   - Number of pixels in the image\n• The overall MTF is convolution of individual components.       12"
+      },
+      {
+        "page": 13,
+        "text": "Quantitative Characteristics of Planar\n         X-ray Images (3) CNR\n• CNR is determined by three factors: (1) Compton scattering\n  (reduce CNR), (2) SNR, (3) spatial resolution (partial volume\n  effects)\n• Factors affecting Compton scattered X-rays\n  - The X-ray energy spectrum : High energy X-rays increases\n    Compton scattering\n  - Field-of-view of X-ray image : Compton scattered radiation\n    reaching detector increases linearly with FOV\n  - Thickness of the body part being imaged : the thicker the\n    tissue, the greater the Compton scattered X-rays\n  - Geometry of anti-scatter grid : trade-off between the SNR\n    of the image and the contributions of Compton scattering 13"
+      },
+      {
+        "page": 14,
+        "text": "Contrast Agents (1)\n•   Differential attenuation in the body gives rise to contrast\n    in the x-ray image.\n• Contrast agents : chemical compounds that are\n    introduced into the body in order to increase x-ray\n    absorption within the anatomical regions\n• Iodine (Z=53) and barium (Z=56)\n     High atomic numbers\n     X-ray energy above the K-shell binding energy\nsignificantly increases photoelectric effects, which is called K-\nedge absorption. (c.f. : spikes in particulate radiation)\n     K-shell binding energy of iodine and barium is within\nthe diagnostic x-ray energy range (33.2 keV for iodine, 37.4\nkeV for barium), so they enhance the contrast.                  14"
+      },
+      {
+        "page": 15,
+        "text": "Contrast Agents (2)\n                                 • Iodine (K-edge 33.2)\n                                   Synthesized into soluble\n                                 compounds for intravascular\n                                 injection or ingestion.\n                                   Enhance contrast for blood\n                                 vessels, heart chambers,\n                                 tumors, infections, kidney\n                                 function, etc\n• Barium (K-edge 37.4)\n Exclusively to enhance contrast for gastrointestinal (GI) tract\n Administered as a chalky “milkshake”\n neither being absorbed nor altering the basic GI function 15"
+      },
+      {
+        "page": 16,
+        "text": "Digital Subtraction Angiography\n•   High-resolution images of the\n    vasculature (100 m)\n•   Acquisition of a regular image\n•   Injection of a bolus of iodinated\n    contrast agent into the\n    bloodstream\n•   Acquisition of a second image\n•   Subtraction between the two\n    digital images\n•   Investigate diseases such as\n    stenoses and clotting of\n    arteries and veins, irregularities\n    in systemic blood flow, etc.\n                                         16"
+      },
+      {
+        "page": 17,
+        "text": "Digital Mammography\n•   Used to detect small tumors or micro-calcifications in the\n    breast.\n•   High spatial resolution and CNR are necessary to detect the\n    small lesions (typically < 1mm)\n•   Low radiation dose is important to avoid tissue damage.\n•   X-ray tube : kVp=26 keV, an anode made from molybdenum,\n    flat cathode filament (not helical) for focused electron beam,\n    molybdenum filter\n\n\n\n\n                                                                 17"
+      },
+      {
+        "page": 18,
+        "text": "Digital Fluoroscopy\n•    Uses continuous X-ray imaging\n•    Monitoring interventional surgery (placement of catheters, guide wires,\n     stents, and pacemakers, dynamic studies of the GI tract and cadiovascular\n     systems using contrast agent, etc)\n•    Traditional method : digital image intensifier television system (IITV)\n•    New method : solid-state detectors (similar to indirect-detection digital\n     radiography),\n    - CsI:TI thickness 550-650 m to decrease radiation dose\n    - Most cardiac catheterization laboratories have moved to this method.\n    - Short pulses (5-20 ms) of X-rays. 30 frames /sec.\n    - Radiation dose as low as ~1/1000.of that for serial image acquisition\n\n\n\n\n                                                                             18"
+      }
+    ]
+  },
+  {
+    "id": "Week06_XrayCT3_261006_092454",
+    "file": "Week06_XrayCT3_261006_092454.pdf",
+    "pageCount": 24,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n              Week 6\n          X-ray and CT 3\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "Computed Tomography\n•   ~30,000 CT scanners worldwide\n•   60 million CT scans being performed every year in the USA\n•   For a 2D object, a series of 1D X-ray projections along multiple angles,\n    followed by application of filtered backprojection to reconstruct the 2D\n    image\n\n\n\n\n•   A bank of solid-state detectors situated opposite to the X-ray tube.\n•   X-ray source and detectors are rotated.\n•   Most commercial CT scanners are 3rd generation scanners.                   2"
+      },
+      {
+        "page": 3,
+        "text": "First Generation CT\n\n         • A single source collimated\n           (beam restriction) to a thin line\n         • A single detector\n         • Linear scan and then rotation\n           of the source and the detector\n         • Almost no signal from\n           scattering\n         • No longer manufactured\n\n\n\n\n                                          3"
+      },
+      {
+        "page": 4,
+        "text": "Second Generation CT\n\n          • A single source collimated as a\n            fan beam\n          • A detector array arranged\n            along a line or a circle\n          • Linear scan and then rotation\n            of the source and the detector\n          • Scan time reduction compared\n            to 1G CT.\n\n\n\n\n                                        4"
+      },
+      {
+        "page": 5,
+        "text": "Third Generation CT\n         • A single source collimated as a\n           fan beam\n         • An array with a large number\n           of detectors covering the\n           whole image region with the\n           source held in a single position\n         • More expensive than 2G CT\n         • No linear scan\n         • Rotation of the source and the\n           detector\n         • Dramatic decrease in scan time\n\n                                         5"
+      },
+      {
+        "page": 6,
+        "text": "Fourth Generation CT\n         • A single rotating source with\n           no collimation\n         • A larger ring of stationary\n           detectors\n         • Higher detection efficiency\n           than 3G CT\n         • Scattering is the major problem.\n         • Image quality is similar to 3G\n           CT.\n\n\n\n                                        6"
+      },
+      {
+        "page": 7,
+        "text": "Fifth Generation CT\n• Also known as electron beam computed tomography(EBCT)\n• Start of using multiple x-ray tubes.\n• A stationary ring of detectors.\n• No need to rotate a bulky object (tube and/or detectors)\n• A full set of projection data can be acquired in about\n  50msec.\n• The only commercially available CT method detecting stop-\n  action images of a beating heart without ECG gating.\n• X-ray tubes are expensive, bulky, and they must to be\n  constantly calibrated.\n• Not in widespread clinical use because of their high cost.\n\n                                                               7"
+      },
+      {
+        "page": 8,
+        "text": "Sixth Generation CT\n•   Helical CT\n•   Developed for the need of rapid volumetric data acquisition.\n•   The source and detectors are the same as 3G or 4G CT.\n•   Capability of continuous rotation\n•   The patient table sets in motion so that the patient slides\n    through the source-detector plane, while the tube is\n    rotating and acquiring projection data.\n•   The position of the beam projection follows a helix with\n    respect to the patient.\n•   Full 60 cm torso scan can be performed in ~30 sec.\n•   Motion artifacts can be reduced using breath holdings.\n•   Time-sensitive patients can be scanned quickly (e.g. stroke).\n•   About 15% of CT scanners in US are capable of helical CT. 8"
+      },
+      {
+        "page": 9,
+        "text": "Sixth Generation CT (Helical CT)\n•   M : number of angles acquired over\n    360 degrees\n•   Repeated acquisition of data at the\n    same angles.\n•   Pitch of helix :\n•   The projection at position z0 and at\n    the angle j.\n\n•   Linear interpolation to find an estimate of the projection\n\n\n\n•   The fan-beam reconstruction formula for reconstruction\n                                                                 9"
+      },
+      {
+        "page": 10,
+        "text": "Seventh Generation CT\n• Multi-slice CT scanners\n• A source for thick fan beam (cone beam)\n• Multiple parallel rows of detectors.\n• Collection of multiple (up to 64) 1D projections\n  simultaneously\n• Fast 3D imaging\n• Upon combination with a helical scanner, the scan time can\n  be reduced further.\n\n\n\n\n                                                               10"
+      },
+      {
+        "page": 11,
+        "text": "Summary of CT Generations\n\n\n\n\n                            11"
+      },
+      {
+        "page": 12,
+        "text": "Instrumentation for CT\n• X-ray tube, collimator and anti-scatter grid are similar to\n  planar radiography\n• Fixed tube and detectors in a heavy gantry rotating rapidly\n• High power cables, a large parallel cable for data transfer\n• Digital signal processing boards\n• Solid-state detectors converting X-ray energy into light using\n  a scintillator, the light being converted into a voltage using a\n  photodiode. Detector element : 1 mm width, ~15mm length.\n\n\n\n\n                                                                 12"
+      },
+      {
+        "page": 13,
+        "text": "Image Reconstruction in CT (1)\n• Inverse Radon Transform is reconstruction of an image from a\n  series of projections, typically performed by filtered\n  backprojection\n• Filtered backprojection\n  - Assume parallel X-rays.\n  - The images can be reconstructed by filtered backprojection\n\n\n\n\n                                                            13"
+      },
+      {
+        "page": 14,
+        "text": "Image Reconstruction in CT (2)\n• CT images are related to the spatially-dependent tissue\n  attenuation coefficients, exactly CT numbers defined as\n  follows.\n\n• o : linear attenuation coefficient of the tissue in each pixel\n• H2O : linear attenuation coefficient of water\n• CT numbers are represented in Hounsfield units (HU).\n\n\n\n\n                                                                    14"
+      },
+      {
+        "page": 15,
+        "text": "Image Reconstruction in CT (3)\n• Fan beam reconstruction\n  - The modern CT scanner has X-ray beam subtending an angle\n     of 45-60, far from being parallel rays.\n  - Sorting the acquired data from different projections into a set\n     of ‘synthetic projections’, as if it were parallel to the detector\n  - Using filtered backprojection algorithm to reconstruct the\n     image\n\n\n\n\n                                                                    15"
+      },
+      {
+        "page": 16,
+        "text": "Image Reconstruction in CT (4)\n•    Helical CT reconstruction\n    - M : number of angles acquired\n      over 360 degrees\n    - Repeated acquisition of data at the\n      same angles.\n    - Pitch of helix :\n    - The projection at position z0 and at\n      the angle j.\n    - Linear interpolation to find an estimate of the projection\n\n\n\n    - The fan-beam reconstruction formula for reconstruction\n                                                                   16"
+      },
+      {
+        "page": 17,
+        "text": "Pre-processing data corrections\n• Beam Hardening\n  - Effective X-ray energy increases as passing through patients\n     (greater attenuations at lower energy)  Apparent decrease\n     in CT number in the center of the body\n  - Filtering or correction algorithm based on distance of X-ray\n     beams to travel in the tissue.\n• Differences in sensitivities of individual detectors and channels :\n  correction with a calibration scan for a phantom with uniform\n  attenuation coefficient.\n\n\n\n\n                                                                   17"
+      },
+      {
+        "page": 18,
+        "text": "Dual-source and Dual Energy CT\n• Dual-source CT\n  - Adding a second X-ray tube/detector into the scanner\n  - Reducing rotation angle  temporal resolution increases by a\n    factor of 2\n\n\n\n\n• Dual-energy CT\n  - Two different sources having two different energy levels.\n  - Typically kVp of 140 keV and 80 keV.\n  - Clinical example : distinguish bone from contrast agent (e.g.\n    differentiate microcalcifications)\n  - Decomposition of contributions from iodine, bone, soft-tissue18"
+      },
+      {
+        "page": 19,
+        "text": "Digital X-ray Tomosynthesis\n• Hybrid of planar radiography and CT\n• Relatively a new technique\n• Chest tomosynthesis : detecting small pulmorary nodules and\n  breast imaging\n\n\n\n\n• 0.6 mm focal spot, short X-ray exposure (Low radiation dose)\n• Typically 61 projection images are acquired\n• More sophisticated forms of backprojection or iterative\n  algorithms are used because of limited angular coverage      19"
+      },
+      {
+        "page": 20,
+        "text": "Radiation Dose (1)\n• Strict guidelines on radiation dose of a single study and annual\n  accumulation\n• Two different types of radiation effects : deterministic and\n  Stochastic\n• Deterministic effects\n  - Direct cellular damage leading to a loss in tissue function.\n  - High radiation dose above a certain threshold level\n• Stochastic effects\n  - Genetic mutations caused by chromosomal damage that\n     can cause cancer\n  - The higher the dose the stronger the effects\n  - Can occur at a low radiation dose (no threshold level)\n  - The greatest concern in normal X-ray procedures.             20"
+      },
+      {
+        "page": 21,
+        "text": "Radiation Dose (2)\n• Absorbed dose (D) = radiation energy (E) per kg of tissue.\n• Unit of D : grays (Gy) = 1 Joule / kg\n• Equivalent dose (HT) in a tissue (biological effectiveness of\n  radiation)\n\n• DT,R : mean absorbed dose in tissue (T) with mass (mT) from a\n  given amount of radiation R and radiation weighting factor wR\n  (equals 1 for both X-rays and gamma rays)\n• Unit of HT : J/kg, typically reported as sieverts (Sv) or\n  millesieverts (mSv)\n• Conventionally “sievert” is used mostly for stochastic effects,\n  not for high radiation doses causing deterministic effects,\n  which are typically represented with grays.\n                                                                    21"
+      },
+      {
+        "page": 22,
+        "text": "Radiation Dose (3)\n• Some tissues are more sensitive to radiation damage than\n  others  necessity of definition of effective dose\n• Effective dose (E) :\n\n\n\n\n                                                             22"
+      },
+      {
+        "page": 23,
+        "text": "Radiation Dose (4)\n• Radiation dose in CT defined by FDA\n  - CT dose index (CTDI) for a fourteen-slice examination\n\n                                    where N is number of slices,\n    Dz is absorbed dose at position z, T is slice thickness.\n  - CTDI100 :\n                                              where Dsingle,z is dose\n    absorbed in air assessed with a 10-cm pencil dose chamber.\n  - Weighted CTDI (CTDIw) : CTDI100 depends on position within\n    the scan plane.\n\n  - Helical CT :\n• Limit on annual radiation dose in USA : 50 mSv                    23"
+      },
+      {
+        "page": 24,
+        "text": "Clinical Applications of CT\n• Cerebral scans : Chronic and acute head and brain scans\n  - Internal bleeding, tissue edema, skull fracture\n  - Tumor diagnosis with contrast agent injection\n• Pulmonary disease : Detection of lung nodules and cancers\n• Liver imaging : Dynamic imaging after iodinated contrast\n  agent injection\n• Cardiac imaging : iodinated contrast agent. Calcification.\n\n\n\n\n                                                               24"
+      }
+    ]
+  },
+  {
+    "id": "Week07_NuclearMedicine1_261013_091615",
+    "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+    "pageCount": 11,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n            Week 7\n       Nuclear Medicine 1\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "Nuclear Medicine (1)\n• The signal sources, radiotracers, are injected\n  intravenously.\n\n• How much, how rapidly, and where the uptake of\n  radiotracers occurs are factors for clinical diagnosis.\n\n• Three major categories of nuclear medicine\n\n  -   Planar scintigraphy\n\n  -   single photon emission computed tomography (SPECT)\n\n  -   positron emission tomography (PET)\n                                                            2"
+      },
+      {
+        "page": 3,
+        "text": "Terminology (1)\n• Nucleons : Protons and Neutrons\n• Atomic number Z : number of protons\n• Mass number A : number of nucleons\n• Nuclide : any unique combination of protons and\n  neutrons, typically denoted by      or X-A\n• Radionuclide : an unstable nuclide that can undergo\n  radioactive decay\n   About 253 stable and about 86 unstable nuclides\n  naturally exist on earth.\n\n                                                        3"
+      },
+      {
+        "page": 4,
+        "text": "Terminology (2)\n• Isotopes : Atoms with the same atomic number but different\n  mass number (different numbers of neutrons)\n   chemically identical (same protons and electrons)\n• Isotones : Atoms with the same number of neutrons but\n  different mass number (different numbers of protons)\n• Isobars : Atoms with the same mass number but different\n  atomic numbers (different numbers of neutrons)\n• Isomers : Atoms with the same atomic and mass number (i.e.,\n  the same nuclide) but with different energy levels\n\n      Designation     Isotopes   Isotones    Isobars   Isomers\n    Characteristics   Proton #   Neutron #   Mass #    Energy\n       Example           ,           ,        ,   ,       ,\n                                                                 4"
+      },
+      {
+        "page": 5,
+        "text": "Nuclear Medicine (2)\n• Planar scintigraphy\n\n  - Imaging distribution of radioactive material in a 2D image\n\n  - Analogue to a planar X-ray scan\n\n  - Whole body screening for tumors, particularly bone and\n     metastatic tumors\n\n  - The most common radiotracers : chemical complexes of\n     technetium (99mTc) emitting mono-energetic -rays at\n     140keV\n\n                                                                 5"
+      },
+      {
+        "page": 6,
+        "text": "Nuclear Medicine (3)\n• Single photon emission computed tomography (SPECT)\n\n  - A series of contiguous 2D images of the distribution of\n     the radiotracers measured at multiple angles.\n\n  - Direct analogy between planar X-ray/CT and planar\n     scintigraphy/SPECT\n\n  - The same radiotracers as planar scintigraphy\n\n  - Comprising 75% of the total nuclear medicine\n\n  - Most commonly used for myocardial perfusion\n     (comprising 60% of total SPECT studies)\n                                                              6"
+      },
+      {
+        "page": 7,
+        "text": "Nuclear Medicine (4)\n• Positron emission tomography (PET)\n\n - Injection of different types of radiotracers emitting positrons\n    (positively charged electrons)\n\n - Positrons annihilate with electrons within the body, emitting\n    -rays with an energy of 511 keV.\n\n - Different radiotracers sensing different metabolic information\n\n - PET-CT combination is more common than PET alone.\n\n - PET/CT system requires a cyclotron generating radiotracers.\n\n                                                                 7"
+      },
+      {
+        "page": 8,
+        "text": "Gamma Camera\n• Both planar scintigraphy and SPECT use gamma camera for\n  detection of -rays\n• One single static gamma camera for planar scintigraphy. Two\n  or three rotating gamma cameras for SPECT\n\n\n\n\n                                                                8"
+      },
+      {
+        "page": 9,
+        "text": "Radioactivity and Radiotracer Half-life\n• Radioactive isotope : material undergoes a spontaneous change in the\n  composition of the nucleus, termed a ‘disintegration’, emitting energy.\n• Radioactivity (Q) : number of disintegration per second, or time rate of\n  change in number of radioactive nuclei.\n\n\n\n•  : decay constant (different depending on radionuclide)\n• Radioactivity unit : curies (Ci), 1 Ci = 3.7x1010 disintegrations per sec.\n  or 1 mCi = 3.7x107 disintegrations per sec.\n• Half life (1/2) : the time it takes for the radioactivity to decrease by a\n  factor of 2, i.e.,\n• Biological half life (1/2, bio) : how long the tracer remains in the body\n• Effective half life :\n                                                                                9"
+      },
+      {
+        "page": 10,
+        "text": "Properties of Radiotracers for Nuclear\n              Medicine (1)\n• Ideal properties of radiotracers for nuclear medicine\n  - Half life : Short enough to produce significant radioactivity without\n     a large initial dose. Long enough to avoid significant decay before\n     post-injection delay allowing time for the tracer to distribute in the\n     relevant organs.\n  - Emission of a mono-energetic -ray without emission of alpha or\n     beta particles  distinguishing unscattered -rays from Compton\n     scattered -rays and decreasing the radiation dose.\n  - The energy of -rays should be > ~100 keV, for -rays to travel\n     through the body and reach the detector\n  - The energy of -rays should be < ~200 keV, for -rays not to\n     penetrate lead septa in collimator\n  - High uptake in the organ of interest and low non-specific uptake in\n     the rest of the body.\n                                                                        10"
+      },
+      {
+        "page": 11,
+        "text": "Properties of Radiotracers for Nuclear\n              Medicine (2)\n• 99mTc\n  - used in over 90% of planar scintigraphy and SPECT studies.\n  - Exists in a metastable state,\n            1/2= 66 hours              1/2= 6 hours\n\n\n   - The energy of emitted  ray is 140 keV (mono-energetic)\n\n\n\n\n                                                                 11"
+      }
+    ]
+  },
+  {
+    "id": "Week07_NuclearMedicine2_261013_093530",
+    "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+    "pageCount": 19,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n            Week 7\n       Nuclear Medicine 2\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "Gamma Camera\n\n\n\n\n• Collimator, Scintillation Crystal, and Photomultiplier Tubes,\n  Pulse Height Analyzer, Anger Position Network, …                2"
+      },
+      {
+        "page": 3,
+        "text": "Collimator (1)\n• Similar to anti-scatter grid in X-ray imaging\n• -rays from any direction of body  Higher degree\n  of collimation is needed in nuclear medicine\n• High attenuation of -rays within the body\n• High proportion of -rays not being detected\n  (>99.9%)\n• Basic 6 Designs : Parallel hole, slanthole, converging,\n  diverging, fan-beam, and pinhole.\n• Different shapes provide different effects on SNR,\n  CNR, and spatial resolution\n                                                            3"
+      },
+      {
+        "page": 4,
+        "text": "Collimator (2)\n•       Parallel hole collimator\n\n\n\n\n    -     Surface produce higher spatial resolution\n          than center\n    -     Increasing spatial resolution : increasing L,\n                                                                              pinhole\n          decreasing d, gamma camera closer to the\n          patient.\n•       Slant-hole collimator : tilting angle. breast, cardiac imaging\n•       Converging collimator : focused toward body. Spatial resolution \n•       Diverging collimator : inverse of converging type. FOV  (e.g. Whole body imaging)\n•       Fan-beam collimator : converging + parallel (head-foot), brain and heart.\n•       Pinhole collimator : very small objects such as thyroid and parathyroid 4"
+      },
+      {
+        "page": 5,
+        "text": "Scintillation Crystal\n• -rays not absorbed in the body are detected in the scintillation\n  crystal and then converted into light.\n• The detector is a large single crystal of thallium-activated\n  sodium iodide (NaI(Tl)) with 40-50 cm diameter\n• -rays lose energy through photoelectric and Compton\n  interactions\n   population of excited electronic states\n   de-excitation ~230 nanoseconds later with emission of\n    photons with wavelength 415 nm and energy of ~4 eV (blue\n    light)\n   The amount of light is proportional to energy of -rays.\n• The thickness of scintillation crystal (~1cm) involves the tradeoff\n  between the spatial resolution and sensitivity (i.e., SNR). How?\n                                                                   5"
+      },
+      {
+        "page": 6,
+        "text": "Photomultiplier Tube (PMT) (1)\n• Every -ray hitting the scintillator generates a few\n   thousand photons with low energy (order of 1 eV)\n\n• Photomultiplier tube (PMT) amplifies and converts\n   the weak light signals into electrical signals.\n\n• Each PMT has diameter of 23cm\n\n• PMTs are hexagonally-close-packed.\n\n\n                                                         6"
+      },
+      {
+        "page": 7,
+        "text": "Photomultiplier Tube (PMT) (2)\n•   Things happening in each PMT\n     Photons from scintillation crystal\n     Photoelectric interaction in a photocathode in PMT\n     Free electrons are generated and accelerated to a metal\n      plate called dynode at 300V (1st stage amplification)\n     Several secondary electrons\n      per incident electron\n     Repetition of amplification\n      10 times at 100V\n     105106 electrons per\n      incident electron\n     Amplified current at output\n                                                                7"
+      },
+      {
+        "page": 8,
+        "text": "Anger Position Network (1)\n• A single scintillation event produces a flash of light  response\n  from many photomultiplier tubes.\n• The position (X,Y) of a scintillation event is encoded by the fact\n  that the amplitude of each tube’s response is inversely\n  proportional to its distance.\n• (0.0) : center of the crystal\n• k=1, …, K : indices for the photomultiplier tubes\n• (xk,yk) : positions of the photomultiplier tubes\n• ak : amplitudes of the tubes’ response to a scintillation event\n  can be viewed as samples of 2D distribution of light\n• Center of mass calculation to estimate (X,Y)\n\n                                                                   8"
+      },
+      {
+        "page": 9,
+        "text": "Anger Position Network (2)\n• The total mass Z (the mass of the light distribution), which\n  is also proportional to the total light output (Z-pulse).\n\n\n\n• The center of mass (X,Y) are calculated as\n\n\n\n• Above (X,Y,Z) represent the “heart” of an Anger camera.\n• Represent the location of the scintillation event (X,Y) and\n  the total light output (Z).\n\n\n                                                                 9"
+      },
+      {
+        "page": 10,
+        "text": "Anger Position Network (3)\n• Example : Consider an Anger camera with\n  3 x 3 photomultiplier tubes. The recorded\n  pulse heights of the tubes are 5, 10, 15, 10,\n  40, 30, 0, 5, 10 in the order of the tube\n  numbers.\n• (Q) What is the value of the Z-pulse?\n  What is the position of the event?\n\n\n\n\n                                                  10"
+      },
+      {
+        "page": 11,
+        "text": "Pulse Height Analyzer and Gating Circuit\n• A Compton scattered photon within the patient can be also detected\n  in the detector through the collimator.  mis-interpretation of the\n  source location\n• Compton-scattered photons can be distinguished from those that\n  arrive directly through a pulse height analyzer.\n   analyzing the energy deposited in the crystal via the Z-pulse, whose\n  height is proportional to the total energy deposited in the crystal.\n• Gating circuit : adjusting “offset pulse height windows” for\n  better uniformity\n\n\n\n\n                                                                      11"
+      },
+      {
+        "page": 12,
+        "text": "Acquisition Mode\n     • (a) list mode acquisition : continuous\n       recording of (X,Y,Z,t)  too much data\n     • (b) static frame mode acquisition : Finite\n       collection of discrete pixels  starting from\n       zero image and then incrementing the pixel\n       containing (X,Y) with each scintillation event\n     • (c) dynamic frame mode acquisition :\n       temporal succession of frame mode images.\n     • (d) multiple-gated acquisition :\n       Dynamic frame mode acquisition between\n       consecutive triggering signals (typically ECG).\n       Static frame mode acquisition (accumulation of\n       event counts) over the triggering signals.\n     • (e) whole body acquisition :\n       A series of static frame mode acquisitions in\n       space, covering the whole body            12"
+      },
+      {
+        "page": 13,
+        "text": "Image Quality of Nuclear Medicine\n• High intrinsic contrast because of no background -ray\n  emission from the body.\n• Large proportion of -rays are scattered in the body.\n• Severe collimation is required.\n• Small number of recorded events compared to X-rays\n• SNR is much lower than X-rays\n• Significant depth-dependent broadening induced by\n  collimation\n• Low-pass filtering to compensate for SNR further degrades\n  the spatial resolution.\n                                                              13"
+      },
+      {
+        "page": 14,
+        "text": "Imaging Quality (1) SNR\n•                   where N represents the total number of\n    detected -rays. ( the same as X-ray imaging)\n• Factors affecting SNR\n    - The amount of radiotracer administered,\n    - The time after administration at which imaging begins\n    - The amount of radiotracer accumulating in the organ of interest\n\n    - Total time of the scan\n    - Intrinsic sensitivity of gamma camera (collimator\n       efficiency, detector efficiency)\n    - Post-acquisition image filtering\n                                                                        14"
+      },
+      {
+        "page": 15,
+        "text": "Imaging Quality (1) SNR (cont.)\n• Collimator sensitivity : the longer the collimator holes (Leff),\n  fewer gamma ray photons will reach the scintillator crystal.\n\n\n\n\n  No dependence on z : Large z means larger area to pass a\nhole, which compensates for inverse square low of intensity\n• Detector efficiency : The thicker the crystals, the higher the\n  sensitivity (more photons are detected), but the poorer the\n  spatial resolution due to complex interaction between the\n  crystal, the photomultiplier tubes, etc.\n    Scintillation detectors typically have 10-50% efficiency for\nelectromagnetic radiation.                                        15"
+      },
+      {
+        "page": 16,
+        "text": "Imaging Quality (2) Resolution\n• Combination of two major instrument components\n\n\n\n\n• Gamma camera : intrinsic spatial resolution of gamma camera\n  - Thickness of the scintillation crystal\n  - Intrinsic resolution of the Anger position encoder\n  - Typical Rgamma values lie in the range of 3mm5mm.\n• Collimator\n  - Collimator type, depth within the body of the organ\n\n                                                            16"
+      },
+      {
+        "page": 17,
+        "text": "Imaging Quality (2) Resolution (cont.)\n\n• Collimator resolution\n\n\n\n   d: collimator hole diameter,\n   Leff : effective collimator hole length,\n    Collimator resolution gets worse with z but better with Leff.\n\n\n• Intrinsic resolution : error in estimation of (X,Y)  Compton\n  scattering in scintillation crystal, statistical fluctuation (noise)\n\n                                                                         17"
+      },
+      {
+        "page": 18,
+        "text": "Clinical Applications of Planar\n                Scintigraphy (1)\n• Previous brain scans performed with planar scintigraphy\n  has largely replaced by PET, CT, and MRI, and\n  ventilation/perfusion scans for evaluating pulmonary\n  embolism by multi-detector CT.\n• Major clinical application of planar scintigraphy is whole body\n  bone scanning : 20% of all nuclear medicine scans.\n\n• Planar scintigraphy scans of thyroid (갑상선), gastrointestinal\n  (GI) tract, liver and kidney with contrast agents\n                                                                18"
+      },
+      {
+        "page": 19,
+        "text": "Clinical Applications of Planar\n               Scintigraphy (2)\n• Whole body scanning using 99mTc\n  phosphonates (e.g. hydroxymethylene-\n  diphosphonate, HMDP, Osteoscan) for\n  detecting bone tumors and soft-tissue tumors\n  deforming and remodeling bone structure.\n\n• 23 hours after injection of the radiotracer.\n\n• Further localized scans are performed when\n  any suspected tumors are detected.\n\n• Signal voids in tumors (no delivery of tracers)   19"
+      }
+    ]
+  }
+]

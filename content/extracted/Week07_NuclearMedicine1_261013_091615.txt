@@ -1,0 +1,176 @@
+=== PDF PAGE 1 ===
+BiS 452
+     Biomedical Imaging
+         Fall 2026
+            Week 7
+       Nuclear Medicine 1
+          Sung-Hong Park, PhD
+Dept. of Bio and Brain Engineering, KAIST
+
+                                            1
+
+=== PDF PAGE 2 ===
+Nuclear Medicine (1)
+• The signal sources, radiotracers, are injected
+  intravenously.
+
+• How much, how rapidly, and where the uptake of
+  radiotracers occurs are factors for clinical diagnosis.
+
+• Three major categories of nuclear medicine
+
+  -   Planar scintigraphy
+
+  -   single photon emission computed tomography (SPECT)
+
+  -   positron emission tomography (PET)
+                                                            2
+
+=== PDF PAGE 3 ===
+Terminology (1)
+• Nucleons : Protons and Neutrons
+• Atomic number Z : number of protons
+• Mass number A : number of nucleons
+• Nuclide : any unique combination of protons and
+  neutrons, typically denoted by      or X-A
+• Radionuclide : an unstable nuclide that can undergo
+  radioactive decay
+   About 253 stable and about 86 unstable nuclides
+  naturally exist on earth.
+
+                                                        3
+
+=== PDF PAGE 4 ===
+Terminology (2)
+• Isotopes : Atoms with the same atomic number but different
+  mass number (different numbers of neutrons)
+   chemically identical (same protons and electrons)
+• Isotones : Atoms with the same number of neutrons but
+  different mass number (different numbers of protons)
+• Isobars : Atoms with the same mass number but different
+  atomic numbers (different numbers of neutrons)
+• Isomers : Atoms with the same atomic and mass number (i.e.,
+  the same nuclide) but with different energy levels
+
+      Designation     Isotopes   Isotones    Isobars   Isomers
+    Characteristics   Proton #   Neutron #   Mass #    Energy
+       Example           ,           ,        ,   ,       ,
+                                                                 4
+
+=== PDF PAGE 5 ===
+Nuclear Medicine (2)
+• Planar scintigraphy
+
+  - Imaging distribution of radioactive material in a 2D image
+
+  - Analogue to a planar X-ray scan
+
+  - Whole body screening for tumors, particularly bone and
+     metastatic tumors
+
+  - The most common radiotracers : chemical complexes of
+     technetium (99mTc) emitting mono-energetic -rays at
+     140keV
+
+                                                                 5
+
+=== PDF PAGE 6 ===
+Nuclear Medicine (3)
+• Single photon emission computed tomography (SPECT)
+
+  - A series of contiguous 2D images of the distribution of
+     the radiotracers measured at multiple angles.
+
+  - Direct analogy between planar X-ray/CT and planar
+     scintigraphy/SPECT
+
+  - The same radiotracers as planar scintigraphy
+
+  - Comprising 75% of the total nuclear medicine
+
+  - Most commonly used for myocardial perfusion
+     (comprising 60% of total SPECT studies)
+                                                              6
+
+=== PDF PAGE 7 ===
+Nuclear Medicine (4)
+• Positron emission tomography (PET)
+
+ - Injection of different types of radiotracers emitting positrons
+    (positively charged electrons)
+
+ - Positrons annihilate with electrons within the body, emitting
+    -rays with an energy of 511 keV.
+
+ - Different radiotracers sensing different metabolic information
+
+ - PET-CT combination is more common than PET alone.
+
+ - PET/CT system requires a cyclotron generating radiotracers.
+
+                                                                 7
+
+=== PDF PAGE 8 ===
+Gamma Camera
+• Both planar scintigraphy and SPECT use gamma camera for
+  detection of -rays
+• One single static gamma camera for planar scintigraphy. Two
+  or three rotating gamma cameras for SPECT
+
+
+
+
+                                                                8
+
+=== PDF PAGE 9 ===
+Radioactivity and Radiotracer Half-life
+• Radioactive isotope : material undergoes a spontaneous change in the
+  composition of the nucleus, termed a ‘disintegration’, emitting energy.
+• Radioactivity (Q) : number of disintegration per second, or time rate of
+  change in number of radioactive nuclei.
+
+
+
+•  : decay constant (different depending on radionuclide)
+• Radioactivity unit : curies (Ci), 1 Ci = 3.7x1010 disintegrations per sec.
+  or 1 mCi = 3.7x107 disintegrations per sec.
+• Half life (1/2) : the time it takes for the radioactivity to decrease by a
+  factor of 2, i.e.,
+• Biological half life (1/2, bio) : how long the tracer remains in the body
+• Effective half life :
+                                                                                9
+
+=== PDF PAGE 10 ===
+Properties of Radiotracers for Nuclear
+              Medicine (1)
+• Ideal properties of radiotracers for nuclear medicine
+  - Half life : Short enough to produce significant radioactivity without
+     a large initial dose. Long enough to avoid significant decay before
+     post-injection delay allowing time for the tracer to distribute in the
+     relevant organs.
+  - Emission of a mono-energetic -ray without emission of alpha or
+     beta particles  distinguishing unscattered -rays from Compton
+     scattered -rays and decreasing the radiation dose.
+  - The energy of -rays should be > ~100 keV, for -rays to travel
+     through the body and reach the detector
+  - The energy of -rays should be < ~200 keV, for -rays not to
+     penetrate lead septa in collimator
+  - High uptake in the organ of interest and low non-specific uptake in
+     the rest of the body.
+                                                                        10
+
+=== PDF PAGE 11 ===
+Properties of Radiotracers for Nuclear
+              Medicine (2)
+• 99mTc
+  - used in over 90% of planar scintigraphy and SPECT studies.
+  - Exists in a metastable state,
+            1/2= 66 hours              1/2= 6 hours
+
+
+   - The energy of emitted  ray is 140 keV (mono-energetic)
+
+
+
+
+                                                                 11

@@ -1,0 +1,107 @@
+{
+  "id": "Week01_2_SignalsSystems_261014_213214",
+  "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+  "pageCount": 25,
+  "pages": [
+    {
+      "page": 1,
+      "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n             Week 1\n     2. Signals and Systems\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+    },
+    {
+      "page": 2,
+      "text": "Continuous vs Discrete Signals\n• A continuous signal (waveform) x(t) has values for all\npoints in some (possibly infinite) interval.\n• A discrete signal (data sequence) x[n] has values for\nonly discrete points.\n\n\n\n\n                                                       2"
+    },
+    {
+      "page": 3,
+      "text": "Input Scaling\n\n\n\n\n                3"
+    },
+    {
+      "page": 4,
+      "text": "Input Reversal\n\n\n\n\n• The same as input scaling, but with b = 1\n\n\n                                               4"
+    },
+    {
+      "page": 5,
+      "text": "Input Shift\n\n\n\n\n              5"
+    },
+    {
+      "page": 6,
+      "text": "Point Impulse (Unit Impulse)\n p(t)                                     (t)\n          1/           0\n                                                   1 (area)\n                  t                                     t\n/2      /2\n• infinite at t=0\n• zero when t0\n• Sum of total area is 1.\n• often called Dirac delta function and denoted as (t).\n• Any pulse that has area 1 and is too short and too high\nto be displayed.\n• The definition of (t) doesn’t have to be based on a\nrectangular shape (e.g. Gaussian, sinc).                      6"
+    },
+    {
+      "page": 7,
+      "text": "Shifted Impulse and Sampling\nShifted Impulse                       Sampling Property\n                                        x(t) (t)\n  (t)               x(t)           = x() (t)\n\n\n            1 (area)                               x() (area)\n              t                   t                  t\n                                             \n\n\n                                                          7"
+    },
+    {
+      "page": 8,
+      "text": "Two-Dimensional Signals\n\n             • Pixel : 2D\n             • Voxel : 3D\n             • In this chapter, 2D\n               signals will be\n               discussed extensively.\n             • Restriction to 1D or\n               extension to 3D is\n               straightforward in\n               most cases.\n\n                                    8"
+    },
+    {
+      "page": 9,
+      "text": "2D Point Impulse (Unit Impulse)\n\n\n1D\n\n\n\n\n2D\n\n                                  9"
+    },
+    {
+      "page": 10,
+      "text": "2D Point Impulse (Unit Impulse) (cont.)\n\n                                    Shifted\n Point\n                                     Point\nImpulse\n                                   Impulse\n\n\n  Line                             Sampling\nImpulse                            Function\n\n\n                                       10"
+    },
+    {
+      "page": 11,
+      "text": "Properties of 2D Point Impulse\n\nSifting Property\n\n\n\nScaling Property\n\n\n Even Function\n                                      11"
+    },
+    {
+      "page": 12,
+      "text": "Line Impulse\n                                   A linelike object is\n                                   useful to assess\n                                   resolution of a\n                                   projection imaging\n                                   system.\n\n\n\n\n 1-D impulse function “spread out” on the line L(l,)\n                                                          12"
+    },
+    {
+      "page": 13,
+      "text": "Impulse Train (Comb) and Sampling\n              Functions\n              • Sampling : Picking off values on a grid\n                or matrix of points\n              • Typical sampling points\n                CT : 1024 x 1024, MRI : 256 x 256\n\n\n\n\nSampling\nFunctions\n                                                   13"
+    },
+    {
+      "page": 14,
+      "text": "Rect and Sinc Functions\n\n\n\n\n                          14"
+    },
+    {
+      "page": 15,
+      "text": "Exponential and Sinusoidal Signals\n\n\n\n\n                                 15"
+    },
+    {
+      "page": 16,
+      "text": "Separable Signals\n\n\n Examples\n\n\n\n\n• For separable signals, 2D operations reduce to\n  simpler consecutive 1D operations.\n                                                   16"
+    },
+    {
+      "page": 17,
+      "text": "Periodic Signals\n• f(x,y) is a periodic signal if there exist two\n  positive constants X and Y such that\n\n\n• Examples\n\n\n\n\n                                                   17"
+    },
+    {
+      "page": 18,
+      "text": "Systems\n• Classified according to the types of input and output signals\n• Continuous system has continuous inputs and outputs.\n   – AM or FM radio\n   – Many biological signals are continuous in itself.\n   – etc\n\n• Discrete system has discrete inputs and outputs.\n   – PC computer\n   – Many devices for biological signals and images record data\n     as discrete.\n   – etc\n                                                                  18"
+    },
+    {
+      "page": 19,
+      "text": "Linear Systems\n\n\n\n\n                 19"
+    },
+    {
+      "page": 20,
+      "text": "System Properties: Shift Invariance\n    • A system is shift-invariant if a shift in the input produces\n    the same shift in the output. For a system F\n                             g(x,y)=F(f(x,y))\n    implies that\n                             g(x-x0,y-y0)=F(f(x-x0,y-y0))\n    for any shift x0 and y0.\n\n    • Also implies that the delay x0 and y0 and the system F are\n    commutable.\n\nf    Delay                   g             f                   Delay          g\n                      F                            F\n     (x0,y0)                                                   (x0,y0)\n                                                                         20"
+    },
+    {
+      "page": 21,
+      "text": "Unit Impulse Response & Convolution\n\n • Unit impulse : building block of every waveform\n\n • Response of a linear shift-invariant (LSI) system\n to an impulse completely defines input-output\n properties of the system (impulse response).\n\n • The response of every LTI system to any input is\n convolution between the input and the impulse\n response.\n\n                                                       21"
+    },
+    {
+      "page": 22,
+      "text": "Unit Impulse Response& Convolution\n                     (1D Signals)\n• Signal representation as an integral of shifted impulses\n\n\n\n                                            h(t): output of system F\nx(t)              F            y(t)         for point impulse input\n               ( h(t) )                      Impulse response or\n                                            point spread function of F\n\n\n\n\n                                        Linearity\n                                        Time invariance\n       y(t) = x(t) ∗ h(t)             (Convolution)              22"
+    },
+    {
+      "page": 23,
+      "text": "Unit Impulse Response& Convolution\n                         (2D Signals)\n• For a system F, g(x,y)=F(f(x,y))\n• Let’s denote by h(x,y;,) the output of the system F to\ninput (x-,y-), i.e., h(x,y;,)=F((x-,y-))\n Impulse response or point spread function of system F\n     𝑔 𝑥, 𝑦   𝐹 𝑓 𝑥, 𝑦\n       𝐹         𝑓 𝜉, 𝜂 𝛿 𝑥      𝜉, 𝑦     𝜂 𝑑𝜉𝑑𝜂\n                                                        Linear\n              𝑓 𝜉, 𝜂 ⋅ 𝐹 𝛿 𝑥      𝜉, 𝑦     𝜂   ⋅ 𝑑𝜉𝑑𝜂\n                                                          Shift\n              𝑓 𝜉, 𝜂 ⋅ ℎ 𝑥      𝜉, 𝑦     𝜂 ⋅ 𝑑𝜉𝑑𝜂       Invariant\n     𝑔 𝑥, 𝑦   𝑓 𝑥, 𝑦 ∗ ℎ 𝑥, 𝑦\n\n                                                                 23"
+    },
+    {
+      "page": 24,
+      "text": "Convolution Properties\n• Commutativity\n\n\n\n• Superposition\n\n\n• Associativity\n\n\n\n\n                               24"
+    },
+    {
+      "page": 25,
+      "text": "Bounded Input Bounded Output (BIBO)\n              Stability\n  • An LSI system is stable if and only if h(x,y) is\n  absolutely integrable.\n\n\n\n\n   BIBO stability is important for accuracy and\n  diagnostic utility of biomedical imaging systems.\n\n\n                                                       25"
+    }
+  ]
+}

@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "sig-001",
+    "topic": "signals",
+    "type": "definition",
+    "prompt": "Which slide definition matches “continuous signal”?",
+    "answer": "has values for all points in some (possibly infinite) interval.",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 2,
+      "quote": "A continuous signal (waveform) x(t) has values for all points in some (possibly infinite) interval."
+    },
+    "options": [
+      "has values for all points in some (possibly infinite) interval.",
+      "has values for only discrete points.",
+      "Any pulse that has area 1 and is too short and too high to be displayed.",
+      "Picking off values on a grid or matrix of points"
+    ],
+    "conceptId": "sig-continuous-signal",
+    "label": "continuous signal"
+  },
+  {
+    "id": "sig-002",
+    "topic": "signals",
+    "type": "term",
+    "prompt": "has values for all points in some (possibly infinite) interval.",
+    "answer": "continuous signal",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 2,
+      "quote": "A continuous signal (waveform) x(t) has values for all points in some (possibly infinite) interval."
+    },
+    "aliases": [
+      "waveform"
+    ],
+    "conceptId": "sig-continuous-signal",
+    "label": "continuous signal"
+  },
+  {
+    "id": "sig-003",
+    "topic": "signals",
+    "type": "definition",
+    "prompt": "Which slide definition matches “discrete signal”?",
+    "answer": "has values for only discrete points.",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 2,
+      "quote": "A discrete signal (data sequence) x[n] has values for only discrete points."
+    },
+    "options": [
+      "has values for only discrete points.",
+      "Any pulse that has area 1 and is too short and too high to be displayed.",
+      "Picking off values on a grid or matrix of points",
+      "2D operations reduce to simpler consecutive 1D operations."
+    ],
+    "conceptId": "sig-discrete-signal",
+    "label": "discrete signal"
+  },
+  {
+    "id": "sig-004",
+    "topic": "signals",
+    "type": "term",
+    "prompt": "has values for only discrete points.",
+    "answer": "discrete signal",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 2,
+      "quote": "A discrete signal (data sequence) x[n] has values for only discrete points."
+    },
+    "aliases": [
+      "data sequence"
+    ],
+    "conceptId": "sig-discrete-signal",
+    "label": "discrete signal"
+  },
+  {
+    "id": "sig-005",
+    "topic": "signals",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Unit Impulse”?",
+    "answer": "Any pulse that has area 1 and is too short and too high to be displayed.",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 6,
+      "quote": "Any pulse that has area 1 and is too short and too high to be displayed."
+    },
+    "options": [
+      "Any pulse that has area 1 and is too short and too high to be displayed.",
+      "Picking off values on a grid or matrix of points",
+      "2D operations reduce to simpler consecutive 1D operations.",
+      "has continuous inputs and outputs."
+    ],
+    "conceptId": "sig-impulse",
+    "label": "Unit Impulse"
+  },
+  {
+    "id": "sig-006",
+    "topic": "signals",
+    "type": "term",
+    "prompt": "Any pulse that has area 1 and is too short and too high to be displayed.",
+    "answer": "Unit Impulse",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 6,
+      "quote": "Any pulse that has area 1 and is too short and too high to be displayed."
+    },
+    "aliases": [
+      "Point Impulse",
+      "Dirac delta function"
+    ],
+    "conceptId": "sig-impulse",
+    "label": "Unit Impulse"
+  },
+  {
+    "id": "sig-007",
+    "topic": "signals",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Sampling”?",
+    "answer": "Picking off values on a grid or matrix of points",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 13,
+      "quote": "Sampling : Picking off values on a grid or matrix of points"
+    },
+    "options": [
+      "Picking off values on a grid or matrix of points",
+      "2D operations reduce to simpler consecutive 1D operations.",
+      "has continuous inputs and outputs.",
+      "has discrete inputs and outputs."
+    ],
+    "conceptId": "sig-sampling",
+    "label": "Sampling"
+  },
+  {
+    "id": "sig-008",
+    "topic": "signals",
+    "type": "term",
+    "prompt": "Picking off values on a grid or matrix of points",
+    "answer": "Sampling",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 13,
+      "quote": "Sampling : Picking off values on a grid or matrix of points"
+    },
+    "conceptId": "sig-sampling",
+    "label": "Sampling"
+  },
+  {
+    "id": "sig-009",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "What simplification do separable signals allow for 2D operations?",
+    "answer": "2D operations reduce to simpler consecutive 1D operations.",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 16,
+      "quote": "For separable signals, 2D operations reduce to simpler consecutive 1D operations."
+    },
+    "options": [
+      "2D operations reduce to simpler consecutive 1D operations.",
+      "has continuous inputs and outputs.",
+      "has discrete inputs and outputs.",
+      "a shift in the input produces the same shift in the output."
+    ],
+    "conceptId": "sig-separable",
+    "label": "Separable signal operations"
+  },
+  {
+    "id": "sig-011",
+    "topic": "signals",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Continuous system”?",
+    "answer": "has continuous inputs and outputs.",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 18,
+      "quote": "Continuous system has continuous inputs and outputs."
+    },
+    "options": [
+      "has continuous inputs and outputs.",
+      "has discrete inputs and outputs.",
+      "a shift in the input produces the same shift in the output.",
+      "Decomposition of a signal into complex exponential signals"
+    ],
+    "conceptId": "sig-continuous-system",
+    "label": "Continuous system"
+  },
+  {
+    "id": "sig-012",
+    "topic": "signals",
+    "type": "term",
+    "prompt": "has continuous inputs and outputs.",
+    "answer": "Continuous system",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 18,
+      "quote": "Continuous system has continuous inputs and outputs."
+    },
+    "conceptId": "sig-continuous-system",
+    "label": "Continuous system"
+  },
+  {
+    "id": "sig-013",
+    "topic": "signals",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Discrete system”?",
+    "answer": "has discrete inputs and outputs.",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 18,
+      "quote": "Discrete system has discrete inputs and outputs."
+    },
+    "options": [
+      "has discrete inputs and outputs.",
+      "a shift in the input produces the same shift in the output.",
+      "Decomposition of a signal into complex exponential signals",
+      "Formation of a series of 1D projections from a 2D object"
+    ],
+    "conceptId": "sig-discrete-system",
+    "label": "Discrete system"
+  },
+  {
+    "id": "sig-014",
+    "topic": "signals",
+    "type": "term",
+    "prompt": "has discrete inputs and outputs.",
+    "answer": "Discrete system",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 18,
+      "quote": "Discrete system has discrete inputs and outputs."
+    },
+    "conceptId": "sig-discrete-system",
+    "label": "Discrete system"
+  },
+  {
+    "id": "sig-015",
+    "topic": "signals",
+    "type": "definition",
+    "prompt": "Which slide definition matches “shift-invariant”?",
+    "answer": "a shift in the input produces the same shift in the output.",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 20,
+      "quote": "A system is shift-invariant if a shift in the input produces the same shift in the output."
+    },
+    "options": [
+      "a shift in the input produces the same shift in the output.",
+      "Decomposition of a signal into complex exponential signals",
+      "Formation of a series of 1D projections from a 2D object",
+      "2D pictorial display of 2D Radon transform"
+    ],
+    "conceptId": "sig-shift-invariance",
+    "label": "shift-invariant"
+  },
+  {
+    "id": "sig-016",
+    "topic": "signals",
+    "type": "term",
+    "prompt": "a shift in the input produces the same shift in the output.",
+    "answer": "shift-invariant",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 20,
+      "quote": "A system is shift-invariant if a shift in the input produces the same shift in the output."
+    },
+    "aliases": [
+      "Shift Invariance"
+    ],
+    "conceptId": "sig-shift-invariance",
+    "label": "shift-invariant"
+  },
+  {
+    "id": "sig-017",
+    "topic": "signals",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Fourier transform”?",
+    "answer": "Decomposition of a signal into complex exponential signals",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 3,
+      "quote": "Fourier transform : Decomposition of a signal into complex exponential signals"
+    },
+    "options": [
+      "Decomposition of a signal into complex exponential signals",
+      "Formation of a series of 1D projections from a 2D object",
+      "2D pictorial display of 2D Radon transform",
+      "Assigning the same intensity along the projection line"
+    ],
+    "conceptId": "sig-fourier",
+    "label": "Fourier transform"
+  },
+  {
+    "id": "sig-018",
+    "topic": "signals",
+    "type": "term",
+    "prompt": "Decomposition of a signal into complex exponential signals",
+    "answer": "Fourier transform",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 3,
+      "quote": "Fourier transform : Decomposition of a signal into complex exponential signals"
+    },
+    "aliases": [
+      "Fourier Transform"
+    ],
+    "conceptId": "sig-fourier",
+    "label": "Fourier transform"
+  },
+  {
+    "id": "sig-019",
+    "topic": "signals",
+    "type": "definition",
+    "prompt": "Which slide definition matches “2D Radon transform”?",
+    "answer": "Formation of a series of 1D projections from a 2D object",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 22,
+      "quote": "Formation of a series of 1D projections from a 2D object  2D Radon transform"
+    },
+    "options": [
+      "Formation of a series of 1D projections from a 2D object",
+      "2D pictorial display of 2D Radon transform",
+      "Assigning the same intensity along the projection line",
+      "Backprojection summation image"
+    ],
+    "conceptId": "sig-radon",
+    "label": "2D Radon transform"
+  },
+  {
+    "id": "sig-020",
+    "topic": "signals",
+    "type": "term",
+    "prompt": "Formation of a series of 1D projections from a 2D object",
+    "answer": "2D Radon transform",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 22,
+      "quote": "Formation of a series of 1D projections from a 2D object  2D Radon transform"
+    },
+    "conceptId": "sig-radon",
+    "label": "2D Radon transform"
+  },
+  {
+    "id": "sig-021",
+    "topic": "signals",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Sinogram”?",
+    "answer": "2D pictorial display of 2D Radon transform",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 22,
+      "quote": "Sinogram : 2D pictorial display of 2D Radon transform"
+    },
+    "options": [
+      "2D pictorial display of 2D Radon transform",
+      "Assigning the same intensity along the projection line",
+      "Backprojection summation image",
+      "has values for all points in some (possibly infinite) interval."
+    ],
+    "conceptId": "sig-sinogram",
+    "label": "Sinogram"
+  },
+  {
+    "id": "sig-022",
+    "topic": "signals",
+    "type": "term",
+    "prompt": "2D pictorial display of 2D Radon transform",
+    "answer": "Sinogram",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 22,
+      "quote": "Sinogram : 2D pictorial display of 2D Radon transform"
+    },
+    "conceptId": "sig-sinogram",
+    "label": "Sinogram"
+  },
+  {
+    "id": "sig-023",
+    "topic": "signals",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Backprojection image”?",
+    "answer": "Assigning the same intensity along the projection line",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 26,
+      "quote": "Backprojection image : Assigning the same intensity along the projection line"
+    },
+    "options": [
+      "Assigning the same intensity along the projection line",
+      "Backprojection summation image",
+      "has values for all points in some (possibly infinite) interval.",
+      "has values for only discrete points."
+    ],
+    "conceptId": "sig-backprojection-image",
+    "label": "Backprojection image"
+  },
+  {
+    "id": "sig-024",
+    "topic": "signals",
+    "type": "term",
+    "prompt": "Assigning the same intensity along the projection line",
+    "answer": "Backprojection image",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 26,
+      "quote": "Backprojection image : Assigning the same intensity along the projection line"
+    },
+    "conceptId": "sig-backprojection-image",
+    "label": "Backprojection image"
+  },
+  {
+    "id": "sig-025",
+    "topic": "signals",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Laminogram”?",
+    "answer": "Backprojection summation image",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 26,
+      "quote": "Backprojection summation image : Laminogram"
+    },
+    "options": [
+      "Backprojection summation image",
+      "has values for all points in some (possibly infinite) interval.",
+      "has values for only discrete points.",
+      "Any pulse that has area 1 and is too short and too high to be displayed."
+    ],
+    "conceptId": "sig-laminogram",
+    "label": "Laminogram"
+  },
+  {
+    "id": "sig-026",
+    "topic": "signals",
+    "type": "term",
+    "prompt": "Backprojection summation image",
+    "answer": "Laminogram",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 26,
+      "quote": "Backprojection summation image : Laminogram"
+    },
+    "conceptId": "sig-laminogram",
+    "label": "Laminogram"
+  },
+  {
+    "id": "sig-027",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "Which data element does the Two-Dimensional Signals slide explicitly label as 2D?",
+    "answer": "Pixel",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 8,
+      "quote": "Pixel : 2D"
+    },
+    "options": [
+      "Pixel",
+      "Voxel",
+      "Line Impulse",
+      "Point Impulse"
+    ],
+    "conceptId": "sig-pixel",
+    "label": "Pixel dimensionality"
+  },
+  {
+    "id": "sig-028",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "Which data element does the Two-Dimensional Signals slide explicitly label as 3D?",
+    "answer": "Voxel",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 8,
+      "quote": "Voxel : 3D"
+    },
+    "options": [
+      "Voxel",
+      "Pixel",
+      "Line Impulse",
+      "Point Impulse"
+    ],
+    "conceptId": "sig-voxel",
+    "label": "Voxel dimensionality"
+  },
+  {
+    "id": "sig-029",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "What is the sum of total area of a unit impulse?",
+    "answer": "1",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 6,
+      "quote": "Sum of total area is 1."
+    },
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "conceptId": "sig-impulse-area",
+    "label": "Unit impulse area"
+  },
+  {
+    "id": "sig-030",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "What completely defines the input-output properties of a linear shift-invariant system?",
+    "answer": "Response of a linear shift-invariant (LSI) system to an impulse",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 21,
+      "quote": "Response of a linear shift-invariant (LSI) system to an impulse completely defines input-output properties of the system (impulse response)."
+    },
+    "options": [
+      "Response of a linear shift-invariant (LSI) system to an impulse",
+      "Decomposition of a signal into complex exponential signals",
+      "Picking off values on a grid or matrix of points",
+      "Backprojection summation image"
+    ],
+    "conceptId": "sig-lsi-response",
+    "label": "LSI system characterization"
+  },
+  {
+    "id": "sig-031",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "Which condition makes an LSI system stable, according to the slide?",
+    "answer": "h(x,y) is absolutely integrable.",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 25,
+      "quote": "An LSI system is stable if and only if h(x,y) is absolutely integrable."
+    },
+    "options": [
+      "h(x,y) is absolutely integrable.",
+      "has continuous inputs and outputs.",
+      "has discrete inputs and outputs.",
+      "2D operations reduce to simpler consecutive 1D operations."
+    ],
+    "conceptId": "sig-bibo",
+    "label": "BIBO stability"
+  },
+  {
+    "id": "sig-032",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "What happens when a signal is reversed in space?",
+    "answer": "Reversing a signal in space also reverses its Fourier transform.",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 8,
+      "quote": "Reversing a signal in space also reverses its Fourier transform."
+    },
+    "options": [
+      "Reversing a signal in space also reverses its Fourier transform.",
+      "The 2D FT can be calculated using two simpler 1D FTs, as follows.",
+      "1D FT of a projection is a slice of the 2D FT of the object.",
+      "The projections are independent of the angle."
+    ],
+    "conceptId": "sig-fourier-reversal",
+    "label": "Fourier reversal"
+  },
+  {
+    "id": "sig-033",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "How can a 2D Fourier transform be calculated, according to the separability slide?",
+    "answer": "using two simpler 1D FTs",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 12,
+      "quote": "The 2D FT can be calculated using two simpler 1D FTs, as follows."
+    },
+    "options": [
+      "using two simpler 1D FTs",
+      "Sampling",
+      "Backprojection",
+      "Summation"
+    ],
+    "conceptId": "sig-ft-separability",
+    "label": "Fourier separability"
+  },
+  {
+    "id": "sig-034",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "Which imaging methods require reconstruction of a 2D image from a series of 1D projections?",
+    "answer": "CT, SPECT, and PET",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 22,
+      "quote": "CT, SPECT, and PET require reconstruction of a 2D image from a series of 1D projections."
+    },
+    "options": [
+      "CT, SPECT, and PET",
+      "AM or FM radio",
+      "PC computer",
+      "MRI"
+    ],
+    "conceptId": "sig-projection-modalities",
+    "label": "Projection imaging modalities"
+  },
+  {
+    "id": "sig-035",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "What does circular symmetry imply about projections in the Radon-transform example?",
+    "answer": "The projections are independent of the angle.",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 24,
+      "quote": "Circularly symmetric  The projections are independent of the angle."
+    },
+    "options": [
+      "The projections are independent of the angle.",
+      "1D FT of a projection is a slice of the 2D FT of the object.",
+      "Reversing a signal in space also reverses its Fourier transform.",
+      "2D operations reduce to simpler consecutive 1D operations."
+    ],
+    "conceptId": "sig-radon-symmetry",
+    "label": "Circular symmetry"
+  },
+  {
+    "id": "sig-036",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "Which statement is the projection-slice theorem?",
+    "answer": "1D FT of a projection is a slice of the 2D FT of the object.",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 28,
+      "quote": "1D FT of a projection is a slice of the 2D FT of the object."
+    },
+    "options": [
+      "1D FT of a projection is a slice of the 2D FT of the object.",
+      "The projections are independent of the angle.",
+      "Reversing a signal in space also reverses its Fourier transform.",
+      "The 2D FT can be calculated using two simpler 1D FTs, as follows."
+    ],
+    "conceptId": "sig-projection-slice",
+    "label": "Projection-slice theorem"
+  },
+  {
+    "id": "sig-037",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "Which filter multiplies the FT of a projection in the basic filtered-backprojection step on the slide?",
+    "answer": "a high-pass filter (ramp function)",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 30,
+      "quote": "The FT of the projection g(l,) is multiplied by a high-pass filter (ramp function) and inverse Fourier transformed."
+    },
+    "options": [
+      "a high-pass filter (ramp function)",
+      "Unit Impulse",
+      "Low-pass filter",
+      "Sampling Functions"
+    ],
+    "conceptId": "sig-ramp-filter",
+    "label": "Filtered backprojection filter"
+  },
+  {
+    "id": "sig-038",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "When is convolution backprojection more efficient, according to the slide?",
+    "answer": "If the impulse response is narrow",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 31,
+      "quote": "If the impulse response is narrow, convolution backprojection is more efficient."
+    },
+    "options": [
+      "If the impulse response is narrow",
+      "Circularly symmetric",
+      "has continuous inputs and outputs.",
+      "has discrete inputs and outputs."
+    ],
+    "conceptId": "sig-convolution-efficiency",
+    "label": "Convolution backprojection"
+  },
+  {
+    "id": "sig-039",
+    "topic": "signals",
+    "type": "order",
+    "prompt": "Arrange the three major steps for reconstruction of an image from its sinogram.",
+    "answer": [
+      "Filtering",
+      "Backprojection",
+      "Summation"
+    ],
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 33,
+      "quote": "1. Filtering, 2. Backprojection, 3. Summation"
+    },
+    "conceptId": "sig-reconstruction-steps",
+    "label": "Reconstruction steps"
+  },
+  {
+    "id": "sig-040",
+    "topic": "signals",
+    "type": "order",
+    "prompt": "Arrange the Fourier method for reconstruction, beginning with the sinogram.",
+    "answer": [
+      "Sinogram",
+      "Applying 1D FT to each projection",
+      "Getting F(u,v) in Polar coordinate",
+      "Getting F(u,v) in Cartesian coordinate",
+      "Applying inverse 2D FT to get f(x,y)"
+    ],
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 29,
+      "quote": "Sinogram ( g(l,) ) Applying 1D FT to each projection to get G(,) Getting F(u,v) in Polar coordinate ( F(,) )  Getting F(u,v) in Cartesian coordinate ( F(cos,sin) )  Applying inverse 2D FT to get f(x,y)"
+    },
+    "conceptId": "sig-fourier-reconstruction",
+    "label": "Fourier reconstruction sequence"
+  },
+  {
+    "id": "iq-001",
+    "topic": "quality",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Sensitivity”?",
+    "answer": "the number of true positives divided by the sum of the true positives and false negatives",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 4,
+      "quote": "Sensitivity : the number of true positives divided by the sum of the true positives and false negatives"
+    },
+    "options": [
+      "the number of true positives divided by the sum of the true positives and false negatives",
+      "the number of true negatives divided by the sum of the number of true negatives and false positives",
+      "the number of correct diagnoses divided by the total number of diagnoses",
+      "the smallest distance between two features such that they can be individually resolved rather than appearing as one larger shape."
+    ],
+    "conceptId": "iq-sensitivity",
+    "label": "Sensitivity"
+  },
+  {
+    "id": "iq-002",
+    "topic": "quality",
+    "type": "term",
+    "prompt": "the number of true positives divided by the sum of the true positives and false negatives",
+    "answer": "Sensitivity",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 4,
+      "quote": "Sensitivity : the number of true positives divided by the sum of the true positives and false negatives"
+    },
+    "conceptId": "iq-sensitivity",
+    "label": "Sensitivity"
+  },
+  {
+    "id": "iq-003",
+    "topic": "quality",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Specificity”?",
+    "answer": "the number of true negatives divided by the sum of the number of true negatives and false positives",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 4,
+      "quote": "Specificity : the number of true negatives divided by the sum of the number of true negatives and false positives"
+    },
+    "options": [
+      "the number of true negatives divided by the sum of the number of true negatives and false positives",
+      "the number of correct diagnoses divided by the total number of diagnoses",
+      "the smallest distance between two features such that they can be individually resolved rather than appearing as one larger shape.",
+      "Measurement of 1D projection of an medical imaging system"
+    ],
+    "conceptId": "iq-specificity",
+    "label": "Specificity"
+  },
+  {
+    "id": "iq-004",
+    "topic": "quality",
+    "type": "term",
+    "prompt": "the number of true negatives divided by the sum of the number of true negatives and false positives",
+    "answer": "Specificity",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 4,
+      "quote": "Specificity : the number of true negatives divided by the sum of the number of true negatives and false positives"
+    },
+    "conceptId": "iq-specificity",
+    "label": "Specificity"
+  },
+  {
+    "id": "iq-005",
+    "topic": "quality",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Accuracy”?",
+    "answer": "the number of correct diagnoses divided by the total number of diagnoses",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 4,
+      "quote": "Accuracy : the number of correct diagnoses divided by the total number of diagnoses"
+    },
+    "options": [
+      "the number of correct diagnoses divided by the total number of diagnoses",
+      "the smallest distance between two features such that they can be individually resolved rather than appearing as one larger shape.",
+      "Measurement of 1D projection of an medical imaging system",
+      "Width of line spread function"
+    ],
+    "conceptId": "iq-accuracy",
+    "label": "Accuracy"
+  },
+  {
+    "id": "iq-006",
+    "topic": "quality",
+    "type": "term",
+    "prompt": "the number of correct diagnoses divided by the total number of diagnoses",
+    "answer": "Accuracy",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 4,
+      "quote": "Accuracy : the number of correct diagnoses divided by the total number of diagnoses"
+    },
+    "conceptId": "iq-accuracy",
+    "label": "Accuracy"
+  },
+  {
+    "id": "iq-007",
+    "topic": "quality",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Spatial Resolution”?",
+    "answer": "the smallest distance between two features such that they can be individually resolved rather than appearing as one larger shape.",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 6,
+      "quote": "Spatial Resolution : the smallest distance between two features such that they can be individually resolved rather than appearing as one larger shape."
+    },
+    "options": [
+      "the smallest distance between two features such that they can be individually resolved rather than appearing as one larger shape.",
+      "Measurement of 1D projection of an medical imaging system",
+      "Width of line spread function",
+      "3D definition of LSF. output image of a 3D point impulse"
+    ],
+    "conceptId": "iq-resolution",
+    "label": "Spatial Resolution"
+  },
+  {
+    "id": "iq-008",
+    "topic": "quality",
+    "type": "term",
+    "prompt": "the smallest distance between two features such that they can be individually resolved rather than appearing as one larger shape.",
+    "answer": "Spatial Resolution",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 6,
+      "quote": "Spatial Resolution : the smallest distance between two features such that they can be individually resolved rather than appearing as one larger shape."
+    },
+    "conceptId": "iq-resolution",
+    "label": "Spatial Resolution"
+  },
+  {
+    "id": "iq-009",
+    "topic": "quality",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Line Spread Function”?",
+    "answer": "Measurement of 1D projection of an medical imaging system",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 7,
+      "quote": "Line Spread Function (LSF) : Measurement of 1D projection of an medical imaging system"
+    },
+    "options": [
+      "Measurement of 1D projection of an medical imaging system",
+      "Width of line spread function",
+      "3D definition of LSF. output image of a 3D point impulse",
+      "the Fourier transform of PSF."
+    ],
+    "conceptId": "iq-lsf",
+    "label": "Line Spread Function"
+  },
+  {
+    "id": "iq-010",
+    "topic": "quality",
+    "type": "term",
+    "prompt": "Measurement of 1D projection of an medical imaging system",
+    "answer": "Line Spread Function",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 7,
+      "quote": "Line Spread Function (LSF) : Measurement of 1D projection of an medical imaging system"
+    },
+    "aliases": [
+      "Line Spread Function (LSF)",
+      "LSF"
+    ],
+    "conceptId": "iq-lsf",
+    "label": "Line Spread Function"
+  },
+  {
+    "id": "iq-011",
+    "topic": "quality",
+    "type": "choice",
+    "prompt": "Which width measure does the line spread function slide consider the best spatial resolution?",
+    "answer": "full-width at half maximum (FWHM)",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 7,
+      "quote": "Width of line spread function : full-width at half maximum (FWHM), considered as the best spatial resolution."
+    },
+    "options": [
+      "full-width at half maximum (FWHM)",
+      "mean of the region of interest.",
+      "the Fourier transform of PSF.",
+      "Number of color levels or graytone levels used to express an medical image"
+    ],
+    "conceptId": "iq-fwhm",
+    "label": "LSF width measure"
+  },
+  {
+    "id": "iq-013",
+    "topic": "quality",
+    "type": "definition",
+    "prompt": "Which slide definition matches “point spread function”?",
+    "answer": "3D definition of LSF. output image of a 3D point impulse",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 9,
+      "quote": "point spread function (PSF) : 3D definition of LSF. output image of a 3D point impulse"
+    },
+    "options": [
+      "3D definition of LSF. output image of a 3D point impulse",
+      "the Fourier transform of PSF.",
+      "any type of random fluctuation in an image",
+      "Relative strength of signal f with respect to that of noise N."
+    ],
+    "conceptId": "iq-psf",
+    "label": "point spread function"
+  },
+  {
+    "id": "iq-014",
+    "topic": "quality",
+    "type": "term",
+    "prompt": "3D definition of LSF. output image of a 3D point impulse",
+    "answer": "point spread function",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 9,
+      "quote": "point spread function (PSF) : 3D definition of LSF. output image of a 3D point impulse"
+    },
+    "aliases": [
+      "PSF",
+      "point spread function (PSF)",
+      "Point Spread Function"
+    ],
+    "conceptId": "iq-psf",
+    "label": "point spread function"
+  },
+  {
+    "id": "iq-015",
+    "topic": "quality",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Modulation transfer function”?",
+    "answer": "the Fourier transform of PSF.",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 10,
+      "quote": "Modulation transfer function (MTF) is the Fourier transform of PSF."
+    },
+    "options": [
+      "the Fourier transform of PSF.",
+      "any type of random fluctuation in an image",
+      "Relative strength of signal f with respect to that of noise N.",
+      "Converting analogue signals to digital images, in order to process, store, and transfer them using computers."
+    ],
+    "conceptId": "iq-mtf",
+    "label": "Modulation transfer function"
+  },
+  {
+    "id": "iq-016",
+    "topic": "quality",
+    "type": "term",
+    "prompt": "the Fourier transform of PSF.",
+    "answer": "Modulation transfer function",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 10,
+      "quote": "Modulation transfer function (MTF) is the Fourier transform of PSF."
+    },
+    "aliases": [
+      "MTF",
+      "Modulation transfer function (MTF)",
+      "Modulation Transfer Function"
+    ],
+    "conceptId": "iq-mtf",
+    "label": "Modulation transfer function"
+  },
+  {
+    "id": "iq-017",
+    "topic": "quality",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Noise”?",
+    "answer": "any type of random fluctuation in an image",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 12,
+      "quote": "Noise : any type of random fluctuation in an image"
+    },
+    "options": [
+      "any type of random fluctuation in an image",
+      "Relative strength of signal f with respect to that of noise N.",
+      "Converting analogue signals to digital images, in order to process, store, and transfer them using computers.",
+      "Number of color levels or graytone levels used to express an medical image"
+    ],
+    "conceptId": "iq-noise",
+    "label": "Noise"
+  },
+  {
+    "id": "iq-018",
+    "topic": "quality",
+    "type": "term",
+    "prompt": "any type of random fluctuation in an image",
+    "answer": "Noise",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 12,
+      "quote": "Noise : any type of random fluctuation in an image"
+    },
+    "conceptId": "iq-noise",
+    "label": "Noise"
+  },
+  {
+    "id": "iq-019",
+    "topic": "quality",
+    "type": "definition",
+    "prompt": "Which slide definition matches “SNR”?",
+    "answer": "Relative strength of signal f with respect to that of noise N.",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 13,
+      "quote": "SNR definition : Relative strength of signal f with respect to that of noise N."
+    },
+    "options": [
+      "Relative strength of signal f with respect to that of noise N.",
+      "Converting analogue signals to digital images, in order to process, store, and transfer them using computers.",
+      "Number of color levels or graytone levels used to express an medical image",
+      "Features that do not represent valid anatomical or functional objects."
+    ],
+    "conceptId": "iq-snr",
+    "label": "SNR"
+  },
+  {
+    "id": "iq-020",
+    "topic": "quality",
+    "type": "term",
+    "prompt": "Relative strength of signal f with respect to that of noise N.",
+    "answer": "SNR",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 13,
+      "quote": "SNR definition : Relative strength of signal f with respect to that of noise N."
+    },
+    "aliases": [
+      "Signal to Noise Ratio",
+      "Signal to Noise Ratio (SNR)"
+    ],
+    "conceptId": "iq-snr",
+    "label": "SNR"
+  },
+  {
+    "id": "iq-021",
+    "topic": "quality",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Analogue to Digital Converters”?",
+    "answer": "Converting analogue signals to digital images, in order to process, store, and transfer them using computers.",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 18,
+      "quote": "Converting analogue signals to digital images, in order to process, store, and transfer them using computers."
+    },
+    "options": [
+      "Converting analogue signals to digital images, in order to process, store, and transfer them using computers.",
+      "Number of color levels or graytone levels used to express an medical image",
+      "Features that do not represent valid anatomical or functional objects.",
+      "inability of a medical imaging system to give an accurate impression of the shape, size, and/or position of objects of interest."
+    ],
+    "conceptId": "iq-adc",
+    "label": "Analogue to Digital Converters"
+  },
+  {
+    "id": "iq-022",
+    "topic": "quality",
+    "type": "term",
+    "prompt": "Converting analogue signals to digital images, in order to process, store, and transfer them using computers.",
+    "answer": "Analogue to Digital Converters",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 18,
+      "quote": "Converting analogue signals to digital images, in order to process, store, and transfer them using computers."
+    },
+    "conceptId": "iq-adc",
+    "label": "Analogue to Digital Converters"
+  },
+  {
+    "id": "iq-023",
+    "topic": "quality",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Dynamic Range”?",
+    "answer": "Number of color levels or graytone levels used to express an medical image",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 19,
+      "quote": "Number of color levels or graytone levels used to express an medical image"
+    },
+    "options": [
+      "Number of color levels or graytone levels used to express an medical image",
+      "Features that do not represent valid anatomical or functional objects.",
+      "inability of a medical imaging system to give an accurate impression of the shape, size, and/or position of objects of interest.",
+      "the number of true positives divided by the sum of the true positives and false negatives"
+    ],
+    "conceptId": "iq-dynamic-range",
+    "label": "Dynamic Range"
+  },
+  {
+    "id": "iq-024",
+    "topic": "quality",
+    "type": "term",
+    "prompt": "Number of color levels or graytone levels used to express an medical image",
+    "answer": "Dynamic Range",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 19,
+      "quote": "Number of color levels or graytone levels used to express an medical image"
+    },
+    "conceptId": "iq-dynamic-range",
+    "label": "Dynamic Range"
+  },
+  {
+    "id": "iq-025",
+    "topic": "quality",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Artifacts”?",
+    "answer": "Features that do not represent valid anatomical or functional objects.",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 20,
+      "quote": "Artifacts : Features that do not represent valid anatomical or functional objects."
+    },
+    "options": [
+      "Features that do not represent valid anatomical or functional objects.",
+      "inability of a medical imaging system to give an accurate impression of the shape, size, and/or position of objects of interest.",
+      "the number of true positives divided by the sum of the true positives and false negatives",
+      "the number of true negatives divided by the sum of the number of true negatives and false positives"
+    ],
+    "conceptId": "iq-artifacts",
+    "label": "Artifacts"
+  },
+  {
+    "id": "iq-026",
+    "topic": "quality",
+    "type": "term",
+    "prompt": "Features that do not represent valid anatomical or functional objects.",
+    "answer": "Artifacts",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 20,
+      "quote": "Artifacts : Features that do not represent valid anatomical or functional objects."
+    },
+    "conceptId": "iq-artifacts",
+    "label": "Artifacts"
+  },
+  {
+    "id": "iq-027",
+    "topic": "quality",
+    "type": "definition",
+    "prompt": "Which slide definition matches “Distortion”?",
+    "answer": "inability of a medical imaging system to give an accurate impression of the shape, size, and/or position of objects of interest.",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 20,
+      "quote": "Distortion : inability of a medical imaging system to give an accurate impression of the shape, size, and/or position of objects of interest."
+    },
+    "options": [
+      "inability of a medical imaging system to give an accurate impression of the shape, size, and/or position of objects of interest.",
+      "the number of true positives divided by the sum of the true positives and false negatives",
+      "the number of true negatives divided by the sum of the number of true negatives and false positives",
+      "the number of correct diagnoses divided by the total number of diagnoses"
+    ],
+    "conceptId": "iq-distortion",
+    "label": "Distortion"
+  },
+  {
+    "id": "iq-028",
+    "topic": "quality",
+    "type": "term",
+    "prompt": "inability of a medical imaging system to give an accurate impression of the shape, size, and/or position of objects of interest.",
+    "answer": "Distortion",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 20,
+      "quote": "Distortion : inability of a medical imaging system to give an accurate impression of the shape, size, and/or position of objects of interest."
+    },
+    "conceptId": "iq-distortion",
+    "label": "Distortion"
+  },
+  {
+    "id": "iq-029",
+    "topic": "quality",
+    "type": "choice",
+    "prompt": "Which acquired-data factor affects the resolving power of a medical imaging modality?",
+    "answer": "the quantity of data that is acquired (matrix size)",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 6,
+      "quote": "Two factors affecting the resolving power of medical imaging modality : 1. the instrumentation used to form the image 2. the quantity of data that is acquired (matrix size)"
+    },
+    "options": [
+      "the quantity of data that is acquired (matrix size)",
+      "the total number of diagnoses",
+      "the number of true negatives",
+      "the region with no meaningful signal"
+    ],
+    "conceptId": "iq-matrix",
+    "label": "Matrix size and resolution"
+  },
+  {
+    "id": "iq-030",
+    "topic": "quality",
+    "type": "choice",
+    "prompt": "How is the line spread function approximated on the slide?",
+    "answer": "a Gaussian function",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 8,
+      "quote": "Well-approximated as a Gaussian function"
+    },
+    "options": [
+      "a Gaussian function",
+      "a random variable",
+      "convolution of an image",
+      "spatial frequencies (lines/mm)"
+    ],
+    "conceptId": "iq-lsf-gaussian",
+    "label": "LSF approximation"
+  },
+  {
+    "id": "iq-031",
+    "topic": "quality",
+    "type": "choice",
+    "prompt": "What multiple of the LSF standard deviation is the imaging system resolution limitation?",
+    "answer": "2.36 times the standard deviation of LSF",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 8,
+      "quote": "2.36 times the standard deviation of LSF is the resolution limitation of the imaging system."
+    },
+    "options": [
+      "2.36 times the standard deviation of LSF",
+      "standard deviation of the region with no meaningful signal",
+      "mean of the region of interest.",
+      "the quantity of data that is acquired (matrix size)"
+    ],
+    "conceptId": "iq-lsf-resolution",
+    "label": "LSF standard deviation"
+  },
+  {
+    "id": "iq-032",
+    "topic": "quality",
+    "type": "choice",
+    "prompt": "What determines h(x,y,z), the point spread function?",
+    "answer": "instrumentation and data sampling",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 9,
+      "quote": "h(x,y,z) : determined by instrumentation and data sampling"
+    },
+    "options": [
+      "instrumentation and data sampling",
+      "contrast, SNR, and the spatial resolution",
+      "subject motion, metallic materials",
+      "shape, size, and/or position"
+    ],
+    "conceptId": "iq-psf-determinants",
+    "label": "PSF determinants"
+  },
+  {
+    "id": "iq-033",
+    "topic": "quality",
+    "type": "choice",
+    "prompt": "Which description applies to modulation transfer function?",
+    "answer": "Frequency-dependent measure",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 10,
+      "quote": "Frequency-dependent measure"
+    },
+    "options": [
+      "Frequency-dependent measure",
+      "Measurement of 1D projection of an medical imaging system",
+      "Number of color levels or graytone levels used to express an medical image",
+      "any type of random fluctuation in an image"
+    ],
+    "conceptId": "iq-mtf-frequency",
+    "label": "MTF measurement"
+  },
+  {
+    "id": "iq-034",
+    "topic": "quality",
+    "type": "choice",
+    "prompt": "How is Amplitude(f) typically measured for SNR?",
+    "answer": "mean of the region of interest.",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 13,
+      "quote": "Amplitude(f) is typically measured as mean of the region of interest."
+    },
+    "options": [
+      "mean of the region of interest.",
+      "standard deviation of the region with no meaningful signal",
+      "2.36 times the standard deviation of LSF",
+      "the total number of diagnoses"
+    ],
+    "conceptId": "iq-signal-amplitude",
+    "label": "Signal amplitude"
+  },
+  {
+    "id": "iq-035",
+    "topic": "quality",
+    "type": "choice",
+    "prompt": "For a region with no meaningful signal, how is Amplitude(N) typically measured?",
+    "answer": "standard deviation of the region with no meaningful signal",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 13,
+      "quote": "Amplitude(N) is typically measured as standard deviation of the region with no meaningful signal or the temporal standard deviation of the region of interest for repeated scans."
+    },
+    "options": [
+      "standard deviation of the region with no meaningful signal",
+      "mean of the region of interest.",
+      "2.36 times the standard deviation of LSF",
+      "the number of correct diagnoses"
+    ],
+    "conceptId": "iq-noise-amplitude",
+    "label": "Noise amplitude"
+  },
+  {
+    "id": "iq-036",
+    "topic": "quality",
+    "type": "choice",
+    "prompt": "Which factors does the slide say CNR depends on?",
+    "answer": "contrast, SNR, and the spatial resolution (partial volume effects).",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 14,
+      "quote": "CNR depends on contrast, SNR, and the spatial resolution (partial volume effects)."
+    },
+    "options": [
+      "contrast, SNR, and the spatial resolution (partial volume effects).",
+      "instrumentation and data sampling",
+      "subject motion, metallic materials",
+      "shape, size, and/or position"
+    ],
+    "conceptId": "iq-cnr-factors",
+    "label": "CNR factors"
+  },
+  {
+    "id": "iq-037",
+    "topic": "quality",
+    "type": "choice",
+    "prompt": "How can filtering be performed, according to the slide?",
+    "answer": "convolution of an image with a specified filter “kernel”.",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 17,
+      "quote": "Filtering can be performed as convolution of an image with a specified filter “kernel”."
+    },
+    "options": [
+      "convolution of an image with a specified filter “kernel”.",
+      "Converting analogue signals to digital images, in order to process, store, and transfer them using computers.",
+      "the Fourier transform of PSF.",
+      "Measurement of 1D projection of an medical imaging system"
+    ],
+    "conceptId": "iq-filtering",
+    "label": "Filtering operation"
+  },
+  {
+    "id": "iq-038",
+    "topic": "quality",
+    "type": "choice",
+    "prompt": "Which examples are named as sources of artifacts?",
+    "answer": "subject motion, metallic materials",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 20,
+      "quote": "Examples : subject motion, metallic materials, etc"
+    },
+    "options": [
+      "subject motion, metallic materials",
+      "instrumentation and data sampling",
+      "contrast, SNR, and the spatial resolution",
+      "shape, size, and/or position"
+    ],
+    "conceptId": "iq-artifact-examples",
+    "label": "Artifact sources"
+  },
+  {
+    "id": "sig-041",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "What is the response of every LTI system to any input?",
+    "answer": "convolution between the input and the impulse response.",
+    "source": {
+      "file": "Week01_2_SignalsSystems_261014_213214.pdf",
+      "page": 21,
+      "quote": "The response of every LTI system to any input is convolution between the input and the impulse response."
+    },
+    "options": [
+      "convolution between the input and the impulse response.",
+      "Decomposition of a signal into complex exponential signals",
+      "Picking off values on a grid or matrix of points",
+      "Assigning the same intensity along the projection line"
+    ],
+    "conceptId": "sig-lti-convolution",
+    "label": "LTI response"
+  },
+  {
+    "id": "sig-042",
+    "topic": "signals",
+    "type": "choice",
+    "prompt": "Which slide label gives both the frequency range and location for slow signal variation in space?",
+    "answer": "low frequencies (middle)",
+    "source": {
+      "file": "Week02_SignalsSystems2_261014_234118.pdf",
+      "page": 6,
+      "quote": "Slow signal variation in space (image)  low frequencies (middle)"
+    },
+    "options": [
+      "low frequencies (middle)",
+      "high frequencies (edge)",
+      "Frequency Domain",
+      "K-space"
+    ],
+    "conceptId": "sig-spatial-frequency",
+    "label": "Spatial variation and frequency"
+  },
+  {
+    "id": "iq-039",
+    "topic": "quality",
+    "type": "choice",
+    "prompt": "Which filter increases SNR while decreasing resolution?",
+    "answer": "Low-pass filter",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 16,
+      "quote": "Low-pass filter : SNR , resolution "
+    },
+    "options": [
+      "Low-pass filter",
+      "High-pass filter",
+      "Line Spread Function",
+      "Dynamic Range"
+    ],
+    "conceptId": "iq-pass-filter",
+    "label": "Filter tradeoffs"
+  },
+  {
+    "id": "iq-040",
+    "topic": "quality",
+    "type": "choice",
+    "prompt": "Which filter decreases SNR while increasing resolution?",
+    "answer": "High-pass filter",
+    "source": {
+      "file": "Week03_ImageQuality_261014_234710.pdf",
+      "page": 16,
+      "quote": "High-pass filter : SNR , resolution "
+    },
+    "options": [
+      "High-pass filter",
+      "Low-pass filter",
+      "Line Spread Function",
+      "Dynamic Range"
+    ],
+    "conceptId": "iq-pass-filter",
+    "label": "Filter tradeoffs"
+  }
+]

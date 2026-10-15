@@ -1,0 +1,452 @@
+=== PDF PAGE 1 ===
+BiS 452
+     Biomedical Imaging
+         Fall 2026
+               Week 2
+  1. Fourier Transform
+  2. Sampling
+  3. Filtered Backprojection
+          Sung-Hong Park, PhD
+Dept. of Bio and Brain Engineering, KAIST
+                                            1
+
+=== PDF PAGE 2 ===
+Fourier Transform
+
+
+
+
+                    2
+
+=== PDF PAGE 3 ===
+Fourier Transform
+• Fourier transform is an integral part of image
+processing for all the biomedical imaging modalities
+that we will discuss.
+• Fourier transform : Decomposition of a signal into
+complex exponential signals
+
+                                    Fourier Transform
+
+                                   Inverse Fourier Transform
+
+
+  For MRI,
+
+                                                         3
+
+=== PDF PAGE 4 ===
+Fourier Transform Pairs (1)
+
+
+
+
+                              4
+
+=== PDF PAGE 5 ===
+Fourier Transform Pairs (2)
+
+
+
+
+                              5
+
+=== PDF PAGE 6 ===
+Fourier Transform and MRI Images
+
+     Images
+
+
+       FT
+       
+
+
+
+ Frequency Domain
+     (K-space)
+
+
+
+
+• Slow signal variation in space (image)  low frequencies (middle)
+• Fast signal variation in space (image)  high frequencies (edge)6
+
+=== PDF PAGE 7 ===
+Linearity
+
+If
+
+
+Linearity
+
+
+
+
+                        7
+
+=== PDF PAGE 8 ===
+Scaling
+
+If
+
+
+ Scaling Property
+
+* If a=b=-1, then
+
+ Reversing a signal in space also reverses
+its Fourier transform.
+
+                                              8
+
+=== PDF PAGE 9 ===
+Convolution
+
+     If
+
+
+Convolution 1
+
+
+Convolution 2
+
+
+
+
+                              9
+
+=== PDF PAGE 10 ===
+Properties of Fourier Transform
+
+
+
+
+                                  10
+
+=== PDF PAGE 11 ===
+Example
+
+(Q) Calculate FT of
+
+
+
+
+                                Scaling
+
+                                Translation
+
+
+
+
+                                          11
+
+=== PDF PAGE 12 ===
+Separability
+The 2D FT
+can be calculated using two simpler 1D FTs, as follows.
+
+•
+
+•
+
+
+
+
+                                                    12
+
+=== PDF PAGE 13 ===
+System Input-Output Relationship
+              f(x,y)         System        g(x,y)
+              F(u,v)   h(x,y)  H(u,v)    G(u,v)
+
+
+• Decomposition of a signal into point impulses  Convolution
+
+
+
+• Decomposition of a signal into complex exponential signals
+  Fourier transform
+
+
+
+
+                                                               13
+
+=== PDF PAGE 14 ===
+Sampling
+
+
+
+
+           14
+
+=== PDF PAGE 15 ===
+Sampling (1)
+• Sampling (digitization) : To electronically store and
+process continuous signals using computers, we must
+transform them into collections of numbers.
+• f(x,y) : 2D continuous signal,
+• fd(m,n) : f(mx, ny),        for m,n = 0,1,2,…
+• x, y : sampling periods
+• 1/x, 1/y : sampling frequencies
+
+
+
+
+                                                          15
+
+=== PDF PAGE 16 ===
+Sampling (2)
+
+
+
+
+• Fewer samples : x and y , number of detectors ,
+scan time needed by a single detector , signal storage
+and processing requirement , partial volume effects 
+
+                                                     16
+
+=== PDF PAGE 17 ===
+Impulse Train (Comb) and Sampling
+              Functions
+              • Sampling : Picking off values on a grid
+                or matrix of points
+              • Typical sampling points
+                CT : 1024 x 1024, MRI : 256 x 256
+
+
+
+
+Sampling
+Functions
+                                                   17
+
+=== PDF PAGE 18 ===
+Sampling (3)
+
+
+
+
+• Given the discrete signal fd(m,n), we can calculate the
+continuous signal fs(x,y).
+• If we can reconstruct f(x,y) from fs(x,y), then we can also
+reconstruct f(x,y) from fd(m,n).
+• Relationship between f(x,y) and fs(x,y) determines the
+sampling property.                                              18
+
+=== PDF PAGE 19 ===
+Sampling (4)
+
+
+
+
+• The spectrum Fs(u,v) is calculated by shifting the spectrum
+F(u,v) to locations (m/x, n/y), for all m and n, and adding all
+shifted spectra and dividing the result by xy.                  19
+
+=== PDF PAGE 20 ===
+Nyquist Sampling Theorem
+ • Highest frequencies present in f(x,y) in the x and y
+   directions are U and V,
+x  1/2U and y  1/2V          x > 1/2U and y > 1/2V
+
+
+
+
+ • Nyquist sampling rate : maximum allowed x and y
+   without aliasing, i.e., x=1/2U and y=1/2V
+ • If sampling rate  Nyquist sampling rate, f(x,y) can be
+   reconstructed from fs(x,y)                                20
+
+=== PDF PAGE 21 ===
+Backprojection, Sinograms, and
+    Filtered Backprojection
+
+
+
+
+                                 21
+
+=== PDF PAGE 22 ===
+Rationale
+• CT, SPECT, and PET require reconstruction of a 2D
+  image from a series of 1D projections.
+• Formation of a series of 1D projections from a 2D
+  object  2D Radon transform
+• Sinogram : 2D pictorial display of 2D Radon
+  transform
+• Backprojection and Filtered backprojection
+  (inverse Radon transform) : Reconstruction of the
+  original 2D object from a series of 1D projections.
+• The theory can also be applied to MRI.                22
+
+=== PDF PAGE 23 ===
+2D Radon Transform
+• 2D Radon transform
+
+
+
+
+• f(x,y) : object that we wish to reconstruct
+• g(l,) is called 2D Radon transform of f(x,y).
+
+                                                   23
+
+=== PDF PAGE 24 ===
+An Example of Radon Transform
+• What is the 2D Radon Transform of the following
+  signal?
+
+
+
+(Answer) Circularly symmetric  The
+projections are independent of the angle.
+
+
+
+
+                                                    24
+
+=== PDF PAGE 25 ===
+Sinogram
+• Sinogram : an image of g(l,) with l and  as
+  rectilinear coordinates
+• Pictorial representation of the Radon transform
+  of f(x,y)
+
+
+
+
+                                                    25
+
+=== PDF PAGE 26 ===
+Backprojection
+• Backprojection image : Assigning the same
+  intensity along the projection line
+
+• Backprojection summation image : Laminogram
+
+
+  Backprojection Laminogram
+
+                                • Not correct
+                                • Blurring
+
+                                                26
+
+=== PDF PAGE 27 ===
+Projection-Slice Theorem (1)
+• Relationship between 1D FT of a projection and
+  2D FT of the object.
+• Let’s define the 1D FT of a projection, G(,)
+
+
+
+
+                                                   27
+
+=== PDF PAGE 28 ===
+Projection-Slice Theorem (2)
+
+
+
+
+•   1D FT of a projection is a slice of the 2D FT of the object.
+•   1D FT of the projection equals a line passing through the
+    origin of the 2D FT of the object at the same angle.
+                                                               28
+
+=== PDF PAGE 29 ===
+Fourier Method for Reconstruction
+
+• Sinogram ( g(l,) )
+Applying 1D FT to each projection to get G(,)
+Getting F(u,v) in Polar coordinate ( F(,) )
+ Getting F(u,v) in Cartesian coordinate ( F(cos,sin) )
+ Applying inverse 2D FT to get f(x,y)
+                        •   Not widely used in CT due to
+                            practical problems of
+                            interpolating polar data onto
+                            a Cartesian grid and need to
+                            use the inverse 2D FT           29
+
+=== PDF PAGE 30 ===
+Filtered Backprojection
+
+                                                           (Polar coordinate)
+
+                                                 (Projection-slice theorem)
+
+                                                   (and some works!!!)
+
+
+
+•   The FT of the projection g(l,) is multiplied by a high-pass filter
+    (ramp function) and inverse Fourier transformed.
+•   The filtered projection is backprojected (i.e., l=xcos+ysin), followed
+    by summation of all filtered projections.
+•   Significant improvements over Fourier method in speed and flexibility.
+•   Similar to Laminogram except the multiplication of       (that’s the
+                                                                          30
+    reason why Laminogram provides an image similar to the original one).
+
+=== PDF PAGE 31 ===
+Convolution Backprojection
+                                           (Filtered backprojection)
+
+                                       (Convolution property of FT)
+
+
+
+
+•   Convolution integral vs a pair of FTs with a multiplication
+    of a filter in-between.
+•   If the impulse response is narrow, convolution
+    backprojection is more efficient.
+                                                               31
+
+=== PDF PAGE 32 ===
+Windowing for Backprojection
+• c(l) does not exist, since  is not integrable  its
+  inverse FT is undefined.
+• Also     emphasizes noises and suppresses DC
+  signals.
+• In practice,     is windowed with a square,
+  Hamming, or cosine function.
+
+• It is customary to set the filter value (      ) at
+  =0 to a nonzero value, in order to reconstruct a
+  correct average image value.
+                                                        32
+
+=== PDF PAGE 33 ===
+Reconstruction Steps (1)
+    • Three major steps for reconstruction of an image
+      from its sinogram.
+      1. Filtering, 2. Backprojection, 3. Summation
+
+
+
+1
+
+
+
+
+2
+                                           3             33
+
+=== PDF PAGE 34 ===
+Reconstruction Steps (2)
+1. Windowed ramp filter
+  - In Fourier method, sampling rate is inversely
+proportional to    .  needs compensation with a ramp filter
+  - Filtered backprojection : implemented in frequency domain
+  - Convolution backprojection : implemented with convolution
+  - The background value is zero and there are negative values.
+
+2. Negative backprojection values permit the
+reconstruction of a zero value outside the region of
+the object.
+3. Summation can be performed as an accumulator.
+ Time and memory efficient processing                        34

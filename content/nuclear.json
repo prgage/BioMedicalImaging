@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "nuc-001",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Nucleons”?",
+    "answer": "Protons and Neutrons",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 3,
+      "quote": "Nucleons : Protons and Neutrons"
+    },
+    "options": [
+      "Protons and Neutrons",
+      "number of protons",
+      "number of nucleons",
+      "any unique combination of protons and neutrons"
+    ],
+    "conceptId": "nuc-nucleons"
+  },
+  {
+    "id": "nuc-002",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "Protons and Neutrons",
+    "answer": "Nucleons",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 3,
+      "quote": "Nucleons : Protons and Neutrons"
+    },
+    "conceptId": "nuc-nucleons"
+  },
+  {
+    "id": "nuc-003",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Atomic number Z”?",
+    "answer": "number of protons",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 3,
+      "quote": "Atomic number Z : number of protons"
+    },
+    "options": [
+      "number of protons",
+      "Protons and Neutrons",
+      "number of nucleons",
+      "any unique combination of protons and neutrons"
+    ],
+    "conceptId": "nuc-atomic-number"
+  },
+  {
+    "id": "nuc-004",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "number of protons",
+    "answer": "Atomic number Z",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 3,
+      "quote": "Atomic number Z : number of protons"
+    },
+    "conceptId": "nuc-atomic-number",
+    "aliases": [
+      "Atomic number",
+      "Z"
+    ]
+  },
+  {
+    "id": "nuc-005",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Mass number A”?",
+    "answer": "number of nucleons",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 3,
+      "quote": "Mass number A : number of nucleons"
+    },
+    "options": [
+      "number of nucleons",
+      "Protons and Neutrons",
+      "number of protons",
+      "any unique combination of protons and neutrons"
+    ],
+    "conceptId": "nuc-mass-number"
+  },
+  {
+    "id": "nuc-006",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "number of nucleons",
+    "answer": "Mass number A",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 3,
+      "quote": "Mass number A : number of nucleons"
+    },
+    "conceptId": "nuc-mass-number",
+    "aliases": [
+      "Mass number",
+      "A"
+    ]
+  },
+  {
+    "id": "nuc-007",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Nuclide”?",
+    "answer": "any unique combination of protons and neutrons",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 3,
+      "quote": "Nuclide : any unique combination of protons and neutrons"
+    },
+    "options": [
+      "any unique combination of protons and neutrons",
+      "Protons and Neutrons",
+      "number of protons",
+      "number of nucleons"
+    ],
+    "conceptId": "nuc-nuclide"
+  },
+  {
+    "id": "nuc-008",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "any unique combination of protons and neutrons",
+    "answer": "Nuclide",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 3,
+      "quote": "Nuclide : any unique combination of protons and neutrons"
+    },
+    "conceptId": "nuc-nuclide"
+  },
+  {
+    "id": "nuc-009",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Radionuclide”?",
+    "answer": "an unstable nuclide that can undergo radioactive decay",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 3,
+      "quote": "Radionuclide : an unstable nuclide that can undergo radioactive decay"
+    },
+    "options": [
+      "an unstable nuclide that can undergo radioactive decay",
+      "Protons and Neutrons",
+      "number of protons",
+      "number of nucleons"
+    ],
+    "conceptId": "nuc-radionuclide"
+  },
+  {
+    "id": "nuc-010",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "an unstable nuclide that can undergo radioactive decay",
+    "answer": "Radionuclide",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 3,
+      "quote": "Radionuclide : an unstable nuclide that can undergo radioactive decay"
+    },
+    "conceptId": "nuc-radionuclide"
+  },
+  {
+    "id": "nuc-011",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Isotopes”?",
+    "answer": "Atoms with the same atomic number but different mass number (different numbers of neutrons)",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 4,
+      "quote": "Isotopes : Atoms with the same atomic number but different mass number (different numbers of neutrons)"
+    },
+    "options": [
+      "Atoms with the same atomic number but different mass number (different numbers of neutrons)",
+      "Atoms with the same number of neutrons but different mass number (different numbers of protons)",
+      "Atoms with the same mass number but different atomic numbers (different numbers of neutrons)",
+      "Atoms with the same atomic and mass number (i.e., the same nuclide) but with different energy levels"
+    ],
+    "conceptId": "nuc-isotopes"
+  },
+  {
+    "id": "nuc-012",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "Atoms with the same atomic number but different mass number (different numbers of neutrons)",
+    "answer": "Isotopes",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 4,
+      "quote": "Isotopes : Atoms with the same atomic number but different mass number (different numbers of neutrons)"
+    },
+    "conceptId": "nuc-isotopes"
+  },
+  {
+    "id": "nuc-013",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Isotones”?",
+    "answer": "Atoms with the same number of neutrons but different mass number (different numbers of protons)",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 4,
+      "quote": "Isotones : Atoms with the same number of neutrons but different mass number (different numbers of protons)"
+    },
+    "options": [
+      "Atoms with the same atomic number but different mass number (different numbers of neutrons)",
+      "Atoms with the same number of neutrons but different mass number (different numbers of protons)",
+      "Atoms with the same mass number but different atomic numbers (different numbers of neutrons)",
+      "Atoms with the same atomic and mass number (i.e., the same nuclide) but with different energy levels"
+    ],
+    "conceptId": "nuc-isotones"
+  },
+  {
+    "id": "nuc-014",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "Atoms with the same number of neutrons but different mass number (different numbers of protons)",
+    "answer": "Isotones",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 4,
+      "quote": "Isotones : Atoms with the same number of neutrons but different mass number (different numbers of protons)"
+    },
+    "conceptId": "nuc-isotones"
+  },
+  {
+    "id": "nuc-015",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Isobars”?",
+    "answer": "Atoms with the same mass number but different atomic numbers (different numbers of neutrons)",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 4,
+      "quote": "Isobars : Atoms with the same mass number but different atomic numbers (different numbers of neutrons)"
+    },
+    "options": [
+      "Atoms with the same atomic number but different mass number (different numbers of neutrons)",
+      "Atoms with the same number of neutrons but different mass number (different numbers of protons)",
+      "Atoms with the same mass number but different atomic numbers (different numbers of neutrons)",
+      "Atoms with the same atomic and mass number (i.e., the same nuclide) but with different energy levels"
+    ],
+    "conceptId": "nuc-isobars"
+  },
+  {
+    "id": "nuc-016",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "Atoms with the same mass number but different atomic numbers (different numbers of neutrons)",
+    "answer": "Isobars",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 4,
+      "quote": "Isobars : Atoms with the same mass number but different atomic numbers (different numbers of neutrons)"
+    },
+    "conceptId": "nuc-isobars"
+  },
+  {
+    "id": "nuc-017",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Isomers”?",
+    "answer": "Atoms with the same atomic and mass number (i.e., the same nuclide) but with different energy levels",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 4,
+      "quote": "Isomers : Atoms with the same atomic and mass number (i.e., the same nuclide) but with different energy levels"
+    },
+    "options": [
+      "Atoms with the same atomic number but different mass number (different numbers of neutrons)",
+      "Atoms with the same number of neutrons but different mass number (different numbers of protons)",
+      "Atoms with the same mass number but different atomic numbers (different numbers of neutrons)",
+      "Atoms with the same atomic and mass number (i.e., the same nuclide) but with different energy levels"
+    ],
+    "conceptId": "nuc-isomers"
+  },
+  {
+    "id": "nuc-018",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "Atoms with the same atomic and mass number (i.e., the same nuclide) but with different energy levels",
+    "answer": "Isomers",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 4,
+      "quote": "Isomers : Atoms with the same atomic and mass number (i.e., the same nuclide) but with different energy levels"
+    },
+    "conceptId": "nuc-isomers"
+  },
+  {
+    "id": "nuc-019",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Radioactive isotope”?",
+    "answer": "material undergoes a spontaneous change in the composition of the nucleus, termed a ‘disintegration’, emitting energy.",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 9,
+      "quote": "Radioactive isotope : material undergoes a spontaneous change in the composition of the nucleus, termed a ‘disintegration’, emitting energy."
+    },
+    "options": [
+      "material undergoes a spontaneous change in the composition of the nucleus, termed a ‘disintegration’, emitting energy.",
+      "number of disintegration per second, or time rate of change in number of radioactive nuclei.",
+      "the time it takes for the radioactivity to decrease by a factor of 2",
+      "how long the tracer remains in the body"
+    ],
+    "conceptId": "nuc-radioactive-isotope"
+  },
+  {
+    "id": "nuc-020",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "material undergoes a spontaneous change in the composition of the nucleus, termed a ‘disintegration’, emitting energy.",
+    "answer": "Radioactive isotope",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 9,
+      "quote": "Radioactive isotope : material undergoes a spontaneous change in the composition of the nucleus, termed a ‘disintegration’, emitting energy."
+    },
+    "conceptId": "nuc-radioactive-isotope"
+  },
+  {
+    "id": "nuc-021",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Radioactivity (Q)”?",
+    "answer": "number of disintegration per second, or time rate of change in number of radioactive nuclei.",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 9,
+      "quote": "Radioactivity (Q) : number of disintegration per second, or time rate of change in number of radioactive nuclei."
+    },
+    "options": [
+      "material undergoes a spontaneous change in the composition of the nucleus, termed a ‘disintegration’, emitting energy.",
+      "number of disintegration per second, or time rate of change in number of radioactive nuclei.",
+      "the time it takes for the radioactivity to decrease by a factor of 2",
+      "how long the tracer remains in the body"
+    ],
+    "conceptId": "nuc-radioactivity"
+  },
+  {
+    "id": "nuc-022",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "number of disintegration per second, or time rate of change in number of radioactive nuclei.",
+    "answer": "Radioactivity (Q)",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 9,
+      "quote": "Radioactivity (Q) : number of disintegration per second, or time rate of change in number of radioactive nuclei."
+    },
+    "conceptId": "nuc-radioactivity",
+    "aliases": [
+      "Radioactivity",
+      "Q"
+    ]
+  },
+  {
+    "id": "nuc-023",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Half life”?",
+    "answer": "the time it takes for the radioactivity to decrease by a factor of 2",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 9,
+      "quote": "Half life (1/2) : the time it takes for the radioactivity to decrease by a factor of 2"
+    },
+    "options": [
+      "material undergoes a spontaneous change in the composition of the nucleus, termed a ‘disintegration’, emitting energy.",
+      "number of disintegration per second, or time rate of change in number of radioactive nuclei.",
+      "the time it takes for the radioactivity to decrease by a factor of 2",
+      "how long the tracer remains in the body"
+    ],
+    "conceptId": "nuc-half-life"
+  },
+  {
+    "id": "nuc-024",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "the time it takes for the radioactivity to decrease by a factor of 2",
+    "answer": "Half life",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 9,
+      "quote": "Half life (1/2) : the time it takes for the radioactivity to decrease by a factor of 2"
+    },
+    "conceptId": "nuc-half-life",
+    "aliases": [
+      "Half-life"
+    ]
+  },
+  {
+    "id": "nuc-025",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Biological half life”?",
+    "answer": "how long the tracer remains in the body",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 9,
+      "quote": "Biological half life (1/2, bio) : how long the tracer remains in the body"
+    },
+    "options": [
+      "material undergoes a spontaneous change in the composition of the nucleus, termed a ‘disintegration’, emitting energy.",
+      "number of disintegration per second, or time rate of change in number of radioactive nuclei.",
+      "the time it takes for the radioactivity to decrease by a factor of 2",
+      "how long the tracer remains in the body"
+    ],
+    "conceptId": "nuc-biological-half-life"
+  },
+  {
+    "id": "nuc-026",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "how long the tracer remains in the body",
+    "answer": "Biological half life",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 9,
+      "quote": "Biological half life (1/2, bio) : how long the tracer remains in the body"
+    },
+    "conceptId": "nuc-biological-half-life"
+  },
+  {
+    "id": "nuc-027",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “list mode acquisition”?",
+    "answer": "continuous recording of (X,Y,Z,t)",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 12,
+      "quote": "list mode acquisition : continuous recording of (X,Y,Z,t)"
+    },
+    "options": [
+      "continuous recording of (X,Y,Z,t)",
+      "Finite collection of discrete pixels",
+      "temporal succession of frame mode images.",
+      "Dynamic frame mode acquisition between consecutive triggering signals (typically ECG). Static frame mode acquisition (accumulation of event counts) over the triggering signals."
+    ],
+    "conceptId": "nuc-list-mode"
+  },
+  {
+    "id": "nuc-028",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "continuous recording of (X,Y,Z,t)",
+    "answer": "list mode acquisition",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 12,
+      "quote": "list mode acquisition : continuous recording of (X,Y,Z,t)"
+    },
+    "conceptId": "nuc-list-mode"
+  },
+  {
+    "id": "nuc-029",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “static frame mode acquisition”?",
+    "answer": "Finite collection of discrete pixels",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 12,
+      "quote": "static frame mode acquisition : Finite collection of discrete pixels"
+    },
+    "options": [
+      "Finite collection of discrete pixels",
+      "continuous recording of (X,Y,Z,t)",
+      "temporal succession of frame mode images.",
+      "Dynamic frame mode acquisition between consecutive triggering signals (typically ECG). Static frame mode acquisition (accumulation of event counts) over the triggering signals."
+    ],
+    "conceptId": "nuc-static-mode"
+  },
+  {
+    "id": "nuc-030",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "Finite collection of discrete pixels",
+    "answer": "static frame mode acquisition",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 12,
+      "quote": "static frame mode acquisition : Finite collection of discrete pixels"
+    },
+    "conceptId": "nuc-static-mode"
+  },
+  {
+    "id": "nuc-031",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “dynamic frame mode acquisition”?",
+    "answer": "temporal succession of frame mode images.",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 12,
+      "quote": "dynamic frame mode acquisition : temporal succession of frame mode images."
+    },
+    "options": [
+      "temporal succession of frame mode images.",
+      "continuous recording of (X,Y,Z,t)",
+      "Finite collection of discrete pixels",
+      "Dynamic frame mode acquisition between consecutive triggering signals (typically ECG). Static frame mode acquisition (accumulation of event counts) over the triggering signals."
+    ],
+    "conceptId": "nuc-dynamic-mode"
+  },
+  {
+    "id": "nuc-032",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "temporal succession of frame mode images.",
+    "answer": "dynamic frame mode acquisition",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 12,
+      "quote": "dynamic frame mode acquisition : temporal succession of frame mode images."
+    },
+    "conceptId": "nuc-dynamic-mode"
+  },
+  {
+    "id": "nuc-033",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “multiple-gated acquisition”?",
+    "answer": "Dynamic frame mode acquisition between consecutive triggering signals (typically ECG). Static frame mode acquisition (accumulation of event counts) over the triggering signals.",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 12,
+      "quote": "multiple-gated acquisition : Dynamic frame mode acquisition between consecutive triggering signals (typically ECG). Static frame mode acquisition (accumulation of event counts) over the triggering signals."
+    },
+    "options": [
+      "Dynamic frame mode acquisition between consecutive triggering signals (typically ECG). Static frame mode acquisition (accumulation of event counts) over the triggering signals.",
+      "continuous recording of (X,Y,Z,t)",
+      "Finite collection of discrete pixels",
+      "temporal succession of frame mode images."
+    ],
+    "conceptId": "nuc-gated-mode"
+  },
+  {
+    "id": "nuc-034",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "Dynamic frame mode acquisition between consecutive triggering signals (typically ECG). Static frame mode acquisition (accumulation of event counts) over the triggering signals.",
+    "answer": "multiple-gated acquisition",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 12,
+      "quote": "multiple-gated acquisition : Dynamic frame mode acquisition between consecutive triggering signals (typically ECG). Static frame mode acquisition (accumulation of event counts) over the triggering signals."
+    },
+    "conceptId": "nuc-gated-mode"
+  },
+  {
+    "id": "nuc-035",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “whole body acquisition”?",
+    "answer": "A series of static frame mode acquisitions in space, covering the whole body",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 12,
+      "quote": "whole body acquisition : A series of static frame mode acquisitions in space, covering the whole body"
+    },
+    "options": [
+      "A series of static frame mode acquisitions in space, covering the whole body",
+      "continuous recording of (X,Y,Z,t)",
+      "Finite collection of discrete pixels",
+      "temporal succession of frame mode images."
+    ],
+    "conceptId": "nuc-whole-body-mode"
+  },
+  {
+    "id": "nuc-036",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "A series of static frame mode acquisitions in space, covering the whole body",
+    "answer": "whole body acquisition",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 12,
+      "quote": "whole body acquisition : A series of static frame mode acquisitions in space, covering the whole body"
+    },
+    "conceptId": "nuc-whole-body-mode"
+  },
+  {
+    "id": "nuc-037",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Planar scintigraphy”?",
+    "answer": "Imaging distribution of radioactive material in a 2D image",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 5,
+      "quote": "Planar scintigraphy - Imaging distribution of radioactive material in a 2D image"
+    },
+    "options": [
+      "Imaging distribution of radioactive material in a 2D image",
+      "A series of contiguous 2D images of the distribution of the radiotracers measured at multiple angles.",
+      "Injection of different types of radiotracers emitting positrons (positively charged electrons)",
+      "amplifies and converts the weak light signals into electrical signals."
+    ],
+    "conceptId": "nuc-planar"
+  },
+  {
+    "id": "nuc-038",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "Imaging distribution of radioactive material in a 2D image",
+    "answer": "Planar scintigraphy",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 5,
+      "quote": "Planar scintigraphy - Imaging distribution of radioactive material in a 2D image"
+    },
+    "conceptId": "nuc-planar"
+  },
+  {
+    "id": "nuc-039",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Single photon emission computed tomography (SPECT)”?",
+    "answer": "A series of contiguous 2D images of the distribution of the radiotracers measured at multiple angles.",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 6,
+      "quote": "Single photon emission computed tomography (SPECT) - A series of contiguous 2D images of the distribution of the radiotracers measured at multiple angles."
+    },
+    "options": [
+      "A series of contiguous 2D images of the distribution of the radiotracers measured at multiple angles.",
+      "number of disintegration per second, or time rate of change in number of radioactive nuclei.",
+      "Injection of different types of radiotracers emitting positrons (positively charged electrons)",
+      "amplifies and converts the weak light signals into electrical signals."
+    ],
+    "conceptId": "nuc-spect"
+  },
+  {
+    "id": "nuc-040",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "A series of contiguous 2D images of the distribution of the radiotracers measured at multiple angles.",
+    "answer": "Single photon emission computed tomography (SPECT)",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 6,
+      "quote": "Single photon emission computed tomography (SPECT) - A series of contiguous 2D images of the distribution of the radiotracers measured at multiple angles."
+    },
+    "conceptId": "nuc-spect",
+    "aliases": [
+      "SPECT"
+    ]
+  },
+  {
+    "id": "nuc-041",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Positron emission tomography (PET)”?",
+    "answer": "Injection of different types of radiotracers emitting positrons (positively charged electrons)",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 7,
+      "quote": "Positron emission tomography (PET) - Injection of different types of radiotracers emitting positrons (positively charged electrons)"
+    },
+    "options": [
+      "Injection of different types of radiotracers emitting positrons (positively charged electrons)",
+      "number of disintegration per second, or time rate of change in number of radioactive nuclei.",
+      "A series of contiguous 2D images of the distribution of the radiotracers measured at multiple angles.",
+      "amplifies and converts the weak light signals into electrical signals."
+    ],
+    "conceptId": "nuc-pet"
+  },
+  {
+    "id": "nuc-042",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "Injection of different types of radiotracers emitting positrons (positively charged electrons)",
+    "answer": "Positron emission tomography (PET)",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 7,
+      "quote": "Positron emission tomography (PET) - Injection of different types of radiotracers emitting positrons (positively charged electrons)"
+    },
+    "conceptId": "nuc-pet",
+    "aliases": [
+      "PET"
+    ]
+  },
+  {
+    "id": "nuc-043",
+    "topic": "nuclear",
+    "type": "definition",
+    "prompt": "Which slide description matches “Photomultiplier tube (PMT)”?",
+    "answer": "amplifies and converts the weak light signals into electrical signals.",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 6,
+      "quote": "Photomultiplier tube (PMT) amplifies and converts the weak light signals into electrical signals."
+    },
+    "options": [
+      "amplifies and converts the weak light signals into electrical signals.",
+      "Imaging distribution of radioactive material in a 2D image",
+      "A series of contiguous 2D images of the distribution of the radiotracers measured at multiple angles.",
+      "Injection of different types of radiotracers emitting positrons (positively charged electrons)"
+    ],
+    "conceptId": "nuc-pmt"
+  },
+  {
+    "id": "nuc-044",
+    "topic": "nuclear",
+    "type": "term",
+    "prompt": "amplifies and converts the weak light signals into electrical signals.",
+    "answer": "Photomultiplier tube (PMT)",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 6,
+      "quote": "Photomultiplier tube (PMT) amplifies and converts the weak light signals into electrical signals."
+    },
+    "conceptId": "nuc-pmt",
+    "aliases": [
+      "PMT"
+    ]
+  },
+  {
+    "id": "nuc-045",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which collimator is associated with “tilting angle. breast, cardiac imaging” on the slide?",
+    "answer": "Slant-hole collimator",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 4,
+      "quote": "Slant-hole collimator : tilting angle. breast, cardiac imaging"
+    },
+    "options": [
+      "Slant-hole collimator",
+      "Converging collimator",
+      "Diverging collimator",
+      "Fan-beam collimator"
+    ],
+    "conceptId": "nuc-collimator-0"
+  },
+  {
+    "id": "nuc-046",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which collimator is described as “focused toward body” on the slide?",
+    "answer": "Converging collimator",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 4,
+      "quote": "Converging collimator : focused toward body. Spatial resolution "
+    },
+    "options": [
+      "Converging collimator",
+      "Slant-hole collimator",
+      "Diverging collimator",
+      "Fan-beam collimator"
+    ],
+    "conceptId": "nuc-collimator-1"
+  },
+  {
+    "id": "nuc-047",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which collimator is described as “inverse of converging type” on the slide?",
+    "answer": "Diverging collimator",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 4,
+      "quote": "Diverging collimator : inverse of converging type. FOV  (e.g. Whole body imaging)"
+    },
+    "options": [
+      "Diverging collimator",
+      "Slant-hole collimator",
+      "Converging collimator",
+      "Fan-beam collimator"
+    ],
+    "conceptId": "nuc-collimator-2"
+  },
+  {
+    "id": "nuc-048",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which collimator is associated with “converging + parallel (head-foot), brain and heart.” on the slide?",
+    "answer": "Fan-beam collimator",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 4,
+      "quote": "Fan-beam collimator : converging + parallel (head-foot), brain and heart."
+    },
+    "options": [
+      "Fan-beam collimator",
+      "Slant-hole collimator",
+      "Converging collimator",
+      "Diverging collimator"
+    ],
+    "conceptId": "nuc-collimator-3"
+  },
+  {
+    "id": "nuc-049",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which collimator is associated with “very small objects such as thyroid and parathyroid” on the slide?",
+    "answer": "Pinhole collimator",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 4,
+      "quote": "Pinhole collimator : very small objects such as thyroid and parathyroid"
+    },
+    "options": [
+      "Pinhole collimator",
+      "Slant-hole collimator",
+      "Converging collimator",
+      "Diverging collimator"
+    ],
+    "conceptId": "nuc-collimator-4"
+  },
+  {
+    "id": "nuc-050",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which gamma-camera arrangement does the slide associate with planar scintigraphy?",
+    "answer": "One single static gamma camera",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 8,
+      "quote": "One single static gamma camera"
+    },
+    "options": [
+      "One single static gamma camera",
+      "Two or three rotating gamma cameras",
+      "3 x 3 photomultiplier tubes",
+      "40-50 cm diameter"
+    ],
+    "conceptId": "nuc-planar-camera"
+  },
+  {
+    "id": "nuc-051",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which gamma-camera arrangement does the slide associate with SPECT?",
+    "answer": "Two or three rotating gamma cameras",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 8,
+      "quote": "Two or three rotating gamma cameras"
+    },
+    "options": [
+      "Two or three rotating gamma cameras",
+      "One single static gamma camera",
+      "3 x 3 photomultiplier tubes",
+      "40-50 cm diameter"
+    ],
+    "conceptId": "nuc-spect-camera"
+  },
+  {
+    "id": "nuc-052",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which energy is given for the mono-energetic emission of 99mTc?",
+    "answer": "140 keV (mono-energetic)",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 11,
+      "quote": "The energy of emitted  ray is 140 keV (mono-energetic)"
+    },
+    "options": [
+      "140 keV (mono-energetic)",
+      "511 keV",
+      "~100 keV",
+      "~200 keV"
+    ],
+    "conceptId": "nuc-technetium-energy"
+  },
+  {
+    "id": "nuc-053",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which usage statement is given for 99mTc?",
+    "answer": "used in over 90% of planar scintigraphy and SPECT studies.",
+    "source": {
+      "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+      "page": 11,
+      "quote": "used in over 90% of planar scintigraphy and SPECT studies."
+    },
+    "options": [
+      "used in over 90% of planar scintigraphy and SPECT studies.",
+      "Comprising 75% of the total nuclear medicine",
+      "Most commonly used for myocardial perfusion (comprising 60% of total SPECT studies)",
+      "Major clinical application of planar scintigraphy is whole body bone scanning : 20% of all nuclear medicine scans."
+    ],
+    "conceptId": "nuc-technetium-usage"
+  },
+  {
+    "id": "nuc-054",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which component distinguishes Compton-scattered photons from photons that arrive directly?",
+    "answer": "pulse height analyzer",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 11,
+      "quote": "pulse height analyzer"
+    },
+    "options": [
+      "pulse height analyzer",
+      "collimator",
+      "scintillation crystal",
+      "Anger position encoder"
+    ],
+    "conceptId": "nuc-pulse-height"
+  },
+  {
+    "id": "nuc-055",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which slide statement describes the effect of low-pass filtering on nuclear-medicine image quality?",
+    "answer": "Low-pass filtering to compensate for SNR further degrades the spatial resolution.",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 13,
+      "quote": "Low-pass filtering to compensate for SNR further degrades the spatial resolution."
+    },
+    "options": [
+      "Low-pass filtering to compensate for SNR further degrades the spatial resolution.",
+      "PMTs are hexagonally-close-packed.",
+      "Significant depth-dependent broadening induced by collimation",
+      "SNR is much lower than X-rays"
+    ],
+    "conceptId": "nuc-filtering"
+  },
+  {
+    "id": "nuc-056",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which detector-efficiency tradeoff is written on the slide?",
+    "answer": "The thicker the crystals, the higher the sensitivity (more photons are detected), but the poorer the spatial resolution due to complex interaction between the crystal, the photomultiplier tubes, etc.",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 15,
+      "quote": "The thicker the crystals, the higher the sensitivity (more photons are detected), but the poorer the spatial resolution due to complex interaction between the crystal, the photomultiplier tubes, etc."
+    },
+    "options": [
+      "The thicker the crystals, the higher the sensitivity (more photons are detected), but the poorer the spatial resolution due to complex interaction between the crystal, the photomultiplier tubes, etc.",
+      "the longer the collimator holes (Leff), fewer gamma ray photons will reach the scintillator crystal.",
+      "High uptake in the organ of interest and low non-specific uptake in the rest of the body.",
+      "Center of mass calculation to estimate (X,Y)"
+    ],
+    "conceptId": "nuc-crystal-thickness"
+  },
+  {
+    "id": "nuc-057",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which statement describes how collimator resolution changes with depth z and effective hole length Leff?",
+    "answer": "Collimator resolution gets worse with z but better with Leff.",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 17,
+      "quote": "Collimator resolution gets worse with z but better with Leff."
+    },
+    "options": [
+      "Collimator resolution gets worse with z but better with Leff.",
+      "No dependence on z",
+      "Thickness of the scintillation crystal",
+      "Intrinsic resolution of the Anger position encoder"
+    ],
+    "conceptId": "nuc-collimator-resolution"
+  },
+  {
+    "id": "nuc-058",
+    "topic": "nuclear",
+    "type": "choice",
+    "prompt": "Which whole-body bone-scanning follow-up is written on the slide?",
+    "answer": "Further localized scans are performed when any suspected tumors are detected.",
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 19,
+      "quote": "Further localized scans are performed when any suspected tumors are detected."
+    },
+    "options": [
+      "Further localized scans are performed when any suspected tumors are detected.",
+      "PET-CT combination is more common than PET alone.",
+      "Most commonly used for myocardial perfusion (comprising 60% of total SPECT studies)",
+      "Analogue to a planar X-ray scan"
+    ],
+    "conceptId": "nuc-bone-followup"
+  },
+  {
+    "id": "nuc-059",
+    "topic": "nuclear",
+    "type": "order",
+    "prompt": "Order the selected stages experienced by gamma rays in a scintillation crystal, following the slide sequence.",
+    "answer": [
+      "lose energy through photoelectric and Compton interactions",
+      "population of excited electronic states",
+      "de-excitation ~230 nanoseconds later with emission of photons with wavelength 415 nm and energy of ~4 eV (blue light)"
+    ],
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 5,
+      "quote": "lose energy through photoelectric and Compton interactions  population of excited electronic states  de-excitation ~230 nanoseconds later with emission of photons with wavelength 415 nm and energy of ~4 eV (blue light)"
+    },
+    "conceptId": "nuc-scintillation-sequence"
+  },
+  {
+    "id": "nuc-060",
+    "topic": "nuclear",
+    "type": "order",
+    "prompt": "Order the PMT stages from incoming scintillation photons through repeated amplification.",
+    "answer": [
+      "Photons from scintillation crystal",
+      "Photoelectric interaction in a photocathode in PMT",
+      "Free electrons are generated and accelerated to a metal plate called dynode at 300V (1st stage amplification)",
+      "Several secondary electrons per incident electron",
+      "Repetition of amplification 10 times at 100V"
+    ],
+    "source": {
+      "file": "Week07_NuclearMedicine2_261013_093530.pdf",
+      "page": 7,
+      "quote": "Photons from scintillation crystal  Photoelectric interaction in a photocathode in PMT  Free electrons are generated and accelerated to a metal plate called dynode at 300V (1st stage amplification)  Several secondary electrons per incident electron  Repetition of amplification 10 times at 100V"
+    },
+    "conceptId": "nuc-pmt-sequence"
+  }
+]

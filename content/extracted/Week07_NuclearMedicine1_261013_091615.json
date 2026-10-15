@@ -1,0 +1,51 @@
+{
+  "id": "Week07_NuclearMedicine1_261013_091615",
+  "file": "Week07_NuclearMedicine1_261013_091615.pdf",
+  "pageCount": 11,
+  "pages": [
+    {
+      "page": 1,
+      "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n            Week 7\n       Nuclear Medicine 1\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+    },
+    {
+      "page": 2,
+      "text": "Nuclear Medicine (1)\n• The signal sources, radiotracers, are injected\n  intravenously.\n\n• How much, how rapidly, and where the uptake of\n  radiotracers occurs are factors for clinical diagnosis.\n\n• Three major categories of nuclear medicine\n\n  -   Planar scintigraphy\n\n  -   single photon emission computed tomography (SPECT)\n\n  -   positron emission tomography (PET)\n                                                            2"
+    },
+    {
+      "page": 3,
+      "text": "Terminology (1)\n• Nucleons : Protons and Neutrons\n• Atomic number Z : number of protons\n• Mass number A : number of nucleons\n• Nuclide : any unique combination of protons and\n  neutrons, typically denoted by      or X-A\n• Radionuclide : an unstable nuclide that can undergo\n  radioactive decay\n   About 253 stable and about 86 unstable nuclides\n  naturally exist on earth.\n\n                                                        3"
+    },
+    {
+      "page": 4,
+      "text": "Terminology (2)\n• Isotopes : Atoms with the same atomic number but different\n  mass number (different numbers of neutrons)\n   chemically identical (same protons and electrons)\n• Isotones : Atoms with the same number of neutrons but\n  different mass number (different numbers of protons)\n• Isobars : Atoms with the same mass number but different\n  atomic numbers (different numbers of neutrons)\n• Isomers : Atoms with the same atomic and mass number (i.e.,\n  the same nuclide) but with different energy levels\n\n      Designation     Isotopes   Isotones    Isobars   Isomers\n    Characteristics   Proton #   Neutron #   Mass #    Energy\n       Example           ,           ,        ,   ,       ,\n                                                                 4"
+    },
+    {
+      "page": 5,
+      "text": "Nuclear Medicine (2)\n• Planar scintigraphy\n\n  - Imaging distribution of radioactive material in a 2D image\n\n  - Analogue to a planar X-ray scan\n\n  - Whole body screening for tumors, particularly bone and\n     metastatic tumors\n\n  - The most common radiotracers : chemical complexes of\n     technetium (99mTc) emitting mono-energetic -rays at\n     140keV\n\n                                                                 5"
+    },
+    {
+      "page": 6,
+      "text": "Nuclear Medicine (3)\n• Single photon emission computed tomography (SPECT)\n\n  - A series of contiguous 2D images of the distribution of\n     the radiotracers measured at multiple angles.\n\n  - Direct analogy between planar X-ray/CT and planar\n     scintigraphy/SPECT\n\n  - The same radiotracers as planar scintigraphy\n\n  - Comprising 75% of the total nuclear medicine\n\n  - Most commonly used for myocardial perfusion\n     (comprising 60% of total SPECT studies)\n                                                              6"
+    },
+    {
+      "page": 7,
+      "text": "Nuclear Medicine (4)\n• Positron emission tomography (PET)\n\n - Injection of different types of radiotracers emitting positrons\n    (positively charged electrons)\n\n - Positrons annihilate with electrons within the body, emitting\n    -rays with an energy of 511 keV.\n\n - Different radiotracers sensing different metabolic information\n\n - PET-CT combination is more common than PET alone.\n\n - PET/CT system requires a cyclotron generating radiotracers.\n\n                                                                 7"
+    },
+    {
+      "page": 8,
+      "text": "Gamma Camera\n• Both planar scintigraphy and SPECT use gamma camera for\n  detection of -rays\n• One single static gamma camera for planar scintigraphy. Two\n  or three rotating gamma cameras for SPECT\n\n\n\n\n                                                                8"
+    },
+    {
+      "page": 9,
+      "text": "Radioactivity and Radiotracer Half-life\n• Radioactive isotope : material undergoes a spontaneous change in the\n  composition of the nucleus, termed a ‘disintegration’, emitting energy.\n• Radioactivity (Q) : number of disintegration per second, or time rate of\n  change in number of radioactive nuclei.\n\n\n\n•  : decay constant (different depending on radionuclide)\n• Radioactivity unit : curies (Ci), 1 Ci = 3.7x1010 disintegrations per sec.\n  or 1 mCi = 3.7x107 disintegrations per sec.\n• Half life (1/2) : the time it takes for the radioactivity to decrease by a\n  factor of 2, i.e.,\n• Biological half life (1/2, bio) : how long the tracer remains in the body\n• Effective half life :\n                                                                                9"
+    },
+    {
+      "page": 10,
+      "text": "Properties of Radiotracers for Nuclear\n              Medicine (1)\n• Ideal properties of radiotracers for nuclear medicine\n  - Half life : Short enough to produce significant radioactivity without\n     a large initial dose. Long enough to avoid significant decay before\n     post-injection delay allowing time for the tracer to distribute in the\n     relevant organs.\n  - Emission of a mono-energetic -ray without emission of alpha or\n     beta particles  distinguishing unscattered -rays from Compton\n     scattered -rays and decreasing the radiation dose.\n  - The energy of -rays should be > ~100 keV, for -rays to travel\n     through the body and reach the detector\n  - The energy of -rays should be < ~200 keV, for -rays not to\n     penetrate lead septa in collimator\n  - High uptake in the organ of interest and low non-specific uptake in\n     the rest of the body.\n                                                                        10"
+    },
+    {
+      "page": 11,
+      "text": "Properties of Radiotracers for Nuclear\n              Medicine (2)\n• 99mTc\n  - used in over 90% of planar scintigraphy and SPECT studies.\n  - Exists in a metastable state,\n            1/2= 66 hours              1/2= 6 hours\n\n\n   - The energy of emitted  ray is 140 keV (mono-energetic)\n\n\n\n\n                                                                 11"
+    }
+  ]
+}

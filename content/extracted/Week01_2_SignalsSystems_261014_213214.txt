@@ -1,0 +1,329 @@
+=== PDF PAGE 1 ===
+BiS 452
+     Biomedical Imaging
+         Fall 2026
+             Week 1
+     2. Signals and Systems
+          Sung-Hong Park, PhD
+Dept. of Bio and Brain Engineering, KAIST
+
+                                            1
+
+=== PDF PAGE 2 ===
+Continuous vs Discrete Signals
+• A continuous signal (waveform) x(t) has values for all
+points in some (possibly infinite) interval.
+• A discrete signal (data sequence) x[n] has values for
+only discrete points.
+
+
+
+
+                                                       2
+
+=== PDF PAGE 3 ===
+Input Scaling
+
+
+
+
+                3
+
+=== PDF PAGE 4 ===
+Input Reversal
+
+
+
+
+• The same as input scaling, but with b = 1
+
+
+                                               4
+
+=== PDF PAGE 5 ===
+Input Shift
+
+
+
+
+              5
+
+=== PDF PAGE 6 ===
+Point Impulse (Unit Impulse)
+ p(t)                                     (t)
+          1/           0
+                                                   1 (area)
+                  t                                     t
+/2      /2
+• infinite at t=0
+• zero when t0
+• Sum of total area is 1.
+• often called Dirac delta function and denoted as (t).
+• Any pulse that has area 1 and is too short and too high
+to be displayed.
+• The definition of (t) doesn’t have to be based on a
+rectangular shape (e.g. Gaussian, sinc).                      6
+
+=== PDF PAGE 7 ===
+Shifted Impulse and Sampling
+Shifted Impulse                       Sampling Property
+                                        x(t) (t)
+  (t)               x(t)           = x() (t)
+
+
+            1 (area)                               x() (area)
+              t                   t                  t
+                                             
+
+
+                                                          7
+
+=== PDF PAGE 8 ===
+Two-Dimensional Signals
+
+             • Pixel : 2D
+             • Voxel : 3D
+             • In this chapter, 2D
+               signals will be
+               discussed extensively.
+             • Restriction to 1D or
+               extension to 3D is
+               straightforward in
+               most cases.
+
+                                    8
+
+=== PDF PAGE 9 ===
+2D Point Impulse (Unit Impulse)
+
+
+1D
+
+
+
+
+2D
+
+                                  9
+
+=== PDF PAGE 10 ===
+2D Point Impulse (Unit Impulse) (cont.)
+
+                                    Shifted
+ Point
+                                     Point
+Impulse
+                                   Impulse
+
+
+  Line                             Sampling
+Impulse                            Function
+
+
+                                       10
+
+=== PDF PAGE 11 ===
+Properties of 2D Point Impulse
+
+Sifting Property
+
+
+
+Scaling Property
+
+
+ Even Function
+                                      11
+
+=== PDF PAGE 12 ===
+Line Impulse
+                                   A linelike object is
+                                   useful to assess
+                                   resolution of a
+                                   projection imaging
+                                   system.
+
+
+
+
+ 1-D impulse function “spread out” on the line L(l,)
+                                                          12
+
+=== PDF PAGE 13 ===
+Impulse Train (Comb) and Sampling
+              Functions
+              • Sampling : Picking off values on a grid
+                or matrix of points
+              • Typical sampling points
+                CT : 1024 x 1024, MRI : 256 x 256
+
+
+
+
+Sampling
+Functions
+                                                   13
+
+=== PDF PAGE 14 ===
+Rect and Sinc Functions
+
+
+
+
+                          14
+
+=== PDF PAGE 15 ===
+Exponential and Sinusoidal Signals
+
+
+
+
+                                 15
+
+=== PDF PAGE 16 ===
+Separable Signals
+
+
+ Examples
+
+
+
+
+• For separable signals, 2D operations reduce to
+  simpler consecutive 1D operations.
+                                                   16
+
+=== PDF PAGE 17 ===
+Periodic Signals
+• f(x,y) is a periodic signal if there exist two
+  positive constants X and Y such that
+
+
+• Examples
+
+
+
+
+                                                   17
+
+=== PDF PAGE 18 ===
+Systems
+• Classified according to the types of input and output signals
+• Continuous system has continuous inputs and outputs.
+   – AM or FM radio
+   – Many biological signals are continuous in itself.
+   – etc
+
+• Discrete system has discrete inputs and outputs.
+   – PC computer
+   – Many devices for biological signals and images record data
+     as discrete.
+   – etc
+                                                                  18
+
+=== PDF PAGE 19 ===
+Linear Systems
+
+
+
+
+                 19
+
+=== PDF PAGE 20 ===
+System Properties: Shift Invariance
+    • A system is shift-invariant if a shift in the input produces
+    the same shift in the output. For a system F
+                             g(x,y)=F(f(x,y))
+    implies that
+                             g(x-x0,y-y0)=F(f(x-x0,y-y0))
+    for any shift x0 and y0.
+
+    • Also implies that the delay x0 and y0 and the system F are
+    commutable.
+
+f    Delay                   g             f                   Delay          g
+                      F                            F
+     (x0,y0)                                                   (x0,y0)
+                                                                         20
+
+=== PDF PAGE 21 ===
+Unit Impulse Response & Convolution
+
+ • Unit impulse : building block of every waveform
+
+ • Response of a linear shift-invariant (LSI) system
+ to an impulse completely defines input-output
+ properties of the system (impulse response).
+
+ • The response of every LTI system to any input is
+ convolution between the input and the impulse
+ response.
+
+                                                       21
+
+=== PDF PAGE 22 ===
+Unit Impulse Response& Convolution
+                     (1D Signals)
+• Signal representation as an integral of shifted impulses
+
+
+
+                                            h(t): output of system F
+x(t)              F            y(t)         for point impulse input
+               ( h(t) )                      Impulse response or
+                                            point spread function of F
+
+
+
+
+                                        Linearity
+                                        Time invariance
+       y(t) = x(t) ∗ h(t)             (Convolution)              22
+
+=== PDF PAGE 23 ===
+Unit Impulse Response& Convolution
+                         (2D Signals)
+• For a system F, g(x,y)=F(f(x,y))
+• Let’s denote by h(x,y;,) the output of the system F to
+input (x-,y-), i.e., h(x,y;,)=F((x-,y-))
+ Impulse response or point spread function of system F
+     𝑔 𝑥, 𝑦   𝐹 𝑓 𝑥, 𝑦
+       𝐹         𝑓 𝜉, 𝜂 𝛿 𝑥      𝜉, 𝑦     𝜂 𝑑𝜉𝑑𝜂
+                                                        Linear
+              𝑓 𝜉, 𝜂 ⋅ 𝐹 𝛿 𝑥      𝜉, 𝑦     𝜂   ⋅ 𝑑𝜉𝑑𝜂
+                                                          Shift
+              𝑓 𝜉, 𝜂 ⋅ ℎ 𝑥      𝜉, 𝑦     𝜂 ⋅ 𝑑𝜉𝑑𝜂       Invariant
+     𝑔 𝑥, 𝑦   𝑓 𝑥, 𝑦 ∗ ℎ 𝑥, 𝑦
+
+                                                                 23
+
+=== PDF PAGE 24 ===
+Convolution Properties
+• Commutativity
+
+
+
+• Superposition
+
+
+• Associativity
+
+
+
+
+                               24
+
+=== PDF PAGE 25 ===
+Bounded Input Bounded Output (BIBO)
+              Stability
+  • An LSI system is stable if and only if h(x,y) is
+  absolutely integrable.
+
+
+
+
+   BIBO stability is important for accuracy and
+  diagnostic utility of biomedical imaging systems.
+
+
+                                                       25

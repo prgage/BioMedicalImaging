@@ -1,0 +1,347 @@
+=== PDF PAGE 1 ===
+BiS 452
+      Biomedical Imaging
+          Fall 2026
+               Week 1
+1. Introduction to Biomedical Imaging
+               Systems
+          Sung-Hong Park, PhD
+Dept. of Bio and Brain Engineering, KAIST
+
+                                            1
+
+=== PDF PAGE 2 ===
+Syllabus (1)
+• Course Instructor : Sung-Hong Park, PhD
+  Dept. of Bio and Brain Engineering / KAIST
+  Room : 1002 in E16 Building,
+  Tel : 4312 (office), 4352 (lab.)
+  Email : sunghongpark@kaist.ac.kr
+
+• Teaching Assistants
+  HyeRyeong Choi (최혜령, Tel. 4352, hyeryeongchoi@kaist.ac.kr)
+  Youngeun Jeon (전영은, Tel. 4352, jeonye96@kaist.ac.kr)
+  Wooseung Kim (김우승, Tel. 4352, wooseung.kim@kaist.ac.kr)
+                                                          2
+
+=== PDF PAGE 3 ===
+Syllabus (2)
+• Class hours : AM 9:00-10:15 on Tuesday and Thursday
+• Classroom : Room 205, Chung-Moon-Soul Building
+  (E16)
+• Credit : 3 (3:0:3)
+• Goals : The goal of this course is to help students
+  understand biomedical imaging systems including X-ray,
+  CT, SPECT, PET, Ultrasound, and MRI. The course covers
+  the physics underlying these imaging modalities,
+  fundamental theories for signals and systems, image
+  reconstruction algorithms such as fast Fourier
+  transform and filtered back projection, etc.
+                                                           3
+
+=== PDF PAGE 4 ===
+Syllabus (3) Education 3.0
+• The course will be conducted in an Education 4.0
+  format, which emphasizes flipped learning and active
+  participation.
+• In the first week, conventional in-class lectures will
+  be provided.
+• From the second week onward, there will be no
+  conventional lectures. Students are expected to
+  watch pre-recorded video lectures in advance and
+  participate in in-class discussions.
+• Students must complete the video lectures before
+  the upcoming class on Tuesday (or Thursday) to
+  actively engage in the discussions.
+                                                           4
+
+=== PDF PAGE 5 ===
+Syllabus (4) Education 3.0
+• Homework submission is not required. Instead, there will be a
+  short quiz based on the homework content during each
+  Thursday (or Tuesday) session.
+• Students may ask questions and discuss the lecture content
+  and homework problems with the instructor during the
+  Tuesday (or Thursday) class, in preparation for the quiz. Each
+  quiz will last about 10-20 minutes.
+• The schedule for Tuesday and Thursday classes may be
+  swapped, depending on circumstances such as holidays.
+• Students are encouraged to ask questions and engage in
+  discussions via the KLMS website. The instructor and TAs will
+  respond to the questions.
+• Please familiarize yourself with KLMS (http://edu3.kaist.ac.kr)5
+
+=== PDF PAGE 6 ===
+Syllabus (5)
+• Grading : Quiz (Homework) 30%, mid-term exam
+  30%, final exam 30%, attendance and attitude 10%
+• Office hours : After the class hours or to be
+  determined by appointment
+• Textbook : Introduction to Medical Imaging: Physics,
+  Engineering, and Clinical Applications, Nadine Barrie
+  Smith and Andrew Webb, ISBN : 9780521190657
+   and lecture slides
+(References : Medical imaging signals and systems, Jerry L
+Prince and Jonathan M Links (international edition), ISBN-13 :
+978-0130653536)
+                                                                 6
+
+=== PDF PAGE 7 ===
+Syllabus (6)
+• Contents
+- Introduction to biomedical imaging systems (0.5
+  week)
+- Signals and systems, image reconstruction (1.5
+  weeks)
+- Image quality (1 week)
+- X-ray and CT (3 weeks)
+- Planar Scintigraphy, SPECT, PET (2 weeks)
+- Ultrasound (2 weeks)
+- Basic MRI Physics (3 weeks)
+                                                    7
+
+=== PDF PAGE 8 ===
+How can we see inside the human
+            body?
+
+   • Surgery
+
+   • Endoscopy
+
+   • Biomedical Imaging
+
+                                  8
+
+=== PDF PAGE 9 ===
+Beauty of Biomedical Imaging
+• Noninvasive !!!
+- Ultrasound, MRI (completely noninvasive)
+- X-ray, CT, SPECT, PET (radiation exposure,
+  still considered noninvasive).
+
+• Physiology, Metabolism, and Function
+- SPECT, PET, Diffusion/Perfusion MRI, fMRI
+
+                                               9
+
+=== PDF PAGE 10 ===
+Biomedical Imaging Modalities
+• Radiographic imaging (X-ray, CT)
+ - transmission of X-rays through the body
+
+• Nuclear medicine (planar scintigraphy, SPECT, PET)
+ - Emission of gamma rays from radiotracers in the body
+
+• Ultrasound
+ - Reflection of ultrasonic waves within the body
+
+• MRI
+ - Precession of spin systems in a large magnetic field
+                                                          10
+
+=== PDF PAGE 11 ===
+Projection and Tomographic Imaging
+• Projection imaging                  • Tomographic imaging
+  (e.g. X-ray, Planar                (e.g. CT, SPECT, PET, MRI)
+    scintigraphy)
+
+                           Scan
+                        Directions
+                                        Axial      coronal     sagittal
+
+
+
+                           Axial
+                           Brain
+                          Images
+
+                                         CT            MRI           PET
+                           • Axial is sometimes called transaxial or transverse.
+                                                                            11
+
+=== PDF PAGE 12 ===
+History of Medical Imaging (1)
+        Radiographic Imaging
+• The first medical image using X-ray published by
+  Wilhelm Conrad Roentgen in 1895
+• The first clinical use of X-ray in 1896
+• The first cross-sectional (tomographic) imaging
+  using true computed tomography by Godfrey
+  Hounsfield in 1972
+• The mathematical methods for image
+  reconstruction for CT was developed a decade
+  earlier by Allan Cormack.
+                                                     12
+
+=== PDF PAGE 13 ===
+History of Medical Imaging (2)
+          Nuclear Medicine
+• Discovery of radioactivity by Antoine Henri
+  Becquerrel in 1896, mostly used for cancer
+  therapy initially
+• Radioactive tracers to study physiology by George
+  de Hevesy in 1923 (Father of nuclear medicine)
+• First imaging system in nuclear medicine
+  (rectilinear scanner) by Benedict Cassen in 1949
+• Modern Anger scintillation camera developed by
+  Hal Anger in 1952
+                                                      13
+
+=== PDF PAGE 14 ===
+History of Medical Imaging (3)
+              Ultrasound
+• Description of interaction of acoustic waves with
+  media by Lord John Rayleigh over 100 years ago
+• Modern ultrasound imaging from World War II
+  Navy sonar technology.
+• A-mode and B-mode scans in 1960s
+
+
+
+
+                                                      14
+
+=== PDF PAGE 15 ===
+History of Medical Imaging (4)
+    Magnetic Resonance Imaging
+• Description of nuclear magnetic resonance
+  phenomenon by Felix Bloch and Edward Purcell
+  (1952 Nobel Prize in physics)
+• Suggestion of using magnetic resonance in
+  medical imaging by Raymond Damadian in 1971
+• Demonstration of imaging with magnetic
+  resonance by Paul Lauterbur in 1973
+
+
+                                                 15
+
+=== PDF PAGE 16 ===
+Projection Radiography (X-ray)
+   • A form of electromagnetic radiation
+   • Wavelength : 0.01−10 nm
+   • Can penetrate solid objects
+   • Used for diagnostic imaging or crystallography
+
+
+
+
+X-ray image by Wilhelm Röentgen     X-ray crystallography
+ The first Nobel prize in Physics        (snowflake)        16
+
+=== PDF PAGE 17 ===
+Computed Tomography (CT)
+• A series of 2D X-ray images taken along a single axis of
+rotation
+• Uses a special tomographic reconstruction algorithm
+(filtered back projection, Radon transform)
+• Reduction of radiation dose while maintaining image quality
+
+
+
+
+                                               Human brain
+                                               CT images
+                                               after injection
+                                               of contrast agent
+
+
+
+                                                                   17
+
+=== PDF PAGE 18 ===
+Single Photon Emission Computed
+          Tomography (SPECT)
+• Planar scitigraphy : imaging performed with a gamma camera
+  after injection of radionuclide
+• SPECT : A series of 2D images taken with gamma camera(s)
+  from multiple angles.
+• Uses a special tomographic reconstruction algorithm (filtered
+  back projection, Radon transform)
+• Regional cerebral blood flow (e.g. diagnosis of Alzheimer’s
+  disease).
+                                          Human brain
+                                          SPECT image
+                                      taken after injection
+                                        of a radionuclide
+                                       (technetium-99m)
+                                                              18
+
+=== PDF PAGE 19 ===
+Positron Emission Tomography (PET)
+• Detecting pairs of gamma rays emitted by a positron-emitting
+  radionuclide (tracer).
+• Fluorodeoxyglucose (FDG), an analogue of glucose, in
+  combination with PET provides information of regional
+  metabolic activity. (e.g. imaging of cancer metastasis)
+• PET-CT or PET-MRI combinations
+
+
+
+                                    Human brain
+                                      PET image
+                                 taken after injection
+                                       of FDG
+
+
+
+                                                             19
+
+=== PDF PAGE 20 ===
+Ultrasound
+• Cyclic sound pressure with a frequency greater
+than the upper limit of human hearing (20 kHz)
+• Measures reflection of ultrasound for imaging
+
+
+
+
+                                    Human embryo
+                                    at 14 weeks
+
+
+
+
+                                                   20
+
+=== PDF PAGE 21 ===
+Magnetic Resonance Imaging
+• Aligning hydrogen atoms along a strong magnetic field
+• Providing radio frequency (RF) energy through an RF
+coil to cause magnetic resonance and to receive RF
+signals.
+• Distinct from other imaging modalities, MRI provides
+various soft tissue contrast depending on scan
+parameters and imaging methods (MRI pulse
+sequences).
+
+
+
+                                   Human Knee MRI image
+
+                                                          21
+
+=== PDF PAGE 22 ===
+Electromagnetic Spectrum
+
+
+
+
+             MRI
+Ultrasound
+
+
+
+                                   22
+
+=== PDF PAGE 23 ===
+Summary
+• Biomedical imaging relies on noninvasive
+techniques to image anatomy, physiology,
+and function
+• Each imaging modality provides different
+information.
+• Four main imaging modalities that will be
+discussed in this course are radiographic
+imaging, nuclear medicine, ultrasound, and
+magnetic resonance imaging.
+                                              23

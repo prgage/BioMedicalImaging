@@ -1,0 +1,99 @@
+{
+  "id": "Week04_XrayCT1_260927_220811",
+  "file": "Week04_XrayCT1_260927_220811.pdf",
+  "pageCount": 23,
+  "pages": [
+    {
+      "page": 1,
+      "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n              Week 4\nX-ray Planar Radiography and CT 1\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+    },
+    {
+      "page": 2,
+      "text": "Introduction (1)\n• Differential absorption of X-rays by various\n  tissues are basis of X-ray planar radiography\n  and Computed Tomography (CT)\n\n• X-ray planar radiography is widely used for\n  diagnosis of bone fracture, masses in lung\n  cancer/emphysema, kidney stones, diseases\n  of gastrointestinal (GI) tract\n\n                                                  2"
+    },
+    {
+      "page": 3,
+      "text": "Introduction (2) Planar Radiography\n\n\n\n\n•   A 2D projection of the tissues lying between the X-ray source and the\n    detector\n•   High and low absorption of X-rays by bone and soft tissues, respectively\n•   Anti-scatter grid : ensure minimal contributions of scattered X-rays\n                                                                             3\n•   X-ray fluoroscopy, digital mammography, digital subtraction angiogrpahy, …"
+    },
+    {
+      "page": 4,
+      "text": "Introduction (3) CT\n\n\n\n\n• X-ray source and a bank of X-ray detectors are rotated in synchrony\n  around the patient.\n• High spatial resolution and high acquisition speed\n• High radiation dose\n                                                                    4"
+    },
+    {
+      "page": 5,
+      "text": "X-ray Tube (1)\n\n\n\n\n•   X-ray source for both planar radiography and CT\n•   Beam of high energy electrons striking the surface of a metal target\n•   High voltage between cathode and anode (25140 kVp)\n•   High temperature at the cathode (~220C) to release electrons\n•   High velocities for the released electrons to strike the athode\n•   Rotating anode with high atomic number is used to effectively\n    generate X-rays (1%) by the striking electrons and reduce heat (99%).5"
+    },
+    {
+      "page": 6,
+      "text": "X-ray Tube (2)\n\n       • Negatively charged focusing\n         cup to produce a narrow\n         electron beam.\n\n       • Typically two cathode filaments\n         of different lengths are used, to\n         selectively use in either a fine\n         or a broad focus application.\n\n\n                                             6"
+    },
+    {
+      "page": 7,
+      "text": "X-ray Tube (3)\n\n\n\n\n• focal spot size (electron beam width) F, Bevel angle , effective\n  focal spot size f :    f = F sin \n• Typical values :  = 1215, f = 0.61.2mm (planar radiography)\n• Coverage = 2  (source to patient distance)  tan \n• Higher X-ray beam intensities in the cathode side : Heel effect     7"
+    },
+    {
+      "page": 8,
+      "text": "X-ray Tube (4)\n• Three X-ray imaging parameters for the operator to control\n\n  - accelerating voltage (kVp) : 140 kV (bone, chest), 25 kV (digital\n  mammography)\n\n  - tube current (mA) : 50400 mA (planar radiography), 1000mA (CT)\n\n  - exposure time\n\n• Safety : Maximum power dissipated in an exposure time of 0.1sec\n\n  - example : maximum power rating of 10 kW\n\n     125 kV with a tube current of 1A can be operated for ~78ms.\n\n                                                                        8"
+    },
+    {
+      "page": 9,
+      "text": "X-ray Energy Spectrum (1)\n\n               • X-ray tubes generate X-rays with a\n                 wide range of energies.\n\n               • Bremsstrahlung : Responsible for the\n                 wide X-ray spectrum. Energy loss of\n\n     kVp=140     electrons by attractive forces by\n                 positively charged nucleus and then\n                 conversion into an X-ray.\n\n\n\n                                                       9"
+    },
+    {
+      "page": 10,
+      "text": "X-ray Energy Spectrum (2)\n• Characteristic radiation : Sources of sharp peaks in the spectrum.\n   Collision of an electron with a K-shell electron in anode  K-shell\n   electron ejection  filling of the hole by an electron from an\n   outer (L or M) shell.\n\n\n\n\n                                                                         10"
+    },
+    {
+      "page": 11,
+      "text": "Interactions of X-ray with the body\n• For high SNR and CNR\n  - Transmission of sufficient X-rays through the body\n  - Differences in X-ray absorption by different tissues\n  - Minimizing contributions of scattered X-rays\n\n\n• Two mechanisms of interactions of X-rays with body\n   - Photoelectric interaction : Differential attenuation between bone\n   and soft tissue\n   - Compton scattering : X-rays being deflected from its original path\n\n                                                                     11"
+    },
+    {
+      "page": 12,
+      "text": "Photoelectric Attenuation (1)\n\n\n\n• One mechanism for tissue to absorb X-rays\n• Similar to characteristic radiation\n• X-ray energy is absorbed by tissue  K- or L- shell electron is\n   emitted  an electron from an higher energy level fills the “hole”\n   with the emission of a characteristic X-ray (a few keV of energy,\n   also absorbed by tissue)  incident X-ray is completely absorbed\n   and does not reach the detector                                     12"
+    },
+    {
+      "page": 13,
+      "text": "Photoelectric Attenuation (2)\n• Probability of a photoelectric interaction\n\n\n\n\n• E : energy of the incident X-ray\n• Zeff : effective atomic number of the tissue (tissue : ~7.4 , lipid :\n   ~6.9, bone : ~13.8)\n•  : tissue density (relative densities of tissue, lipid, bone is\n   1:0.9:1.85)\n• The probability can explain the contrast between different tissues.\n\n                                                                          13"
+    },
+    {
+      "page": 14,
+      "text": "Compton Scattering (1)\n• Interaction between an incident X-ray and a loosely bound\n   electron in an outer shell of an atom in tissue\n• Small fraction of energy is transferred to loosely-bound electron\n• X-ray is deflected from its original path by an angle .\n\n\n\n\n                                                                      14"
+    },
+    {
+      "page": 15,
+      "text": "Compton Scattering (2)\n                                   • m0 : rest mass of the ejected\n                                      electron\n                                   • c : speed of light\n                                   • h : Planck constant\n\n\n\n\n• The case of EX,scat = 70 keV \n• Small changes in the energy\n   relative to the large\n   deflection angle\n                                                                     15"
+    },
+    {
+      "page": 16,
+      "text": "X-ray Attenuation Coefficients (1)\n• Attenuation of X-ray has been experimentally\n  determined to be an exponential process.\n• (E) : attenuation coefficient as a function of X-ray\n  energy, E.\n• N0 : number of incident X-rays\n\n\n\n\n                                                          16"
+    },
+    {
+      "page": 17,
+      "text": "X-ray Attenuation Coefficients (2)\n  • Mass attenuation coefficient : / (cm2/g-1)\n                                             • Photoelectric and\n                                                Compton scattering\n                                                effects are\n                                                respectively\n                                                dominant at low and\n                                                high energy states.\n\n• Sharp discontinuities for bone : K-edge – an energy just higher\n  than the K-shell binding energy of the particular atom (calcium\n  for bone). 5–8 times higher photoelectric interactions.\n• Half-value layer (HVL) : thickness reducing X-ray by half (ln2/) 17"
+    },
+    {
+      "page": 18,
+      "text": "Instrumentation for Planar\n               Radiography (1)\n• Basic components for planar X-ray radiography other than\n  the X-ray tube are\n  - A collimator to reduce the patient dose and Compton\n     scattered X-ray\n  - An anti-scatter grid to reduce further the contributions\n     of scattered X-rays to the image\n  - A digital detector converting the X-ray energy into light;\n     the light into a voltage using photodiodes; the voltage is\n     digitized using analogue-to-digital converter\n                                                                  18"
+    },
+    {
+      "page": 19,
+      "text": "Instrumentation for Planar\n        Radiography (2) Collimators\n• Collimators\n  - The X-ray beams can be wider than the field-of-view\n     (FOV), which is being imaged.\n      unnecessarily high patient dose\n      Compton scattered X-rays contributing to the image\n        from outside the FOV.\n  - Sheets of lead, called a collimator or a beam-restrictor,\n     are placed between the X-ray source and the patient\n\n\n\n\n                                                                19"
+    },
+    {
+      "page": 20,
+      "text": "Instrumentation for Planar\n    Radiography (3) Anti-scatter grids\n• Anti-scatter grids\n  - Compton scattered X-rays provides background signal\n     reducing the image contrast\n  - To reduce Compton scattering effects, an anti-scatter\n     grid is placed between the patient and the X-ray detector.\n          Without anti-scatter grid   With anti-scatter grid\n\n\n\n\n                                                                  20"
+    },
+    {
+      "page": 21,
+      "text": "Instrumentation for Planar\n      Radiography (3) Anti-scatter grids\n• Anti-scatter grids (cont.)\n   - Parallel strips of lead foil with aluminium as a spacer\n     between the strips.\n   - thickness (t), length (h),\n   and separation (d) of strips.\n   - grid ratio = h / d\n   - grid freq. = 1/(d+t)\n   - Typical grid ratio : 4:1 to 16:1\n   - Typical grid frequency : 5-7 lines mm-1\n   - Anti-scatter grids also stop the primary X-ray beams\n      increasing the overall patient dose.                    21"
+    },
+    {
+      "page": 22,
+      "text": "Instrumentation for Planar\n    Radiography (4) Compensation Filters\n• Sometimes we may want to artificially change the natural\n  attenuation of the body prior to detecting the x-rays\n• Thick body parts or dense materials (e.g. metal of bone) stop\n  more x-rays than thinner body parts and normal soft tissues.\n• The torso attenuates more x-rays in the middle than at its\n  edges, simply because it is thicker in the middle.\n   need compensation filters\n\n\n\n\n                                                                  22"
+    },
+    {
+      "page": 23,
+      "text": ""
+    }
+  ]
+}

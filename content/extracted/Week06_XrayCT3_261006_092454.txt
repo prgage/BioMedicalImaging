@@ -1,0 +1,365 @@
+=== PDF PAGE 1 ===
+BiS 452
+     Biomedical Imaging
+         Fall 2026
+              Week 6
+          X-ray and CT 3
+          Sung-Hong Park, PhD
+Dept. of Bio and Brain Engineering, KAIST
+
+                                            1
+
+=== PDF PAGE 2 ===
+Computed Tomography
+•   ~30,000 CT scanners worldwide
+•   60 million CT scans being performed every year in the USA
+•   For a 2D object, a series of 1D X-ray projections along multiple angles,
+    followed by application of filtered backprojection to reconstruct the 2D
+    image
+
+
+
+
+•   A bank of solid-state detectors situated opposite to the X-ray tube.
+•   X-ray source and detectors are rotated.
+•   Most commercial CT scanners are 3rd generation scanners.                   2
+
+=== PDF PAGE 3 ===
+First Generation CT
+
+         • A single source collimated
+           (beam restriction) to a thin line
+         • A single detector
+         • Linear scan and then rotation
+           of the source and the detector
+         • Almost no signal from
+           scattering
+         • No longer manufactured
+
+
+
+
+                                          3
+
+=== PDF PAGE 4 ===
+Second Generation CT
+
+          • A single source collimated as a
+            fan beam
+          • A detector array arranged
+            along a line or a circle
+          • Linear scan and then rotation
+            of the source and the detector
+          • Scan time reduction compared
+            to 1G CT.
+
+
+
+
+                                        4
+
+=== PDF PAGE 5 ===
+Third Generation CT
+         • A single source collimated as a
+           fan beam
+         • An array with a large number
+           of detectors covering the
+           whole image region with the
+           source held in a single position
+         • More expensive than 2G CT
+         • No linear scan
+         • Rotation of the source and the
+           detector
+         • Dramatic decrease in scan time
+
+                                         5
+
+=== PDF PAGE 6 ===
+Fourth Generation CT
+         • A single rotating source with
+           no collimation
+         • A larger ring of stationary
+           detectors
+         • Higher detection efficiency
+           than 3G CT
+         • Scattering is the major problem.
+         • Image quality is similar to 3G
+           CT.
+
+
+
+                                        6
+
+=== PDF PAGE 7 ===
+Fifth Generation CT
+• Also known as electron beam computed tomography(EBCT)
+• Start of using multiple x-ray tubes.
+• A stationary ring of detectors.
+• No need to rotate a bulky object (tube and/or detectors)
+• A full set of projection data can be acquired in about
+  50msec.
+• The only commercially available CT method detecting stop-
+  action images of a beating heart without ECG gating.
+• X-ray tubes are expensive, bulky, and they must to be
+  constantly calibrated.
+• Not in widespread clinical use because of their high cost.
+
+                                                               7
+
+=== PDF PAGE 8 ===
+Sixth Generation CT
+•   Helical CT
+•   Developed for the need of rapid volumetric data acquisition.
+•   The source and detectors are the same as 3G or 4G CT.
+•   Capability of continuous rotation
+•   The patient table sets in motion so that the patient slides
+    through the source-detector plane, while the tube is
+    rotating and acquiring projection data.
+•   The position of the beam projection follows a helix with
+    respect to the patient.
+•   Full 60 cm torso scan can be performed in ~30 sec.
+•   Motion artifacts can be reduced using breath holdings.
+•   Time-sensitive patients can be scanned quickly (e.g. stroke).
+•   About 15% of CT scanners in US are capable of helical CT. 8
+
+=== PDF PAGE 9 ===
+Sixth Generation CT (Helical CT)
+•   M : number of angles acquired over
+    360 degrees
+•   Repeated acquisition of data at the
+    same angles.
+•   Pitch of helix :
+•   The projection at position z0 and at
+    the angle j.
+
+•   Linear interpolation to find an estimate of the projection
+
+
+
+•   The fan-beam reconstruction formula for reconstruction
+                                                                 9
+
+=== PDF PAGE 10 ===
+Seventh Generation CT
+• Multi-slice CT scanners
+• A source for thick fan beam (cone beam)
+• Multiple parallel rows of detectors.
+• Collection of multiple (up to 64) 1D projections
+  simultaneously
+• Fast 3D imaging
+• Upon combination with a helical scanner, the scan time can
+  be reduced further.
+
+
+
+
+                                                               10
+
+=== PDF PAGE 11 ===
+Summary of CT Generations
+
+
+
+
+                            11
+
+=== PDF PAGE 12 ===
+Instrumentation for CT
+• X-ray tube, collimator and anti-scatter grid are similar to
+  planar radiography
+• Fixed tube and detectors in a heavy gantry rotating rapidly
+• High power cables, a large parallel cable for data transfer
+• Digital signal processing boards
+• Solid-state detectors converting X-ray energy into light using
+  a scintillator, the light being converted into a voltage using a
+  photodiode. Detector element : 1 mm width, ~15mm length.
+
+
+
+
+                                                                 12
+
+=== PDF PAGE 13 ===
+Image Reconstruction in CT (1)
+• Inverse Radon Transform is reconstruction of an image from a
+  series of projections, typically performed by filtered
+  backprojection
+• Filtered backprojection
+  - Assume parallel X-rays.
+  - The images can be reconstructed by filtered backprojection
+
+
+
+
+                                                            13
+
+=== PDF PAGE 14 ===
+Image Reconstruction in CT (2)
+• CT images are related to the spatially-dependent tissue
+  attenuation coefficients, exactly CT numbers defined as
+  follows.
+
+• o : linear attenuation coefficient of the tissue in each pixel
+• H2O : linear attenuation coefficient of water
+• CT numbers are represented in Hounsfield units (HU).
+
+
+
+
+                                                                    14
+
+=== PDF PAGE 15 ===
+Image Reconstruction in CT (3)
+• Fan beam reconstruction
+  - The modern CT scanner has X-ray beam subtending an angle
+     of 45-60, far from being parallel rays.
+  - Sorting the acquired data from different projections into a set
+     of ‘synthetic projections’, as if it were parallel to the detector
+  - Using filtered backprojection algorithm to reconstruct the
+     image
+
+
+
+
+                                                                    15
+
+=== PDF PAGE 16 ===
+Image Reconstruction in CT (4)
+•    Helical CT reconstruction
+    - M : number of angles acquired
+      over 360 degrees
+    - Repeated acquisition of data at the
+      same angles.
+    - Pitch of helix :
+    - The projection at position z0 and at
+      the angle j.
+    - Linear interpolation to find an estimate of the projection
+
+
+
+    - The fan-beam reconstruction formula for reconstruction
+                                                                   16
+
+=== PDF PAGE 17 ===
+Pre-processing data corrections
+• Beam Hardening
+  - Effective X-ray energy increases as passing through patients
+     (greater attenuations at lower energy)  Apparent decrease
+     in CT number in the center of the body
+  - Filtering or correction algorithm based on distance of X-ray
+     beams to travel in the tissue.
+• Differences in sensitivities of individual detectors and channels :
+  correction with a calibration scan for a phantom with uniform
+  attenuation coefficient.
+
+
+
+
+                                                                   17
+
+=== PDF PAGE 18 ===
+Dual-source and Dual Energy CT
+• Dual-source CT
+  - Adding a second X-ray tube/detector into the scanner
+  - Reducing rotation angle  temporal resolution increases by a
+    factor of 2
+
+
+
+
+• Dual-energy CT
+  - Two different sources having two different energy levels.
+  - Typically kVp of 140 keV and 80 keV.
+  - Clinical example : distinguish bone from contrast agent (e.g.
+    differentiate microcalcifications)
+  - Decomposition of contributions from iodine, bone, soft-tissue18
+
+=== PDF PAGE 19 ===
+Digital X-ray Tomosynthesis
+• Hybrid of planar radiography and CT
+• Relatively a new technique
+• Chest tomosynthesis : detecting small pulmorary nodules and
+  breast imaging
+
+
+
+
+• 0.6 mm focal spot, short X-ray exposure (Low radiation dose)
+• Typically 61 projection images are acquired
+• More sophisticated forms of backprojection or iterative
+  algorithms are used because of limited angular coverage      19
+
+=== PDF PAGE 20 ===
+Radiation Dose (1)
+• Strict guidelines on radiation dose of a single study and annual
+  accumulation
+• Two different types of radiation effects : deterministic and
+  Stochastic
+• Deterministic effects
+  - Direct cellular damage leading to a loss in tissue function.
+  - High radiation dose above a certain threshold level
+• Stochastic effects
+  - Genetic mutations caused by chromosomal damage that
+     can cause cancer
+  - The higher the dose the stronger the effects
+  - Can occur at a low radiation dose (no threshold level)
+  - The greatest concern in normal X-ray procedures.             20
+
+=== PDF PAGE 21 ===
+Radiation Dose (2)
+• Absorbed dose (D) = radiation energy (E) per kg of tissue.
+• Unit of D : grays (Gy) = 1 Joule / kg
+• Equivalent dose (HT) in a tissue (biological effectiveness of
+  radiation)
+
+• DT,R : mean absorbed dose in tissue (T) with mass (mT) from a
+  given amount of radiation R and radiation weighting factor wR
+  (equals 1 for both X-rays and gamma rays)
+• Unit of HT : J/kg, typically reported as sieverts (Sv) or
+  millesieverts (mSv)
+• Conventionally “sievert” is used mostly for stochastic effects,
+  not for high radiation doses causing deterministic effects,
+  which are typically represented with grays.
+                                                                    21
+
+=== PDF PAGE 22 ===
+Radiation Dose (3)
+• Some tissues are more sensitive to radiation damage than
+  others  necessity of definition of effective dose
+• Effective dose (E) :
+
+
+
+
+                                                             22
+
+=== PDF PAGE 23 ===
+Radiation Dose (4)
+• Radiation dose in CT defined by FDA
+  - CT dose index (CTDI) for a fourteen-slice examination
+
+                                    where N is number of slices,
+    Dz is absorbed dose at position z, T is slice thickness.
+  - CTDI100 :
+                                              where Dsingle,z is dose
+    absorbed in air assessed with a 10-cm pencil dose chamber.
+  - Weighted CTDI (CTDIw) : CTDI100 depends on position within
+    the scan plane.
+
+  - Helical CT :
+• Limit on annual radiation dose in USA : 50 mSv                    23
+
+=== PDF PAGE 24 ===
+Clinical Applications of CT
+• Cerebral scans : Chronic and acute head and brain scans
+  - Internal bleeding, tissue edema, skull fracture
+  - Tumor diagnosis with contrast agent injection
+• Pulmonary disease : Detection of lung nodules and cancers
+• Liver imaging : Dynamic imaging after iodinated contrast
+  agent injection
+• Cardiac imaging : iodinated contrast agent. Calcification.
+
+
+
+
+                                                               24
