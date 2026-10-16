@@ -1,6 +1,11 @@
-import { mkdir, writeFile, copyFile } from 'node:fs/promises';
+import { mkdir, writeFile, copyFile, access } from 'node:fs/promises';
 import { validateContent } from './validate-content.mjs';
+import { slidePreviewHref } from '../public/assets/slides.js';
 const { questions, sources } = await validateContent();
+await Promise.all([...new Set(questions.map(question => slidePreviewHref(question.source)))].map(async href => {
+  try { await access(`public${decodeURIComponent(href)}`); }
+  catch { throw new Error(`Missing slide preview: ${href}. Run node scripts/render-slides.mjs with Poppler installed.`); }
+}));
 await mkdir('public/data', { recursive: true });
 await mkdir('public/lecture_note', { recursive: true });
 await writeFile('public/data/questions.json', JSON.stringify(questions));

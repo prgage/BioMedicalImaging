@@ -79,3 +79,33 @@
   .order-text{font-size:13px}
   .session-context{font-size:7px}
 }
+
+/* Show the source slide directly beneath revealed practice feedback. */
+.slide-review{margin-top:20px;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:#fafbf7}
+.slide-review-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px}
+.slide-review-heading .eyebrow{font-size:8px;color:#74836c}
+.slide-review-heading h2{font-size:13px;font-weight:500;line-height:1.5;margin-top:5px}
+.slide-review-page{font-size:10px;color:#718168;white-space:nowrap;border:1px solid #dce4d4;border-radius:20px;padding:4px 9px}
+.slide-preview{display:block;position:relative;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.slide-preview img{display:block;width:100%;height:auto;min-height:120px;color:var(--muted);font-size:12px}
+.slide-preview-enlarge{position:absolute;right:10px;bottom:10px;display:flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid #d5dfcf;border-radius:5px;background:#fffffff0;font-size:10px;color:var(--green);box-shadow:0 2px 8px #203f2c0a}
+.slide-preview-enlarge .icon{width:12px;height:12px}
+.slide-preview:hover .slide-preview-enlarge{background:#eaf0e7}
+.slide-review-footer{padding:15px 20px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.slide-evidence{width:100%;font-size:11px;color:#6b7d61}
+.slide-evidence summary{cursor:pointer;width:fit-content;padding:3px 0}
+.slide-evidence blockquote{margin:11px 0 3px;border-left:2px solid #c8d6bf;padding-left:13px;font-size:12px;line-height:1.9;white-space:pre-wrap;overflow-wrap:anywhere}
+.slide-review-footer .text-button{font-size:11px;white-space:normal}
+@media(max-width:760px){
+  .slide-review{margin-top:17px}
+  .slide-review-heading{padding:15px;gap:10px;align-items:flex-start}
+  .slide-review-heading h2{font-size:12px}
+  .slide-review-page{font-size:9px;padding:4px 7px}
+  .slide-review-footer{padding:13px 15px;gap:10px}
+  .slide-evidence,.slide-review-footer .text-button{font-size:12px}
+  .slide-preview-enlarge{font-size:10px;padding:5px 8px;right:7px;bottom:7px}
+}
+/* Access-code accounts share the study room's existing visual language. */
+.account-button{display:inline-flex;align-items:center;gap:7px;border:1px solid #dce4d3;border-radius:7px;padding:9px 12px;background:#f5f8ef;color:#516744;font:inherit;font-size:11px;white-space:nowrap;cursor:pointer}.account-button .icon{width:15px;height:15px}.account-button:hover{background:#eaf0e0}.account-button.account-attention{border-color:#c8ac78;background:#fff8e9;color:#826139}.account-banner{display:flex;align-items:center;gap:18px;padding:22px 24px;background:#f0f4e8;border:1px solid #dfe7d4;border-radius:9px;margin:22px 0}.account-banner>div{flex:1;min-width:0}.account-banner strong{font-size:14px;color:#526a42}.account-banner p{font-size:12px;line-height:1.8;color:#738368;margin:5px 0 0}.account-banner>.topic-icon{flex-shrink:0}.access-code{display:block;width:100%;min-width:0;box-sizing:border-box;border:1px solid #cad7bc;border-radius:6px;padding:14px 12px;font:14px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.2px;color:#435e36;background:#fbfcf8;margin:8px 0 12px}.saved-code{font-size:12px}.account-create{padding:19px;background:#f0f4e8;border:1px solid #dfe7d4;border-radius:7px;margin:20px 0 24px}.account-create strong{color:#526a42}.account-create p{margin:8px 0 15px}.account-description{font-size:12px;line-height:1.8}.account-error{color:#9c4435;font-size:12px;line-height:1.7;min-height:1em;margin:14px 0 0}.account-copies{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}.account-copies p{border:1px solid #dfe7d4;border-radius:6px;padding:15px;margin:0}.account-copies strong,.account-copies span{display:block}.account-copies span{font-size:11px;margin-top:8px;line-height:1.8}.account-button:focus-visible,.access-code:focus-visible{outline:2px solid #648854;outline-offset:3px}
+@media(max-width:1050px){.header-actions .source-pill{display:none}.account-banner{flex-wrap:wrap}.account-banner>.btn{margin-left:55px}}
+@media(max-width:760px){.account-button{font-size:9px;padding:7px 8px;gap:5px}.account-button .icon{width:12px;height:12px}.header-actions{gap:8px}.account-banner{padding:18px;gap:12px}.account-banner strong{font-size:13px}.account-banner p{font-size:11px}.account-banner>.topic-icon{display:none}.account-banner>div{flex-basis:100%}.account-banner>.btn{margin-left:0;font-size:11px}.account-copies{grid-template-columns:1fr}.access-code{font-size:12px}.saved-code{font-size:11px}}

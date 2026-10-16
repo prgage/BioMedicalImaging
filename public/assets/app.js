@@ -1,4 +1,6 @@
 import { TOPICS, TYPES, STORAGE_KEY, SESSION_KEY, SETTINGS_KEY, shuffle, selectQuestions, grade, loadJSON, emptyProgress, recordSession, summarize } from './core.js';
+import { AccountSync } from './account.js';
+import { sourceCard } from './slides.js';
 
 const $ = selector => document.querySelector(selector);
 // PDF Symbol fonts encode these visible slide symbols in the private-use area.
@@ -44,8 +46,18 @@ const topicBadge = id => `<span class="topic-tag ${topicFor(id).color}">${escape
 let bank = [], sources = [], byId = new Map(), route = 'study', progress = emptyProgress(), session = null, finished = null, timer = null, reviewOnlyMissed = false;
 let settings = { topics: TOPICS.map(t => t.id), types: Object.keys(TYPES), count: '20', examCount: '20', duration: '30' };
 let storageAvailable = true;
+let accountBusy = false;
+let creatingAccount = false;
+const account = new AccountSync({
+  storage: { getItem: key => localStorage.getItem(key), setItem: (key, value) => localStorage.setItem(key, value), removeItem: key => localStorage.removeItem(key) },
+  tabStorage: { getItem: key => sessionStorage.getItem(key), setItem: (key, value) => sessionStorage.setItem(key, value), removeItem: key => sessionStorage.removeItem(key) },
+  onChange: updateAccountStatus,
+  onRestore: snapshot => { if (creatingAccount) return; applySnapshot(snapshot); if (bank.length) { if (route === 'session' || route === 'results') route = 'study'; render(); } }
+});
+const snapshot = () => ({ progress, session, settings });
 
 function persist(key, value) {
+  if (account.connected) { account.save(snapshot()); return; }
   try { if (value === null) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify(value)); }
   catch { storageAvailable = false; toast('Browser storage is unavailable. Keep this tab open to retain this session.'); }
 }
@@ -53,12 +65,73 @@ function saveSession() { persist(SESSION_KEY, session); }
 function saveSettings() { persist(SETTINGS_KEY, settings); }
 function toast(message) { $('#toast').textContent = message; $('#toast').classList.add('visible'); setTimeout(() => $('#toast').classList.remove('visible'), 4500); }
 function modal(title, body, buttons = '<button class="btn primary" data-action="close-dialog">Got it</button>') {
+  if ($('#dialog').open) $('#dialog').close();
   $('#dialog').innerHTML = `<button class="dialog-close icon-button" data-action="close-dialog" aria-label="Close dialog">${icon('close')}</button><h2 id="dialog-title">${title}</h2><div class="dialog-body">${body}</div><div class="dialog-actions">${buttons}</div>`;
   $('#dialog').showModal();
 }
+function applySnapshot(saved) {
+  progress = emptyProgress(); session = null; finished = null;
+  if (saved?.progress?.version === 1 && saved.progress.questions && Array.isArray(saved.progress.sessions) && Array.isArray(saved.progress.days)) progress = saved.progress;
+  const preferences = saved?.settings;
+  if (preferences) { settings = { ...settings, ...preferences }; settings.topics = Array.isArray(settings.topics) ? settings.topics.filter(id => topicFor(id)) : TOPICS.map(t => t.id); settings.types = Array.isArray(settings.types) ? settings.types.filter(id => TYPES[id]) : Object.keys(TYPES); }
+  const savedSession = saved?.session;
+  if (savedSession && ['practice', 'exam'].includes(savedSession.mode) && savedSession.ids?.length && savedSession.ids.every(id => byId.has(id)) && savedSession.responses && savedSession.checked && savedSession.orders && savedSession.options && savedSession.position >= 0 && savedSession.position < savedSession.ids.length) session = savedSession;
+}
+function loadGuest() {
+  try { applySnapshot({ progress: loadJSON(localStorage, STORAGE_KEY, emptyProgress()), session: loadJSON(localStorage, SESSION_KEY, null), settings: loadJSON(localStorage, SETTINGS_KEY, null) }); }
+  catch { storageAvailable = false; applySnapshot(null); }
+}
+function accountLabel() {
+  if (!account.connected) return 'Save with a code';
+  return ({ saving: 'Saving…', checking: 'Checking progress…', saved: 'Progress saved', offline: 'Saved on this device', conflict: 'Choose progress copy', 'auth-error': 'Code needs attention' })[account.status] || 'Your access code';
+}
+function updateAccountStatus() {
+  document.querySelectorAll('[data-account-label]').forEach(el => { el.textContent = accountLabel(); });
+  document.querySelectorAll('[data-action="account"]').forEach(el => { el.classList.toggle('account-attention', ['offline', 'conflict', 'auth-error'].includes(account.status)); });
+  const status = $('#account-sync-status'); if (status) status.textContent = accountExplanation();
+}
+function accountExplanation() {
+  if (!account.connected) return 'Your progress is saved in this browser. Get a free access code to continue on another device. No email or personal information needed.';
+  if (account.status === 'conflict') return 'Another device saved a different copy. Both copies are kept until you choose which one to use.';
+  if (account.status === 'offline') return 'Your latest progress is saved on this device. Reconnect and retry to save it to your code.';
+  if (account.status === 'auth-error') return 'This code could not be verified. Your progress is still on this device; export a backup before trying again.';
+  return account.cacheFailed ? 'Keep your code somewhere safe. This browser cannot remember it; progress is being saved to your code.' : 'Your progress, unfinished session, and study preferences save automatically to your access code.';
+}
+function showAccount() {
+  if (account.connected) {
+    modal('Your study access code', `<p>Use this code on any device to return to your progress. Keep it somewhere safe: anyone with it can open this study account, and a lost code cannot be recovered.</p><label class="field-label" for="saved-access-code">Your access code</label><input id="saved-access-code" class="access-code saved-code" value="${escape(account.code)}" readonly spellcheck="false"><p id="account-sync-status" class="account-description" role="status">${escape(accountExplanation())}</p>`, `<button class="btn secondary" data-action="copy-code">Copy code ${icon('link')}</button>${account.conflict ? '<button class="btn primary" data-action="resolve-account">Choose progress copy</button>' : '<button class="btn secondary" data-action="sync-account">Save now</button><button class="text-button" data-action="sign-out">Save & sign out</button>'}`);
+  } else {
+    modal('Your progress, with just a code.', `<p>No email, name, or password. Get an access code once, then enter it on any device to continue studying.</p>${account.available === false ? '<p class="notice">Code saving is not connected on this site yet. You can keep studying with browser saves and export a backup.</p>' : ''}<div class="account-create"><strong>First time here?</strong><p>Create a code and save your current progress and unfinished session with it.</p><button class="btn primary" data-action="create-account">Get my access code ${icon('arrow')}</button></div><form id="login-form"><label class="field-label" for="access-code">Already have a code?</label><input id="access-code" class="access-code" name="code" type="text" placeholder="Paste your access code" autocomplete="off" autocapitalize="characters" spellcheck="false" required maxlength="120"><p class="input-hint">Your current browser progress stays here when you open another account.</p><button class="btn secondary" type="submit">Open my progress ${icon('arrow')}</button></form><p id="account-error" class="account-error" role="alert"></p>`, '<button class="text-button" data-action="close-dialog">Keep studying on this device</button>');
+  }
+}
+async function connectAccount(action) {
+  if (accountBusy) return;
+  const code = $('#access-code')?.value.trim();
+  if (action === 'login' && !code) return;
+  accountBusy = true;
+  creatingAccount = action === 'create';
+  const buttons = [...$('#dialog').querySelectorAll('button')]; buttons.forEach(button => { button.disabled = true; });
+  const error = $('#account-error'); if (error) error.textContent = action === 'create' ? 'Creating your code…' : 'Opening your progress…';
+  try {
+    if (session && route === 'session') collectResponse();
+    await account.connect(action, code, snapshot());
+    // A running exam may finish while the create request is in flight. Keep
+    // the latest local state rather than restoring the earlier request copy.
+    if (creatingAccount) { account.save(snapshot()); render(); }
+    if (session?.mode === 'exam' && session.deadline <= Date.now()) completeSession(true);
+    showAccount();
+    toast(action === 'create' ? 'Your code is ready. Copy it and keep it safe.' : 'Your saved progress is ready.');
+  } catch (err) { if (error?.isConnected) error.textContent = err.message; }
+  finally { accountBusy = false; creatingAccount = false; buttons.forEach(button => { button.disabled = false; }); }
+}
+function showConflict() {
+  const remote = account.conflict; if (!remote) { showAccount(); return; }
+  const localStats = summarize(progress), remoteStats = summarize(remote.snapshot.progress);
+  modal('Choose your progress copy', `<p>Another device saved while this device was studying. Choose the copy to continue with. This choice replaces the other copy.</p><div class="account-copies"><p><strong>This device</strong><span>${localStats.studied} questions practiced · ${progress.sessions.length} completed sessions${session ? ' · unfinished session' : ''}</span></p><p><strong>Saved to your code</strong><span>${remoteStats.studied} questions practiced · ${remote.snapshot.progress.sessions.length} completed sessions${remote.snapshot.session ? ' · unfinished session' : ''}</span></p></div><button class="text-button" data-action="export-progress">Export this device’s progress first ${icon('download')}</button>`, '<button class="btn secondary" data-action="use-local-progress">Keep this device’s copy</button><button class="btn primary" data-action="use-remote-progress">Use saved copy</button>');
+}
 function shell(content) {
   const nav = [['study', 'book', 'Study room'], ['exam', 'exam', 'Mock exam'], ['progress', 'chart', 'My progress'], ['library', 'library', 'Slide library']];
-  $('#app').innerHTML = `<aside class="sidebar"><a href="#study" class="brand" aria-label="Lumen study room"><span class="brand-mark">l<span>•</span></span><span>lumen<span class="brand-sub">BIOMEDICAL IMAGING</span></span></a><div class="nav-label">YOUR WORKSPACE</div><nav aria-label="Main navigation">${nav.map(([id, glyph, name]) => `<a href="#${id}" class="nav-item ${route === id || route === 'session' && (session?.mode === 'exam' ? id === 'exam' : id === 'study') ? 'active' : ''}" ${route === id ? 'aria-current="page"' : ''}>${icon(glyph)}<span>${name}</span>${id === 'exam' ? '<span class="nav-dot"></span>' : ''}</a>`).join('')}</nav><div class="sidebar-note"><span class="little-stars">✧</span><strong>A little, every day.</strong><p>Make the complex feel familiar. Your next study session starts here.</p><div class="sidebar-rule"></div><span>${icon('shield')} Grounded in your lecture slides</span></div><div class="sidebar-bottom"><span class="status-dot"></span> Your personal study space <span class="version">v1.0</span></div></aside><div class="workspace"><header class="topbar"><div class="breadcrumb">Biomedical imaging <span>/</span><strong>${route === 'session' ? session.mode === 'exam' ? 'Mock exam' : 'Practice session' : route === 'results' ? 'Session results' : nav.find(n => n[0] === route)?.[2] || 'Study room'}</strong></div><div class="header-actions"><span class="source-pill">${icon('shield')} Slide-sourced learning</span><button class="icon-button" data-action="help" aria-label="How studying works">${icon('help')}</button><span class="avatar" aria-label="Your study workspace">BI</span></div></header><main id="main" tabindex="-1">${content}</main><footer><span>lumen <span class="footer-dot">/</span> A clearer way to learn.</span><span>${bank.length} questions · ${sources.length} lecture decks · Made for your pace</span></footer></div>`;
+  $('#app').innerHTML = `<aside class="sidebar"><a href="#study" class="brand" aria-label="Lumen study room"><span class="brand-mark">l<span>•</span></span><span>lumen<span class="brand-sub">BIOMEDICAL IMAGING</span></span></a><div class="nav-label">YOUR WORKSPACE</div><nav aria-label="Main navigation">${nav.map(([id, glyph, name]) => `<a href="#${id}" class="nav-item ${route === id || route === 'session' && (session?.mode === 'exam' ? id === 'exam' : id === 'study') ? 'active' : ''}" ${route === id ? 'aria-current="page"' : ''}>${icon(glyph)}<span>${name}</span>${id === 'exam' ? '<span class="nav-dot"></span>' : ''}</a>`).join('')}</nav><div class="sidebar-note"><span class="little-stars">✧</span><strong>A little, every day.</strong><p>Make the complex feel familiar. Your next study session starts here.</p><div class="sidebar-rule"></div><span>${icon('shield')} Grounded in your lecture slides</span></div><div class="sidebar-bottom"><span class="status-dot"></span> Your personal study space <span class="version">v1.0</span></div></aside><div class="workspace"><header class="topbar"><div class="breadcrumb">Biomedical imaging <span>/</span><strong>${route === 'session' ? session.mode === 'exam' ? 'Mock exam' : 'Practice session' : route === 'results' ? 'Session results' : nav.find(n => n[0] === route)?.[2] || 'Study room'}</strong></div><div class="header-actions"><span class="source-pill">${icon('shield')} Slide-sourced learning</span><button class="icon-button" data-action="help" aria-label="How studying works">${icon('help')}</button><button class="account-button" data-action="account">${icon('save')}<span data-account-label>${accountLabel()}</span></button></div></header><main id="main" tabindex="-1">${content}</main><footer><span>lumen <span class="footer-dot">/</span> A clearer way to learn.</span><span>${bank.length} questions · ${sources.length} lecture decks · Made for your pace</span></footer></div>`;
 }
 function render() {
   clearInterval(timer);
@@ -118,7 +191,7 @@ function renderSession() {
 }
 function feedback(q, response) {
   const right = grade(q, response);
-  return `<div class="feedback ${right ? 'positive' : 'negative'}" role="status"><div class="feedback-title">${icon(right ? 'check' : 'repeat')}<strong>${right ? 'That’s right. A connection made.' : 'A good one to revisit.'}</strong></div><span class="eyebrow">EXACT ANSWER FROM THE SLIDE</span>${Array.isArray(q.answer) ? `<ol>${q.answer.map(step => `<li>${escape(step)}</li>`).join('')}</ol>` : `<p class="exact-answer">${escape(q.answer)}</p>`}${q.type === 'term' && q.aliases?.length ? `<p class="accepted-aliases">Also accepted from this slide: ${q.aliases.map(escape).join(' · ')}</p>` : ''}</div>`;
+  return `<div class="feedback ${right ? 'positive' : 'negative'}" role="status"><div class="feedback-title">${icon(right ? 'check' : 'repeat')}<strong>${right ? 'That’s right. A connection made.' : 'A good one to revisit.'}</strong></div><span class="eyebrow">EXACT ANSWER FROM THE SLIDE</span>${Array.isArray(q.answer) ? `<ol>${q.answer.map(step => `<li>${escape(step)}</li>`).join('')}</ol>` : `<p class="exact-answer">${escape(q.answer)}</p>`}${q.type === 'term' && q.aliases?.length ? `<p class="accepted-aliases">Also accepted from this slide: ${q.aliases.map(escape).join(' · ')}</p>` : ''}</div>${route === 'session' && session?.mode === 'practice' ? sourceCard(q.source, { title: sourceTitle(q.source.file) }) : ''}`;
 }
 function collectResponse() {
   const q = currentQuestion(); if (!q || session.checked[q.id]) return;
@@ -167,14 +240,15 @@ function renderResults() {
 }
 function renderProgress() {
   const stats = summarize(progress);
-  shell(`<div class="page-heading"><div><span class="eyebrow">THE LITTLE THINGS ADD UP</span><h1>Your knowledge, taking shape.</h1></div><button class="btn secondary small" data-action="export-progress">${icon('download')} Export progress</button></div><div class="progress-overview"><div><span class="eyebrow">QUESTIONS PRACTICED</span><strong>${stats.studied}<small> / ${bank.length}</small></strong><p>Every attempt is a step forward.</p></div><div><span class="eyebrow">OVERALL ACCURACY</span><strong>${stats.accuracy === null ? '—' : stats.accuracy + '%'}</strong><p>Across ${stats.attempts} answered questions.</p></div><div><span class="eyebrow">STUDY STREAK</span><strong>${stats.streak}<small> ${stats.streak === 1 ? 'day' : 'days'}</small></strong><p>Come back a little, every day.</p></div></div><div class="section-heading"><h2>A picture of your topics</h2><button class="text-button" data-action="review-missed" ${!stats.missed ? 'disabled' : ''}>Review ${stats.missed} missed ${icon('repeat')}</button></div><div class="progress-topics">${TOPICS.map(t => { const questions = bank.filter(q => q.topic === t.id), records = questions.map(q => progress.questions[q.id]).filter(Boolean), attempts = records.reduce((n, r) => n + r.attempts, 0), correct = records.reduce((n, r) => n + r.correct, 0); return `<article class="progress-topic ${t.color}"><span class="topic-icon">${icon(t.icon)}</span><h3>${t.name}</h3><div class="topic-progress"><span style="width:${records.length / questions.length * 100}%"></span></div><div class="progress-detail"><span>${records.length} / ${questions.length} practiced</span><strong>${attempts ? Math.round(correct / attempts * 100) + '% accuracy' : 'A fresh start'}</strong></div></article>`; }).join('')}</div><div class="section-heading"><h2>Recent sessions</h2><span class="muted">${progress.sessions.length} completed</span></div>${progress.sessions.length ? `<div class="history-list">${progress.sessions.slice(0, 12).map(s => `<div class="history-row"><span class="history-icon">${icon(s.mode === 'exam' ? 'exam' : 'book')}</span><span><strong>${s.mode === 'exam' ? 'Mock exam' : 'Practice session'}</strong><small>${s.topics.map(t => topicFor(t)?.short).join(' · ')}</small></span><span class="history-date">${new Date(s.date).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}</span><strong class="history-score">${s.correct}/${s.total}<small>${Math.round(s.correct / s.total * 100)}%</small></strong></div>`).join('')}</div>` : '<div class="empty-state">' + icon('book') + '<h3>Your first session is waiting.</h3><p>Finish a practice session or mock exam to see your progress here.</p><button class="btn primary" data-action="go-study">Let’s get started ' + icon('arrow') + '</button></div>'}<div class="data-note"><div>${icon('save')}<p>Progress is saved in this browser on this device. Export a backup and import it on your phone to carry your progress over.</p></div><div><label class="btn secondary small import-label">Import backup<input id="import-file" type="file" accept="application/json,.json"></label><button class="text-button danger" data-action="reset-progress">Reset progress</button></div></div>`);
+  shell(`<div class="page-heading"><div><span class="eyebrow">THE LITTLE THINGS ADD UP</span><h1>Your knowledge, taking shape.</h1></div><button class="btn secondary small" data-action="export-progress">${icon('download')} Export progress</button></div><section class="account-banner"><span class="topic-icon">${icon('save')}</span><div><strong>${account.connected ? 'Your code keeps your place.' : 'Pick up where you left off.'}</strong><p id="account-sync-status">${escape(accountExplanation())}</p></div><button class="btn secondary small" data-action="account">${account.connected ? 'View my access code' : 'Save with an access code'}</button></section><div class="progress-overview"><div><span class="eyebrow">QUESTIONS PRACTICED</span><strong>${stats.studied}<small> / ${bank.length}</small></strong><p>Every attempt is a step forward.</p></div><div><span class="eyebrow">OVERALL ACCURACY</span><strong>${stats.accuracy === null ? '—' : stats.accuracy + '%'}</strong><p>Across ${stats.attempts} answered questions.</p></div><div><span class="eyebrow">STUDY STREAK</span><strong>${stats.streak}<small> ${stats.streak === 1 ? 'day' : 'days'}</small></strong><p>Come back a little, every day.</p></div></div><div class="section-heading"><h2>A picture of your topics</h2><button class="text-button" data-action="review-missed" ${!stats.missed ? 'disabled' : ''}>Review ${stats.missed} missed ${icon('repeat')}</button></div><div class="progress-topics">${TOPICS.map(t => { const questions = bank.filter(q => q.topic === t.id), records = questions.map(q => progress.questions[q.id]).filter(Boolean), attempts = records.reduce((n, r) => n + r.attempts, 0), correct = records.reduce((n, r) => n + r.correct, 0); return `<article class="progress-topic ${t.color}"><span class="topic-icon">${icon(t.icon)}</span><h3>${t.name}</h3><div class="topic-progress"><span style="width:${records.length / questions.length * 100}%"></span></div><div class="progress-detail"><span>${records.length} / ${questions.length} practiced</span><strong>${attempts ? Math.round(correct / attempts * 100) + '% accuracy' : 'A fresh start'}</strong></div></article>`; }).join('')}</div><div class="section-heading"><h2>Recent sessions</h2><span class="muted">${progress.sessions.length} completed</span></div>${progress.sessions.length ? `<div class="history-list">${progress.sessions.slice(0, 12).map(s => `<div class="history-row"><span class="history-icon">${icon(s.mode === 'exam' ? 'exam' : 'book')}</span><span><strong>${s.mode === 'exam' ? 'Mock exam' : 'Practice session'}</strong><small>${s.topics.map(t => topicFor(t)?.short).join(' · ')}</small></span><span class="history-date">${new Date(s.date).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}</span><strong class="history-score">${s.correct}/${s.total}<small>${Math.round(s.correct / s.total * 100)}%</small></strong></div>`).join('')}</div>` : '<div class="empty-state">' + icon('book') + '<h3>Your first session is waiting.</h3><p>Finish a practice session or mock exam to see your progress here.</p><button class="btn primary" data-action="go-study">Let’s get started ' + icon('arrow') + '</button></div>'}<div class="data-note"><div>${icon('save')}<p>${account.connected ? 'Your study account saves across devices. Export a backup whenever you like.' : 'Progress is saved in this browser. Use an access code or export a backup to carry it to another device.'}</p></div><div><label class="btn secondary small import-label">Import backup<input id="import-file" type="file" accept="application/json,.json"></label><button class="text-button danger" data-action="reset-progress">Reset progress</button></div></div>`);
 }
 function renderLibrary() {
   const pages = sources.reduce((n, s) => n + s.pageCount, 0);
   shell(`<div class="page-heading"><div><span class="eyebrow">BACK TO THE SOURCE</span><h1>Your lecture shelf.</h1></div><span class="quiet-label">${sources.length} DECKS · ${pages} SLIDES</span></div><div class="library-intro"><span class="topic-icon">${icon('library')}</span><div><h2>The wording you learned. The context you need.</h2><p>Every study answer links back to one of these decks. PDF page numbers count from the first page, including title slides.</p></div></div><label class="search-field">${icon('search')}<input id="library-search" type="search" placeholder="Find a lecture…" aria-label="Search lecture PDFs"></label><div class="library-grid">${sources.map(s => `<a class="lecture-card" data-lecture="${escape(sourceTitle(s.file).toLowerCase())}" href="/lecture_note/${encodeURIComponent(s.file)}#page=1" target="_blank" rel="noopener"><div class="lecture-cover"><span class="eyebrow">BIOMEDICAL IMAGING</span>${icon(/Signals/.test(s.file) ? 'wave' : /ImageQuality/.test(s.file) ? 'focus' : /Nuclear/.test(s.file) ? 'atom' : 'scan')}<span>${s.file.match(/Week(\d+)/)?.[1] || '01'}</span></div><div class="lecture-info"><span class="eyebrow">LECTURE DECK</span><h3>${escape(sourceTitle(s.file))}</h3><div><span>${s.pageCount} slides · PDF</span>${icon('link')}</div></div></a>`).join('')}</div><p class="empty-hint" id="no-lectures" hidden>No lectures match that search.</p>`);
 }
 
-document.addEventListener('submit', event => { if (event.target.id === 'answer-form') checkAnswer(event); });
+$('#dialog').addEventListener('cancel', event => { if (accountBusy) event.preventDefault(); });
+document.addEventListener('submit', event => { if (event.target.id === 'answer-form') checkAnswer(event); if (event.target.id === 'login-form') { event.preventDefault(); connectAccount('login'); } });
 document.addEventListener('change', async event => {
   const el = event.target;
   if (el.dataset.setting === 'type') { settings.types = Object.keys(TYPES).filter(id => id === el.value ? el.checked : settings.types.includes(id)); saveSettings(); render(); }
@@ -188,7 +262,7 @@ document.addEventListener('change', async event => {
       for (const [id, q] of Object.entries(raw.questions)) if (!byId.has(id) || !Number.isInteger(q.attempts) || q.attempts < 1 || !Number.isInteger(q.correct) || q.correct < 0 || q.correct > q.attempts || typeof q.lastCorrect !== 'boolean') throw new Error();
       for (const s of raw.sessions) if (!s.id || !['exam','practice'].includes(s.mode) || !Number.isInteger(s.total) || s.total < 1 || !Number.isInteger(s.correct) || s.correct < 0 || s.correct > s.total || !Array.isArray(s.topics) || s.topics.some(t => !topicFor(t)) || isNaN(Date.parse(s.date))) throw new Error();
       window.pendingImport = raw;
-      modal('Restore this backup?', `<p>This backup has ${Object.keys(raw.questions).length} practiced questions and ${raw.sessions.length} sessions. It will replace the progress currently saved in this browser.</p>`, '<button class="btn secondary" data-action="close-dialog">Cancel</button><button class="btn primary" data-action="confirm-import">Restore backup</button>');
+      modal('Restore this backup?', `<p>This backup has ${Object.keys(raw.questions).length} practiced questions and ${raw.sessions.length} sessions. ${account.connected ? 'It will replace the progress saved to your access code on every device.' : 'It will replace the progress currently saved in this browser.'}</p>`, '<button class="btn secondary" data-action="close-dialog">Cancel</button><button class="btn primary" data-action="confirm-import">Restore backup</button>');
     } catch { toast('This file isn’t a valid Lumen progress backup.'); }
     el.value = '';
   }
@@ -209,7 +283,17 @@ document.addEventListener('click', event => {
   }
   const button = event.target.closest('[data-action]'); if (!button || button.disabled) return;
   const { action, value } = button.dataset;
-  if (action === 'close-dialog') $('#dialog').close();
+  if (action === 'account') { if (session && route === 'session') collectResponse(); showAccount(); }
+  else if (action === 'create-account') connectAccount('create');
+  else if (action === 'copy-code') {
+    navigator.clipboard?.writeText(account.code).then(() => toast('Access code copied. Keep it somewhere safe.')).catch(() => { $('#saved-access-code')?.select(); toast('Select and copy your access code.'); });
+    if (!navigator.clipboard) { $('#saved-access-code')?.select(); toast('Select and copy your access code.'); }
+  }
+  else if (action === 'sync-account') { account.refresh().then(() => { if (account.conflict) showConflict(); else showAccount(); }); }
+  else if (action === 'resolve-account') showConflict();
+  else if (action === 'use-local-progress' || action === 'use-remote-progress') { account.resolve(action === 'use-remote-progress').then(() => { if (session?.mode === 'exam' && session.deadline <= Date.now()) completeSession(true); if (account.conflict) showConflict(); else showAccount(); }); }
+  else if (action === 'sign-out') { account.signOut().then(ok => { if (!ok) { if (account.conflict) showConflict(); else toast('Your latest progress still needs to sync. Reconnect and save before signing out.'); return; } loadGuest(); route = 'study'; render(); $('#dialog').close(); toast('Signed out. Enter your code to return to your saved progress.'); }); }
+  else if (action === 'close-dialog') $('#dialog').close();
   else if (action === 'help') modal('Make it stick, one slide at a time.', '<div class="help-item"><strong>Match a definition</strong><p>See a term and choose its exact slide definition.</p></div><div class="help-item"><strong>Recall the term</strong><p>Read a slide definition and type its matching term. Case and spacing are flexible; abbreviations are accepted only when they appear on the slide.</p></div><div class="help-item"><strong>Order the steps</strong><p>Use up/down arrows to reconstruct a procedure. Every step keeps the slide’s wording.</p></div><div class="help-item"><strong>Concept check</strong><p>Connect properties, mechanisms, and comparisons using multiple choice.</p></div><p>Practice gives feedback after each answer. Mock exams balance selected topics, avoid repeating a concept, and reveal feedback only after submission. Questions are curated from text in the slides; this is a study aid, not the lecturer’s exam or an exhaustive transcription.</p>');
   else if (action === 'toggle-topic') { settings.topics = settings.topics.includes(value) ? settings.topics.filter(t => t !== value) : [...settings.topics, value]; saveSettings(); render(); }
   else if (action === 'toggle-all') { settings.topics = settings.topics.length === 4 ? [] : TOPICS.map(t => t.id); saveSettings(); render(); }
@@ -230,7 +314,7 @@ document.addEventListener('click', event => {
   else if (action === 'retry-results') startSession(false, finished.ids.filter(id => !grade(byId.get(id), finished.responses[id])));
   else if (action === 'export-progress') { const blob = new Blob([JSON.stringify(progress, null, 2)], { type: 'application/json' }); const url = URL.createObjectURL(blob), link = document.createElement('a'); link.href = url; link.download = 'lumen-progress.json'; link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000); }
   else if (action === 'confirm-import') { progress = window.pendingImport; delete window.pendingImport; persist(STORAGE_KEY, progress); $('#dialog').close(); render(); toast('Your progress has been restored.'); }
-  else if (action === 'reset-progress') modal('Start with a clean slate?', '<p>This removes your study history and saved session from this browser. Export a backup first if you want to keep it.</p>', '<button class="btn secondary" data-action="close-dialog">Keep my progress</button><button class="btn primary" data-action="confirm-reset">Reset progress</button>');
+  else if (action === 'reset-progress') modal('Start with a clean slate?', `<p>${account.connected ? 'This removes the study history and unfinished session saved to your access code on every device.' : 'This removes your study history and saved session from this browser.'} Export a backup first if you want to keep it.</p>`, '<button class="btn secondary" data-action="close-dialog">Keep my progress</button><button class="btn primary" data-action="confirm-reset">Reset progress</button>');
   else if (action === 'confirm-reset') { progress = emptyProgress(); session = null; finished = null; persist(STORAGE_KEY, progress); saveSession(); $('#dialog').close(); render(); }
 });
 window.addEventListener('hashchange', () => {
@@ -238,23 +322,20 @@ window.addEventListener('hashchange', () => {
   if (session && route === 'session') collectResponse();
   const next = location.hash.slice(1); route = ['study','exam','progress','library'].includes(next) ? next : 'study'; render(); window.scrollTo(0, 0);
 });
-window.addEventListener('pagehide', () => { if (session && route === 'session') { collectResponse(); saveSession(); } });
+window.addEventListener('pagehide', () => { if (session && route === 'session') { collectResponse(); saveSession(); } account.flush(true); });
+window.addEventListener('online', () => account.refresh());
+window.addEventListener('focus', () => { if (bank.length) account.refresh(); });
 window.addEventListener('visibilitychange', () => { if (!document.hidden && session?.mode === 'exam' && route === 'session') updateTimer(); });
 
 async function init() {
   try {
     const results = await Promise.all(['/data/questions.json', '/data/sources.json'].map(async url => { const response = await fetch(url); if (!response.ok) throw new Error('Data unavailable'); return response.json(); }));
     [bank, sources] = results; byId = new Map(bank.map(q => [q.id, q]));
-    try {
-      const saved = loadJSON(localStorage, STORAGE_KEY, emptyProgress());
-      if (saved.version === 1 && saved.questions && Array.isArray(saved.sessions) && Array.isArray(saved.days)) progress = saved;
-      const preferences = loadJSON(localStorage, SETTINGS_KEY, null);
-      if (preferences) { settings = { ...settings, ...preferences }; settings.topics = settings.topics.filter(id => topicFor(id)); settings.types = settings.types.filter(id => TYPES[id]); }
-      const savedSession = loadJSON(localStorage, SESSION_KEY, null);
-      if (savedSession && savedSession.ids?.length && savedSession.ids.every(id => byId.has(id)) && savedSession.responses && savedSession.checked && savedSession.orders && savedSession.options && savedSession.position >= 0 && savedSession.position < savedSession.ids.length) session = savedSession;
-    } catch { storageAvailable = false; }
+    loadGuest();
+    const cachedAccount = account.restore(); if (cachedAccount) applySnapshot(cachedAccount);
     route = ['study','exam','progress','library'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'study';
     if (session?.mode === 'exam' && session.deadline <= Date.now()) completeSession(true); else render();
+    account.refresh().then(() => { if (session?.mode === 'exam' && session.deadline <= Date.now()) completeSession(true); });
     if (!storageAvailable) toast('Browser storage is unavailable. Progress will last only for this visit.');
   } catch (error) { $('#app').innerHTML = '<div class="loading"><span class="brand-mark">l</span><h1>Your study room couldn’t load.</h1><p>Check your connection and refresh the page.</p><button class="btn primary" onclick="location.reload()">Try again</button></div>'; console.error(error); }
 }
