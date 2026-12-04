@@ -13,7 +13,7 @@ A responsive study app built from the PDFs in `lecture_note/`. The Midterm and F
 - Choose **Save with a code** to generate a private access code without giving a name, email, or password. Enter it on another device to restore completed progress, the unfinished session (including exam deadlines), and study preferences. New accounts include existing browser progress; signing in to another account keeps guest browser progress separate.
 - Account saves retry after reconnecting. If two devices edit concurrently, choose which progress copy to keep; outdated saves cannot silently replace newer progress.
 
-Midterm covers 197 PDF pages. Final covers 175 PDF pages, including the ISMRM MRI walkthrough. The Final library uses the original PDFs embedded in the eight Samsung Notes files. Final equations were checked against the rendered source slides, including equations that text extraction could only partially read.
+Midterm covers 197 PDF pages. Final covers 175 PDF pages, including the ISMRM MRI walkthrough. The Final PDFs include the handwritten notes from the eight Samsung Notes files and retain searchable slide text. Final equations were checked against the rendered source slides, including equations that text extraction could only partially read.
 
 ## Run locally
 
