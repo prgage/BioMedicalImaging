@@ -1,0 +1,83 @@
+{
+  "id": "Week12_MRI1_261124_090636",
+  "file": "Week12_MRI1_261124_090636.pdf",
+  "pageCount": 19,
+  "pages": [
+    {
+      "page": 1,
+      "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n          Week 12\nMagnetic Resonance Imaging 1\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+    },
+    {
+      "page": 2,
+      "text": "Advantages of MRI\n• No ionizing radiation (noninvasive)\n• Imaging in any 2D or 3D planes\n• Excellent soft tissue contrast\n• Relatively high spatial resolution (~ 1mm or less)\n• No limitation in depth.\n• Anatomical, physiological, metabolic, and\n  functional imaging within one single modality\n• Virtually all parts of the body can be diagnosed.\n                                                       2"
+    },
+    {
+      "page": 3,
+      "text": "Disadvantages of MRI\n• Image acquisition is slower than CT or ultrasound.\n(typically it takes ~30 min for acquisition of several\ndifferent types of scan)\n• Some patients cannot be scanned with MRI\n  because of strong magnetic field (e.g., pacemaker,\n  metallic implant)\n• MRI is much more expensive than CT or\n  ultrasound.\n                                                         3"
+    },
+    {
+      "page": 4,
+      "text": "Three Major Hardware Components of\n                MRI\n• Magnet (typically superconducting)\n• A radiofrequency transmitter and receiver\n• A set of 3 gradient coils (X, Y, Z)\n\n\n\n\n                                              4"
+    },
+    {
+      "page": 5,
+      "text": "Overview of MRI\n• Typical clinical MRI has a field strength of 3T, 60,000\n  times greater than the earth’s magnetic field.\n• The magnetic field causes protons to precess at a\n  frequency proportional to the strength of the\n  magnetic field, i.e., the resonant frequency.\n• A radiofrequency (RF) coil transmits and receives\n  signals at the resonant frequency .\n• Gradient coils modulate the resonant frequency\n  dependent on spatial location along X, Y, and Z.          5"
+    },
+    {
+      "page": 6,
+      "text": "Effects of Magnetic Fields on Protons\n                in the Body (1)\n• MRI signals are from protons (hydrogen nuclei in most cases) in water and\n    lipid.\n• Proton is a spinning charged particle : magnetic moment ()\n• A nucleus with either an odd atomic number or an odd mass number has\n    an angular momentum P, called “spin”.\n• Relationship between magnetic moment and spin angular momentum (P)\n                             : gyromagnetic ratio (267.54 MHz/T)\n•   Random orientation of the magnetic\n    moments without B0\n•   The magnetic moments are aligned at\n    two angles of =54.7 (called magic\n    angle) in the existence of an external\n    magnetic field B0 (quantum mechanics)                                 6"
+    },
+    {
+      "page": 7,
+      "text": "Effects of Magnetic Fields on Protons\n             in the Body (2)\n• The energy difference (E) = hB0/2\n• h : Plank’s constant (6.63 x 10-34 Js)\n• Ratio of numbers of protons in each of the two states from\n  Boltzmann Equation :\n\n\n• k : Boltzmann’s constant (1.38x10-23 J/K)\n• T : temperature in Kelvin\n• MRI detects the small difference between Nanti-parallel and\n  Nparallel, which is called spin excess, not the total # of protons\n  (Ntotal).\n                                                                       7"
+    },
+    {
+      "page": 8,
+      "text": "Effects of Magnetic Fields on Protons\n            in the Body (3)\n\n\n\n\n                                        8"
+    },
+    {
+      "page": 9,
+      "text": "Effects of Magnetic Fields on Protons\n            in the Body (4)\n\n\n\n\n                         10-23\n\n\n\n\n                                        9"
+    },
+    {
+      "page": 10,
+      "text": "Classical Precession (1)\n• B0 field aligns the proton magnetic moment with itself,\n  creating a torque C as follows.\n\n\n\n\n• iN : a unit vector normal to both  and B0.\n• The torque causes the proton to precess around B0.\n\n                                                            10"
+    },
+    {
+      "page": 11,
+      "text": "Classical Precession (2)\n• The angular precession frequency can be calculated by combining\n  the quantum mechanical analysis and classical analysis.\n• Torque (C) is defined as the time rate of change in angular\n  momentum\n•  : precession angle.\n• Approximation\n\n\n\n\n• Placing a proton in a magnetic field causes it to precess around B0\n  at a frequency proportional to B0 (B0), called Larmor frequency.     11"
+    },
+    {
+      "page": 12,
+      "text": "Classical Precession (3)\n\n\n\n\n                           12"
+    },
+    {
+      "page": 13,
+      "text": "Classical Precession (4)\n      • There are many proton spins parallel or anti-parallel to B0 with\n         slightly more spins parallel to B0  Net Magnetization\n      • Net magnetization (sum of all magnetizations): a simple vector\n          along the direction of B0 (Z) determined by the slightly higher\n          number of spins parallel to B0 (majority of parallel and anti-\n          parallel spins are cancelled out)\n      • Net magnetization (M0)\n\n\n\n\n                                                                                      13\n\n(Spin angular momentum along z-axis        ℏ   ·   , ∴ magnetic moment along z−axis\n(https://en.wikipedia.org/wiki/Spin-1/2)"
+    },
+    {
+      "page": 14,
+      "text": "Effects of a RF pulse on Magnetization\n• Magnetic Resonance : Application of electromagnetic (EM)\n  field, usually referred to as radiofrequency field, to change\n  states of some spins parallel to B0 to those anti-parallel to B0.\n• The energy of EM pulse corresponds to E=hf\n\n\n\n\n• The frequency of the RF pulse for magnetic resonance is\n  identical to the precession frequency.\n\n                                                                      14"
+    },
+    {
+      "page": 15,
+      "text": "Creation of Transverse Magnetization (1)\n     Spin excess           Excitation                   90° RF                  Relaxation\n                                        RF                        Antenna\n            RF                z                           z       (RF coils)\n       z                                                                            z\n\n\n\n\n                                                                 FID\n\n                                        y'                         y'\n                   y'     x'                       x'                                        y'\nx'                                                                             x'\n\n\n\n •     Longitudinal magnetization : decreases overall. Some protons pick up energy,\n       go from low energy (parallel) to high energy (antiparallel)\n •     Transverse magnetization : protons precess in phase (appears)\n •     Free induction decay (FID) signals detectable (transverse magnetization).\n •     Only transverse magnetization can be detected and used for imaging. Why?\n        Most non-excited spins are along the longitudinal direction.\n •     The transverse magnetization is rotating at 0.  rotating frame (x’-y’-z) 15"
+    },
+    {
+      "page": 16,
+      "text": "Creation of Transverse Magnetization (2)\n• Magnetic component of the RF pulse, termed the B1 field,\n  produces a torque which causes the net magnetization to\n  rotate toward the xy-plane (MZ , Mxy ).\n\n\n\n\n• Tip angle or flip angle () is the rotation angle of the net\n  magnetization, proportional to strength of the RF field (B1) and\n  the duration (B1)\n\n• A tip angle of 90 provides the maximum transverse signal.\n• A tip angle of 180 : no transverse signal (+z  -z)               16"
+    },
+    {
+      "page": 17,
+      "text": "Creation of Transverse Magnetization (3)\n\n\n\n\n                                       17"
+    },
+    {
+      "page": 18,
+      "text": "Faraday Induction: the Basis of MR Signal\n             Detection (1)\n• An RF coil (typically a pair of RF coils with 90 to each other) for\n  detection.\n• Faraday’s law of induction :\n  (V : voltage in detector,  : magnetic flux)\n\n\n• After 90 RF pulse,\n\n\n\n\n                                                                         18"
+    },
+    {
+      "page": 19,
+      "text": "Rotating Reference Frame\n• It is convenient to express and visualize the evolution of the\n  magnetic vector in a frame of reference, called rotating frame, that\n  is rotating at the Larmor frequency (0):\n\n\n\n\n• The precessing magnetization can be represented in a simpler form\n  (look like a stationary magnetization ).\n\n\n\n\n                                                                     19"
+    }
+  ]
+}

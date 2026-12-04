@@ -1,0 +1,2524 @@
+[
+  {
+    "id": "final-nm-spect-definition",
+    "conceptId": "final-spect-definition",
+    "topic": "nuclear-final",
+    "type": "choice",
+    "prompt": "Which description explains how SPECT relates to planar scintigraphy?",
+    "answer": "Tomographic reconstruction from multiple scintigraphy projections",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 3,
+      "quote": "Tomographic imaging of planar scintigraphy"
+    },
+    "options": [
+      "Tomographic reconstruction from multiple scintigraphy projections",
+      "A single planar acquisition displayed at higher contrast",
+      "Transmission tomography using an external X-ray source",
+      "Coincidence tomography of annihilation photon pairs"
+    ]
+  },
+  {
+    "id": "final-nm-spect-rotation",
+    "conceptId": "final-spect-rotation",
+    "topic": "nuclear-final",
+    "type": "choice",
+    "prompt": "How far does a single Anger camera head typically rotate for SPECT?",
+    "answer": "360°",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 4,
+      "quote": "typically rotated 360 rather than 180 in a single head system."
+    },
+    "options": [
+      "360°",
+      "180°",
+      "270°",
+      "90°"
+    ],
+    "explanation": "Opposite views sample different source-to-detector distances and attenuation, so they are not redundant."
+  },
+  {
+    "id": "final-nm-triple-window",
+    "conceptId": "final-triple-window",
+    "topic": "nuclear-final",
+    "type": "formula",
+    "prompt": "Recall the SPECT triple-energy-window scatter correction. S is the corrected signal, P is the primary-window signal, L and R are the two side-window signals, W_m is the primary width, and W_s is the width of each side window.",
+    "answer": "S = P − (L + R) × W_m/(2W_s)",
+    "aliases": [
+      "S=P-(L+R)*W_m/(2*W_s)",
+      "P-(L+R)*W_m/(2*W_s)",
+      "S=P-(L+R)*Wm/(2*Ws)",
+      "S=P-(L+R)*Wm/(2Ws)",
+      "P-(L+R)*Wm/(2Ws)",
+      "S=P-Wm*(L+R)/(2*Ws)",
+      "P-(L+R)*W_m/(2W_s)",
+      "S=P-W_m(L+R)/(2W_s)",
+      "S=P-(L+R)*(W_m/(2W_s))"
+    ],
+    "explanation": "Sum the counts from both scatter windows. Scale by the ratio of the primary width to the combined side-window width, then subtract from the primary counts.",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 5,
+      "quote": "Triple-energy window : Sprimary – Ssecondary, sum* Wm/2Ws"
+    }
+  },
+  {
+    "id": "final-nm-chang-assumption",
+    "conceptId": "final-chang-assumption",
+    "topic": "nuclear-final",
+    "type": "choice",
+    "prompt": "What assumption underlies Chang’s multiplicative attenuation correction?",
+    "answer": "Uniform attenuation coefficient within the body",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 6,
+      "quote": "assume uniform attenuation within the body"
+    },
+    "options": [
+      "Uniform attenuation coefficient within the body",
+      "The same attenuation path length for every source location",
+      "An attenuation coefficient measured separately at every image location",
+      "A source at the same depth for every projection"
+    ]
+  },
+  {
+    "id": "final-nm-chang-correction",
+    "conceptId": "final-chang-correction",
+    "topic": "nuclear-final",
+    "type": "formula",
+    "prompt": "Write Chang’s attenuation-corrected signal S_corr in terms of the measured signal S, uniform linear attenuation coefficient μ, and path length x.",
+    "answer": "S_corr = S exp(μx)",
+    "aliases": [
+      "S_corr=S*exp(mu*x)",
+      "S_corr=S*exp(mux)",
+      "S_corr=S*e^(mu*x)",
+      "S*exp(mu*x)",
+      "S*e^(mu*x)",
+      "S_corr=S e^(mu x)",
+      "S_corr=S exp(mu*x)",
+      "S_corr=S*e^(μx)",
+      "S_corr=Sexp(μx)",
+      "Sexp(μx)",
+      "Se^(μx)",
+      "S_corr=S*exp(μx)"
+    ],
+    "explanation": "The acquisition attenuates signal by exp(−μx), so compensation multiplies it by exp(+μx). The units of μ and x must make μx dimensionless.",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 6,
+      "quote": "Scale each projection up with e+x."
+    }
+  },
+  {
+    "id": "final-nm-iterative-recon",
+    "conceptId": "final-iterative-recon",
+    "topic": "nuclear-final",
+    "type": "order",
+    "prompt": "Order these steps in the iterative SPECT reconstruction example.",
+    "answer": [
+      "Initialize the model",
+      "Initial guess of the distribution of radioactivity using FBP",
+      "Generating a new sinogram based on the model",
+      "Calculating the error between the measured sinogram and the estimation",
+      "Updating the model parameter(s) to reduce the error.",
+      "Repeat the above procedure until the error is minimized."
+    ],
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 7,
+      "quote": "Iterative reconstruction algorithms"
+    }
+  },
+  {
+    "id": "final-nm-spect-ct-fusion",
+    "conceptId": "final-spect-ct-fusion",
+    "topic": "nuclear-final",
+    "type": "choice",
+    "prompt": "What image combination does SPECT/CT provide in addition to attenuation correction?",
+    "answer": "CT anatomy with SPECT function",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 8,
+      "quote": "fusion of high-resolution anatomical (CT) and functional (SPECT) images."
+    },
+    "options": [
+      "CT anatomy with SPECT function",
+      "CT function with SPECT anatomy",
+      "Two functional maps from different SPECT tracers",
+      "Two anatomical maps from separate transmission scans"
+    ]
+  },
+  {
+    "id": "final-nm-annihilation-energy",
+    "conceptId": "final-annihilation-energy",
+    "topic": "nuclear-final",
+    "type": "choice",
+    "prompt": "What is the energy of each photon from ideal positron–electron annihilation in PET?",
+    "answer": "511 keV",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 12,
+      "quote": "photons with energies of 511 keV moving 180 back to back."
+    },
+    "options": [
+      "511 keV",
+      "1,022 keV",
+      "140 keV",
+      "255.5 keV"
+    ],
+    "explanation": "There are two 511 keV photons. Coincidence detection links the detectors that record them."
+  },
+  {
+    "id": "final-nm-pet-coincidence-electronics",
+    "conceptId": "final-pet-coincidence-electronics",
+    "topic": "nuclear-final",
+    "type": "choice",
+    "prompt": "Which detection component is specific to PET in this comparison with SPECT?",
+    "answer": "Annihilation coincidence circuitry",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 14,
+      "quote": "annihilation coincidence circuitry"
+    },
+    "options": [
+      "Annihilation coincidence circuitry",
+      "Pulse height analyzer",
+      "Photomultiplier tubes",
+      "Anger positioning circuitry"
+    ]
+  },
+  {
+    "id": "final-nm-pet-line-location",
+    "conceptId": "final-pet-line-location",
+    "topic": "nuclear-final",
+    "type": "choice",
+    "prompt": "With ordinary coincidence detection and no time-of-flight estimate, where can the PET annihilation be localized for one valid detector pair?",
+    "answer": "Somewhere along the line joining the two detectors",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 16,
+      "quote": "An event declared by a pair of simultaneous gamma rays must have occurred somewhere along the line joining the two detectors"
+    },
+    "options": [
+      "Somewhere along the line joining the two detectors",
+      "At the midpoint between the two detectors",
+      "Somewhere along the perpendicular bisector of the detector pair",
+      "At the detector that recorded a higher-energy photon"
+    ]
+  },
+  {
+    "id": "final-nm-coincidence-window",
+    "conceptId": "final-coincidence-window",
+    "topic": "nuclear-final",
+    "type": "formula",
+    "prompt": "Write the PET coincidence resolving time T in terms of the per-channel delay τ in the lecture’s coincidence circuit.",
+    "answer": "T = 2τ",
+    "aliases": [
+      "T=2*tau",
+      "2tau",
+      "2*tau"
+    ],
+    "explanation": "The coincidence resolving window spans twice the channel delay. The lecture gives a typical total of 6–12 ns for this circuit.",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 17,
+      "quote": "Coincidence resolving time = 2"
+    }
+  },
+  {
+    "id": "final-nm-timing-difference",
+    "conceptId": "final-timing-difference",
+    "topic": "nuclear-final",
+    "type": "calculation",
+    "prompt": "The photon paths to two PET detectors differ in length by 28 cm. Use c = 3.00 × 10⁸ m/s. What is the detection time difference in ns?",
+    "answer": "0.93 ns",
+    "value": 0.9333,
+    "tolerance": 0.02,
+    "unit": "ns",
+    "explanation": "Δt = Δd/c = 0.28 m/(3.00 × 10⁸ m/s) = 9.33 × 10⁻¹⁰ s = 0.93 ns. Use the difference in photon path lengths.",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 18,
+      "quote": "0.93 ns < 1 ns"
+    }
+  },
+  {
+    "id": "final-nm-pet-coincidence-survival",
+    "conceptId": "final-pet-coincidence-survival",
+    "topic": "nuclear-final",
+    "type": "calculation",
+    "prompt": "Two opposite PET photons from one annihilation travel 8 cm and 12 cm through a uniform material with μ = 0.10 cm⁻¹. Ignoring detector inefficiency, what percentage of events survive attenuation as coincidences?",
+    "answer": "13.5%",
+    "value": 13.534,
+    "tolerance": 0.5,
+    "unit": "%",
+    "explanation": "Both photons must reach their detectors. Multiply exp(−0.10 × 8) by exp(−0.10 × 12), which gives exp(−2) ≈ 0.135. The result depends on the total path length where the coefficient is uniform.",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 19,
+      "quote": "The number of coincidence event (Nc) at position s0 on L(l,)"
+    }
+  },
+  {
+    "id": "final-nm-pet-radon",
+    "conceptId": "final-pet-radon",
+    "topic": "nuclear-final",
+    "type": "choice",
+    "prompt": "Once attenuation has been corrected, what mathematical operation describes the PET projections of activity?",
+    "answer": "Radon transform",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 20,
+      "quote": "The measured signals are Radon transform of the radioactivity."
+    },
+    "options": [
+      "Radon transform",
+      "inverse Fourier transform",
+      "2D FFT",
+      "convolution backprojection"
+    ]
+  },
+  {
+    "id": "final-nm-pet-random",
+    "conceptId": "final-pet-random",
+    "topic": "nuclear-final",
+    "type": "choice",
+    "prompt": "How does the lecture estimate random accidental coincidences in PET?",
+    "answer": "Estimate coincidences in a deliberately delayed timing window",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 22,
+      "quote": "Additional second measurement with 60 ns delay provides random accidental coincidences."
+    },
+    "options": [
+      "Estimate coincidences in a deliberately delayed timing window",
+      "Compare counts in the primary and adjacent energy windows",
+      "Map attenuation from an external transmission scan",
+      "Reconstruct the data using additional projection angles"
+    ]
+  },
+  {
+    "id": "final-nm-pet-scatter-lor",
+    "conceptId": "final-pet-scatter-lor",
+    "topic": "nuclear-final",
+    "type": "choice",
+    "prompt": "What geometrical error can a scattered photon introduce in PET?",
+    "answer": "The assigned line of response can miss the actual annihilation site",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 22,
+      "quote": "Scattered  ray(s) provide a wrong line of reconstruction (LOR)."
+    },
+    "options": [
+      "The assigned line of response can miss the actual annihilation site",
+      "The annihilation site is assigned to the exact midpoint of the detectors",
+      "The assigned line always passes through the annihilation site but is reversed",
+      "Only the event time is shifted, with the assigned line unchanged"
+    ]
+  },
+  {
+    "id": "final-nm-pet-spect-resolution",
+    "conceptId": "final-pet-spect-resolution",
+    "topic": "nuclear-final",
+    "type": "choice",
+    "prompt": "Which spatial-resolution trend describes SPECT in the lecture?",
+    "answer": "Resolution typically worsens with depth",
+    "source": {
+      "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+      "page": 26,
+      "quote": "worse resolution in deeper body region"
+    },
+    "options": [
+      "Resolution typically worsens with depth",
+      "Resolution is uniform across depths",
+      "Resolution typically improves with depth",
+      "Resolution depends on depth for PET alone"
+    ]
+  },
+  {
+    "id": "final-us-001",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-compressibility-speed",
+    "prompt": "Write the expression for sound speed c using medium compressibility κ and density ρ.",
+    "answer": "c = 1/√(κρ)",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 7,
+      "quote": "c : speed of ultrasound,  : tissue density,  : compressibility"
+    },
+    "explanation": "Both density and compressibility are inside the square root in the denominator.",
+    "aliases": [
+      "1/sqrt(kappa*rho)",
+      "c=1/sqrt(kappa*rho)",
+      "1/√(κρ)",
+      "1/sqrt(k*rho)",
+      "c=1/sqrt(k*rho)",
+      "c=(κρ)^(-1/2)",
+      "(κρ)^(-1/2)"
+    ]
+  },
+  {
+    "id": "final-us-002",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-impedance",
+    "prompt": "Write characteristic acoustic impedance Z in terms of density ρ and sound speed c.",
+    "answer": "Z = ρc",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 8,
+      "quote": "Characteristic acoustic impedance (Z)"
+    },
+    "explanation": "Pressure divided by particle velocity also gives this impedance. Sound propagation speed c and particle velocity are distinct.",
+    "aliases": [
+      "rho*c",
+      "rho c",
+      "ρc",
+      "ρ*c",
+      "cρ",
+      "c*rho",
+      "Z=rho*c",
+      "Z=c*rho",
+      "z=rho*c",
+      "z=rho c",
+      "z=ρ*c",
+      "z=cρ",
+      "z=c*rho"
+    ]
+  },
+  {
+    "id": "final-us-003",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-pressure-coefficients",
+    "prompt": "Write the pressure transmission coefficient T_p in terms of the pressure reflection coefficient R_p.",
+    "answer": "T_p = 1 + R_p",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 11,
+      "quote": "Reflection and transmission pressure coefficients : Tp = Rp + 1"
+    },
+    "explanation": "At the interface, incident pressure plus reflected pressure matches transmitted pressure.",
+    "aliases": [
+      "Tp=1+Rp",
+      "Tp=Rp+1",
+      "T_p=R_p+1",
+      "1+R_p",
+      "1+Rp",
+      "R_p+1",
+      "Rp+1",
+      "tp=1+rp",
+      "tp=rp+1",
+      "tp = rp + 1",
+      "t_p=r_p+1",
+      "1+rp",
+      "rp+1",
+      "1+r_p",
+      "r_p+1"
+    ]
+  },
+  {
+    "id": "final-us-004",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-intensity-coefficients",
+    "prompt": "Write the intensity transmission coefficient T_I in terms of the intensity reflection coefficient R_I.",
+    "answer": "T_I = 1 − R_I",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 11,
+      "quote": "Reflection and transmission intensity coefficients : TI = 1RI"
+    },
+    "explanation": "The reflected and transmitted intensity fractions add to one under the slide’s model.",
+    "aliases": [
+      "TI=1-RI",
+      "1-R_I",
+      "1-RI",
+      "ti=1-ri",
+      "1-ri",
+      "1-r_i"
+    ]
+  },
+  {
+    "id": "final-us-005",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-normal-pressure-reflect",
+    "prompt": "At normal incidence, write the pressure reflection coefficient R_p for medium 1 with impedance Z_1 and medium 2 with impedance Z_2.",
+    "answer": "R_p = (Z_2 − Z_1)/(Z_2 + Z_1)",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 12,
+      "quote": "When 90 incidence (I=0), the reflected signals are strongest."
+    },
+    "explanation": "For pressure, the sign indicates the reflected wave’s phase relative to the incident wave.",
+    "aliases": [
+      "Rp=(Z2-Z1)/(Z2+Z1)",
+      "R_p=(Z_2-Z_1)/(Z_1+Z_2)",
+      "(Z_2-Z_1)/(Z_2+Z_1)",
+      "(Z2-Z1)/(Z2+Z1)",
+      "rp=(z2-z1)/(z2+z1)",
+      "rp=(z2-z1)/(z1+z2)",
+      "(z2-z1)/(z2+z1)",
+      "(z2-z1)/(z1+z2)",
+      "(z_2-z_1)/(z_1+z_2)",
+      "(z_2-z_1)/(z_2+z_1)"
+    ]
+  },
+  {
+    "id": "final-us-006",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-normal-intensity-reflect",
+    "prompt": "At normal incidence, write the intensity reflection coefficient R_I using impedances Z_1 and Z_2.",
+    "answer": "R_I = ((Z_2 − Z_1)/(Z_2 + Z_1))²",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 12,
+      "quote": "When 90 incidence (I=0), the reflected signals are strongest."
+    },
+    "explanation": "At normal incidence, R_I equals R_p squared. Swapping the media reverses the pressure coefficient’s sign but preserves the intensity coefficient.",
+    "aliases": [
+      "RI=((Z2-Z1)/(Z2+Z1))^2",
+      "((Z_2-Z_1)/(Z_2+Z_1))^2",
+      "((Z2-Z1)/(Z2+Z1))^2",
+      "(Z2-Z1)^2/(Z2+Z1)^2",
+      "R_I=(Z_2-Z_1)^2/(Z_2+Z_1)^2",
+      "R_I=((Z_1-Z_2)/(Z_1+Z_2))^2",
+      "ri=((z2-z1)/(z2+z1))^2",
+      "ri=((z2-z1)/(z1+z2))^2",
+      "((z2-z1)/(z2+z1))^2",
+      "((z2-z1)/(z1+z2))^2",
+      "((z_2-z_1)/(z_2+z_1))^2",
+      "(z2-z1)^2/(z2+z1)^2",
+      "ri=(z2-z1)^2/(z2+z1)^2",
+      "ri=((z1-z2)/(z1+z2))^2",
+      "((z1-z2)/(z1+z2))^2"
+    ]
+  },
+  {
+    "id": "final-us-007",
+    "topic": "ultrasound",
+    "type": "calculation",
+    "conceptId": "final-us-normal-intensity-reflect",
+    "prompt": "At normal incidence, Z_1 = 1 and Z_2 = 3 in the same units. What fraction of intensity is reflected? Give a decimal.",
+    "answer": "0.25",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 12,
+      "quote": "When 90 incidence (I=0), the reflected signals are strongest."
+    },
+    "explanation": "The pressure coefficient is (3 − 1)/(3 + 1) = 0.5. Squaring it gives the reflected intensity fraction of 0.25.",
+    "value": 0.25,
+    "tolerance": 1e-05
+  },
+  {
+    "id": "final-us-008",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-equal-impedances",
+    "prompt": "Both sides of a boundary have the same acoustic impedance. What happens to reflection at normal incidence?",
+    "answer": "There is no reflected signal.",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 12,
+      "quote": "no backscattering  tissue boundary undetectable"
+    },
+    "explanation": "The numerator Z_2 − Z_1 is zero when the impedances match.",
+    "options": [
+      "There is no reflected signal.",
+      "All the incident intensity is reflected.",
+      "The reflected pressure must be negative.",
+      "Half the incident intensity is reflected."
+    ]
+  },
+  {
+    "id": "final-us-009",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-air-shadow",
+    "prompt": "Why is the image deep to an air pocket weak in the limiting case described in the lecture?",
+    "answer": "A large mismatch reflects nearly all the intensity at the interface.",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 12,
+      "quote": "backscattered signal detection by transducer is maximized, but no signal from deeper region."
+    },
+    "explanation": "When one impedance approaches zero, intensity transmission tends to zero.",
+    "options": [
+      "A large mismatch reflects nearly all the intensity at the interface.",
+      "The incident and transmitted intensities are equal.",
+      "Air eliminates all backscattering at the interface.",
+      "The attenuation coefficient of soft tissue goes to zero."
+    ]
+  },
+  {
+    "id": "final-us-010",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-speckle",
+    "prompt": "How does speckle arise in a pulse-echo image?",
+    "answer": "Constructive and destructive interference of scattered waves",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 13,
+      "quote": "Mixture of constructive and destructive scattering known as speckle"
+    },
+    "explanation": "Scattered waves arriving with different relative phases can reinforce or cancel one another.",
+    "options": [
+      "Constructive and destructive interference of scattered waves",
+      "Isolated specular reflections from one smooth boundary",
+      "A varying gain applied to otherwise identical echoes",
+      "Uniform absorption through the same thickness of tissue"
+    ]
+  },
+  {
+    "id": "final-us-011",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-wavelength",
+    "prompt": "Write the ultrasound wavelength λ using propagation speed c and frequency f.",
+    "answer": "λ = c/f",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 7,
+      "quote": "Beam Geometry (2)"
+    },
+    "explanation": "Wavelength is the distance propagated in one period. The unit check is (m/s)/Hz = m.",
+    "aliases": [
+      "c/f",
+      "lambda=c/f",
+      "c*f^(-1)",
+      "lambda=c*f^(-1)"
+    ]
+  },
+  {
+    "id": "final-us-012",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-pressure-attenuation",
+    "prompt": "Write the pressure amplitude p(z) after propagation distance z using initial pressure amplitude p_0 and pressure attenuation coefficient α.",
+    "answer": "p(z) = p_0e^(−αz)",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 17,
+      "quote": "Exponential decrease in both pressure and intensity of ultrasound beam as a function of propagation distance"
+    },
+    "explanation": "The pressure amplitude decays with α. If the coefficient given is the intensity coefficient μ, use α = μ/2.",
+    "aliases": [
+      "p0*exp(-alpha*z)",
+      "p_0*exp(-alpha*z)",
+      "p0*e^(-alpha*z)",
+      "p0*exp(-αz)",
+      "p(z)=p0*exp(-alpha*z)",
+      "p(z)=p0*e^(-alpha*z)",
+      "p0e^(-αz)",
+      "p(z)=p(0)*exp(-alpha*z)",
+      "p(0)e^(-αz)",
+      "p(z)=p_0*exp(-α*z)"
+    ]
+  },
+  {
+    "id": "final-us-013",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-intensity-attenuation",
+    "prompt": "Write the intensity I(z) after one-way propagation distance z using incident intensity I_0 and intensity attenuation coefficient μ.",
+    "answer": "I(z) = I_0e^(−μz)",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 17,
+      "quote": "Exponential decrease in both pressure and intensity of ultrasound beam as a function of propagation distance"
+    },
+    "explanation": "The exponent is negative for a positive attenuation coefficient and propagation distance.",
+    "aliases": [
+      "I0*exp(-mu*z)",
+      "I0*e^(-mu*z)",
+      "I(z)=I0*exp(-mu*z)",
+      "I(z)=I0*e^(-mu*z)",
+      "I(z)=I(0)*exp(-mu*z)",
+      "I(z)=I(0)e^(-mu*z)",
+      "I_0e^(-mu*z)",
+      "i0*exp(-mu*z)",
+      "i_0*exp(-mu*z)",
+      "i0*e^(-mu*z)",
+      "i0*exp(-μz)",
+      "i(z)=i0*exp(-mu*z)",
+      "i(z)=i0*e^(-mu*z)",
+      "i0e^(-μz)",
+      "i(z)=i(0)*exp(-mu*z)",
+      "i(0)e^(-μz)",
+      "i(z)=i_0*exp(-μ*z)"
+    ]
+  },
+  {
+    "id": "final-us-014",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-attenuation-coefficients",
+    "prompt": "Write intensity attenuation coefficient μ in terms of pressure attenuation coefficient α when both are expressed in cm⁻¹.",
+    "answer": "μ = 2α",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 17,
+      "quote": "equals to 2 and is often represented in dB per cm."
+    },
+    "explanation": "Intensity scales with pressure squared, so the intensity exponential decays with twice the pressure attenuation coefficient.",
+    "aliases": [
+      "mu=2*alpha",
+      "mu=2alpha",
+      "2alpha",
+      "2*alpha",
+      "2α",
+      "2*α",
+      "μ=2*α"
+    ]
+  },
+  {
+    "id": "final-us-015",
+    "topic": "ultrasound",
+    "type": "calculation",
+    "conceptId": "final-us-attenuation-db",
+    "prompt": "A 3 MHz beam travels 4 cm one way through soft tissue. Using 1 dB per cm per MHz, what is the loss in dB?",
+    "answer": "12 dB",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 17,
+      "quote": "Freq. dependence of  for soft tissue = 1 dBcm-1MHz-1"
+    },
+    "explanation": "Multiply 1 dB/(cm·MHz) by 3 MHz and 4 cm to obtain 12 dB.",
+    "value": 12,
+    "tolerance": 1e-05,
+    "unit": "dB"
+  },
+  {
+    "id": "final-us-016",
+    "topic": "ultrasound",
+    "type": "calculation",
+    "conceptId": "final-us-attenuation-ratio",
+    "prompt": "By what factor does intensity fall after 6 dB of loss? Use the slide’s approximation of 3 dB per halving.",
+    "answer": "4 ×",
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 17,
+      "quote": "3dB reduction corresponds to reduction in intensity by a factor of 2."
+    },
+    "explanation": "Two successive halvings give one quarter of the incident intensity. The intensity falls by a factor of four.",
+    "value": 4,
+    "tolerance": 1e-05,
+    "unit": "×"
+  },
+  {
+    "id": "final-us-017",
+    "topic": "ultrasound",
+    "type": "order",
+    "conceptId": "final-us-pulse-echo-chain",
+    "prompt": "Order the main instrumentation stages from excitation to recording the echo.",
+    "answer": [
+      "Generate and amplify an electrical pulse",
+      "Convert the electrical pulse to an acoustic pressure wave",
+      "Receive backscattered acoustic waves",
+      "Convert the received waves to voltage, amplify, and digitize"
+    ],
+    "source": {
+      "file": "Week10_Ultrasound1_261103_092325.pdf",
+      "page": 19,
+      "quote": "Backscattered pressure waves are detected in transducer, converted into voltage signals, amplified, ADC converted."
+    },
+    "explanation": "The same transducer converts electrical energy into an acoustic wave on transmission and converts the returning acoustic echo into an electrical signal on receive."
+  },
+  {
+    "id": "final-us-018",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-piezoelectricity",
+    "prompt": "Which conversion occurs in both directions in an ultrasound transducer?",
+    "answer": "Between oscillating voltage and changes in physical dimension",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 3,
+      "quote": "convert an oscillating voltage to changes in physical dimension, and vice versa."
+    },
+    "explanation": "Electrical drive produces mechanical vibration during transmission. An incoming pressure wave produces a voltage during reception.",
+    "options": [
+      "Between oscillating voltage and changes in physical dimension",
+      "Between a changing magnetic field and voltage",
+      "Between light intensity and pressure amplitude",
+      "Between mechanical displacement and a fixed temperature"
+    ]
+  },
+  {
+    "id": "final-us-019",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-pzt-resonance",
+    "prompt": "Write the resonant frequency f_0 of a PZT element with thickness t using sound speed c_crystal within the crystal.",
+    "answer": "f_0 = c_crystal/(2t)",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 4,
+      "quote": "The PZT element has natural resonant frequency (f0) with its thickness (t) being ½ of ultrasound wavelength in crystal"
+    },
+    "explanation": "The piezoelectric element is one half-wavelength thick at resonance.",
+    "aliases": [
+      "f0=c/(2*t)",
+      "f0=c/(2t)",
+      "c/(2t)",
+      "c/(2*t)",
+      "c_crystal/(2t)",
+      "c_crystal/(2*t)",
+      "f0=c_crystal/(2t)",
+      "f_0=c_crystal/(2*t)"
+    ]
+  },
+  {
+    "id": "final-us-020",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-matching-layer",
+    "prompt": "Write the matching-layer thickness t_m in terms of the wavelength λ in that layer.",
+    "answer": "t_m = λ/4",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 4,
+      "quote": "Thickness of matching layer = ¼ of ultrasound wavelength"
+    },
+    "explanation": "The layer uses a quarter wavelength for transmission. The PZT element itself uses a half wavelength at resonance.",
+    "aliases": [
+      "tm=λ/4",
+      "t=lambda/4",
+      "lambda/4",
+      "λ/4",
+      "0.25*lambda",
+      "0.25λ",
+      "t_m=lambda/4"
+    ]
+  },
+  {
+    "id": "final-us-021",
+    "topic": "ultrasound",
+    "type": "calculation",
+    "conceptId": "final-us-pzt-resonance",
+    "prompt": "Use 4,000 m/s as the PZT wave speed. What PZT thickness resonates at 4 MHz? Give the answer in mm.",
+    "answer": "0.50 mm",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 4,
+      "quote": "Thickness of crystal operating at 3MHz"
+    },
+    "explanation": "Thickness is 4,000/(2 × 4,000,000) m = 0.0005 m = 0.50 mm.",
+    "value": 0.5,
+    "tolerance": 1e-05,
+    "unit": "mm"
+  },
+  {
+    "id": "final-us-022",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-near-field-boundary",
+    "prompt": "Write the near-field boundary distance z_NFB for a circular transducer of radius r at wavelength λ.",
+    "answer": "z_NFB = r²/λ",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 6,
+      "quote": "transducer and NFB"
+    },
+    "explanation": "The formula uses the radius squared. If the specified size is diameter D, first use r = D/2.",
+    "aliases": [
+      "znfb=r^2/lambda",
+      "z_nfb=r^2/lambda",
+      "r^2/lambda",
+      "r²/λ",
+      "r^2/λ",
+      "z_nfb=r^2/λ",
+      "r*r/lambda",
+      "r*r/λ"
+    ]
+  },
+  {
+    "id": "final-us-023",
+    "topic": "ultrasound",
+    "type": "calculation",
+    "conceptId": "final-us-near-field-boundary",
+    "prompt": "A circular transducer has diameter 10 mm and the wavelength is 0.5 mm. How far from the transducer is the near-field boundary, in mm?",
+    "answer": "50 mm",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 6,
+      "quote": "transducer and NFB"
+    },
+    "explanation": "The radius is 5 mm. The boundary is r²/λ = 25 mm²/0.5 mm = 50 mm.",
+    "value": 50,
+    "tolerance": 1e-05,
+    "unit": "mm"
+  },
+  {
+    "id": "final-us-024",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-divergence-frequency",
+    "prompt": "For fixed transducer radius and sound speed, how does increasing frequency affect near-field distance and far-field divergence?",
+    "answer": "Near-field distance increases and divergence decreases.",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 6,
+      "quote": "Freq.    "
+    },
+    "explanation": "A higher frequency gives a shorter wavelength. That increases r²/λ and decreases 0.61λ/r in the divergence expression.",
+    "options": [
+      "Near-field distance increases and divergence decreases.",
+      "Near-field distance decreases and divergence increases.",
+      "Near-field distance and divergence both increase.",
+      "Near-field distance and divergence both decrease."
+    ]
+  },
+  {
+    "id": "final-us-025",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-gaussian-width",
+    "prompt": "For the approximate Gaussian lateral beam profile, write FWHM using standard deviation σ. Use the coefficient on the lecture slide.",
+    "answer": "FWHM = 2.36σ",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 8,
+      "quote": "Lateral resolution :     FWHM = 2.36 "
+    },
+    "explanation": "The full width at half maximum is about 2.355 standard deviations, rounded on the slide to 2.36.",
+    "aliases": [
+      "fwhm=2.36*sigma",
+      "2.36*sigma",
+      "2.36sigma",
+      "2.36σ",
+      "fwhm=2.36*σ",
+      "fwhm=2.355*σ",
+      "2.355σ",
+      "FWHM=2.36*sigma",
+      "2.36*sigma"
+    ]
+  },
+  {
+    "id": "final-us-026",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-axial-resolution",
+    "prompt": "Write axial resolution Δz in terms of transmitted pulse duration p_d and propagation speed c.",
+    "answer": "Δz = p_d c/2",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 8,
+      "quote": "Axial resolution = pdc / 2 (pd : pulse duration)"
+    },
+    "explanation": "Pulse duration times speed is spatial pulse length. Reflections must be separated by at least about half that length.",
+    "aliases": [
+      "dz=pd*c/2",
+      "delta_z=pd*c/2",
+      "pd*c/2",
+      "p_d*c/2",
+      "p_dc/2",
+      "c*pd/2",
+      "c*p_d/2",
+      "Δz=c*p_d/2",
+      "Δz=p_d*c/2",
+      "p_d c/2"
+    ]
+  },
+  {
+    "id": "final-us-027",
+    "topic": "ultrasound",
+    "type": "calculation",
+    "conceptId": "final-us-axial-resolution",
+    "prompt": "A 2 μs pulse propagates at 1,540 m/s. What is the axial resolution in mm?",
+    "answer": "1.54 mm",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 8,
+      "quote": "Axial resolution = pdc / 2 (pd : pulse duration)"
+    },
+    "explanation": "Multiply 2 × 10⁻⁶ s by 1,540 m/s, divide by 2, and convert metres to millimetres.",
+    "value": 1.54,
+    "tolerance": 1e-05,
+    "unit": "mm"
+  },
+  {
+    "id": "final-us-028",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-lateral-resolution",
+    "prompt": "At the focus, write lateral resolution in terms of wavelength λ, focal distance F, and aperture diameter D.",
+    "answer": "Lateral resolution = λF/D",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 10,
+      "quote": "Lateral resolution : F / D (D : transducer diameter)"
+    },
+    "explanation": "A larger aperture gives a narrower beam at a fixed focal distance and wavelength.",
+    "aliases": [
+      "λF/D",
+      "lambda*F/D",
+      "λ*F/D",
+      "Δx=lambda*F/D",
+      "Lateral resolution=lambda*F/D",
+      "λf/d",
+      "lambda*f/d",
+      "lambda f/d",
+      "lateral resolution=lambda*f/d",
+      "lateral resolution=λ*f/d",
+      "λ*f/d"
+    ]
+  },
+  {
+    "id": "final-us-029",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-resolution-penetration",
+    "prompt": "At a fixed number of cycles per pulse, what is the usual tradeoff when ultrasound frequency increases?",
+    "answer": "Finer axial resolution and reduced penetration",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 8,
+      "quote": "Tradeoff between spatial resolution (axial and lateral) and penetration depth for ultrasound frequency."
+    },
+    "explanation": "The duration of a fixed-cycle pulse decreases as frequency increases, while higher frequencies attenuate faster in soft tissue.",
+    "options": [
+      "Finer axial resolution and reduced penetration",
+      "Coarser axial resolution and reduced penetration",
+      "Finer axial resolution and increased penetration",
+      "Coarser axial resolution and increased penetration"
+    ]
+  },
+  {
+    "id": "final-us-030",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-depth-of-focus",
+    "prompt": "In the comparison shown, how is a tighter focus related to lateral beamwidth at focus and depth of focus?",
+    "answer": "Narrower beamwidth and shorter depth of focus",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 11,
+      "quote": "Tradeoff between depth-of-focus and lateral resolution"
+    },
+    "explanation": "A narrower beam at focus improves lateral resolution over a shorter depth range.",
+    "options": [
+      "Narrower beamwidth and shorter depth of focus",
+      "Narrower beamwidth and longer depth of focus",
+      "Wider beamwidth and shorter depth of focus",
+      "Wider beamwidth and longer depth of focus"
+    ]
+  },
+  {
+    "id": "final-us-031",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-linear-array",
+    "prompt": "How does the linear array described produce the next scan line?",
+    "answer": "It moves the active subgroup by one element.",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 14,
+      "quote": "Another group of elements for next line by shifting position of one element."
+    },
+    "explanation": "Delayed excitation and reception focus each scan line. The subgroup position determines the line location.",
+    "options": [
+      "It moves the active subgroup by one element.",
+      "It uses the same subgroup and electronically steers it to every line.",
+      "It excites the full aperture with a different delay pattern for every line.",
+      "It keeps the active elements and delays fixed and changes the line by switching receive gain."
+    ]
+  },
+  {
+    "id": "final-us-032",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-phased-array",
+    "prompt": "How does the phased array described generate a line?",
+    "answer": "Every element is excited with element-specific delays.",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 16,
+      "quote": "For each line in image, every element in the array is excited by voltage pulses applied at slightly different times."
+    },
+    "explanation": "Individual waves sum into a wavefront. The applied delays determine its direction and focus.",
+    "options": [
+      "Every element is excited with element-specific delays.",
+      "A subgroup moves by one element for each line.",
+      "Every element transmits simultaneously with the same timing for each line.",
+      "Only the closest element transmits and all other elements receive."
+    ]
+  },
+  {
+    "id": "final-us-033",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-time-gain",
+    "prompt": "What does time gain compensation do during the receive window?",
+    "answer": "Increases amplification for echoes arriving later",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 19,
+      "quote": "the amplification factor is increased as a function of time after transmission of the ultrasound pulse."
+    },
+    "explanation": "Late echoes generally come from deeper boundaries and have accumulated more attenuation.",
+    "options": [
+      "Increases amplification for echoes arriving later",
+      "Decreases amplification for echoes arriving later",
+      "Amplifies every echo equally throughout the receive window",
+      "Adjusts gain according to echo frequency without using arrival time"
+    ]
+  },
+  {
+    "id": "final-us-034",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-arrays-3d",
+    "prompt": "Which array described can acquire full 3D data without moving the probe through the elevation direction?",
+    "answer": "2D array",
+    "source": {
+      "file": "Week11_Ultrasound2_261110_091842.pdf",
+      "page": 20,
+      "quote": "dimensional array, no need to move the transducer. Full 3D data acquisition."
+    },
+    "explanation": "A two-dimensional array has elements distributed in both lateral and elevation dimensions.",
+    "options": [
+      "2D array",
+      "1D phased array",
+      "1.5D array described on the slide",
+      "A single piezoelectric crystal"
+    ]
+  },
+  {
+    "id": "final-us-035",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-mode-a",
+    "prompt": "Which mode displays one line of backscattered echo amplitude versus return time?",
+    "answer": "A-mode",
+    "source": {
+      "file": "Week11_Ultrasound3_261109_194552.pdf",
+      "page": 3,
+      "quote": "plots amplitude of backscattered echo vs time."
+    },
+    "explanation": "Return time along this line corresponds to depth.",
+    "options": [
+      "A-mode",
+      "M-mode",
+      "B-mode",
+      "Doppler mode"
+    ]
+  },
+  {
+    "id": "final-us-036",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-mode-m",
+    "prompt": "Which mode acquires a series of A-mode lines and displays changes as a function of observation time?",
+    "answer": "M-mode",
+    "source": {
+      "file": "Week11_Ultrasound3_261109_194552.pdf",
+      "page": 4,
+      "quote": "acquires a continuous series of A-mode lines and displays them as a function of time."
+    },
+    "explanation": "M-mode repeats a single beam line so the display can show the motion of structures along that line.",
+    "options": [
+      "M-mode",
+      "A-mode",
+      "B-mode",
+      "Doppler mode"
+    ]
+  },
+  {
+    "id": "final-us-037",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-mode-b",
+    "prompt": "Which mode creates a two-dimensional brightness image from many spatially adjacent scan lines?",
+    "answer": "B-mode",
+    "source": {
+      "file": "Week11_Ultrasound3_261109_194552.pdf",
+      "page": 5,
+      "quote": "Brightness (B) mode scanning produces a 2D image"
+    },
+    "explanation": "Echo magnitude controls image brightness along each scan line.",
+    "options": [
+      "B-mode",
+      "A-mode",
+      "M-mode",
+      "Doppler mode"
+    ]
+  },
+  {
+    "id": "final-us-038",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-round-trip-depth",
+    "prompt": "Write the reflector depth d from ultrasound speed c and round-trip echo time t.",
+    "answer": "d = ct/2",
+    "source": {
+      "file": "Week11_Ultrasound3_261109_194552.pdf",
+      "page": 6,
+      "quote": "1540 m/s  10 cm x 2 (back & forth)  130 s"
+    },
+    "explanation": "The pulse traverses the depth twice, once outward and once on the return.",
+    "aliases": [
+      "ct/2",
+      "c*t/2",
+      "d=c*t/2",
+      "d=(c*t)/2",
+      "(c*t)/2",
+      "c*t*0.5"
+    ]
+  },
+  {
+    "id": "final-us-039",
+    "topic": "ultrasound",
+    "type": "calculation",
+    "conceptId": "final-us-round-trip-depth",
+    "prompt": "An echo arrives 200 μs after transmission. If c = 1,540 m/s, what is the reflector depth in cm?",
+    "answer": "15.4 cm",
+    "source": {
+      "file": "Week11_Ultrasound3_261109_194552.pdf",
+      "page": 6,
+      "quote": "1540 m/s  10 cm x 2 (back & forth)  130 s"
+    },
+    "explanation": "1,540 m/s × 0.0002 s / 2 = 0.154 m = 15.4 cm.",
+    "value": 15.4,
+    "tolerance": 1e-05,
+    "unit": "cm"
+  },
+  {
+    "id": "final-us-040",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-compound",
+    "prompt": "What is the tradeoff when compound scanning combines views from multiple angles?",
+    "answer": "Less speckle and a lower frame rate",
+    "source": {
+      "file": "Week11_Ultrasound3_261109_194552.pdf",
+      "page": 7,
+      "quote": "Increased scan time, much lower frame rate"
+    },
+    "explanation": "The separate angle views combine into one frame, reducing speckle and requiring more acquisitions per frame.",
+    "options": [
+      "Less speckle and a lower frame rate",
+      "Less speckle and a higher frame rate",
+      "More speckle and a higher frame rate",
+      "More speckle and an unchanged frame rate"
+    ]
+  },
+  {
+    "id": "final-us-041",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-volumetric-flow",
+    "prompt": "Write volumetric blood flow Q using mean blood speed v and vessel cross-sectional area A.",
+    "answer": "Q = vA",
+    "source": {
+      "file": "Week11_Ultrasound3_261109_194552.pdf",
+      "page": 8,
+      "quote": "Blood flow = blood velocity * blood cross-sectional area"
+    },
+    "explanation": "Doppler gives velocity, and a structural B-mode measurement can provide the vessel diameter for estimating area.",
+    "aliases": [
+      "Q=v*A",
+      "Q=A*v",
+      "v*A",
+      "A*v",
+      "q=v*a",
+      "q=a*v",
+      "q=av",
+      "va",
+      "v*a",
+      "a*v",
+      "av"
+    ]
+  },
+  {
+    "id": "final-us-042",
+    "topic": "ultrasound",
+    "type": "formula",
+    "conceptId": "final-us-doppler-shift",
+    "prompt": "In the small-speed approximation, write the pulse-echo Doppler shift f_D using incident frequency f_i, flow speed v, angle θ between the beam and flow, and sound speed c.",
+    "answer": "f_D ≈ 2f_i v cos(θ)/c",
+    "source": {
+      "file": "Week11_Ultrasound3_261109_194552.pdf",
+      "page": 9,
+      "quote": "When fi=5MHz, =45, and v=50cm/s,  fD= 2.3 kHz"
+    },
+    "explanation": "The angle projects the velocity onto the beam. Reflection from moving blood cells introduces the shift on transmission and reception, giving the factor of two.",
+    "aliases": [
+      "fD=2*fi*v*cos(theta)/c",
+      "f_D=2*f_i*v*cos(theta)/c",
+      "2*f_i*v*cos(theta)/c",
+      "fd=2*fi*v*cos(theta)/c",
+      "fd~2*fi*v*cos(theta)/c",
+      "2*fi*v*cos(theta)/c",
+      "2*f_i*v*cos(theta)/c",
+      "fd=2fi*v*cos(theta)/c",
+      "2fivcos(θ)/c",
+      "2f_i v cos(θ)/c",
+      "f_d=2*f_i*v*cos(θ)/c"
+    ]
+  },
+  {
+    "id": "final-us-043",
+    "topic": "ultrasound",
+    "type": "calculation",
+    "conceptId": "final-us-doppler-shift",
+    "prompt": "At incident frequency 5 MHz, flow speed 0.50 m/s, angle 45°, and sound speed 1,540 m/s, what is the magnitude of the Doppler shift? Give kHz to one decimal place.",
+    "answer": "2.3 kHz",
+    "source": {
+      "file": "Week11_Ultrasound3_261109_194552.pdf",
+      "page": 9,
+      "quote": "When fi=5MHz, =45, and v=50cm/s,  fD= 2.3 kHz"
+    },
+    "explanation": "2 × 5 × 10⁶ × 0.5 × cos(45°) / 1,540 ≈ 2,296 Hz ≈ 2.3 kHz.",
+    "value": 2.3,
+    "tolerance": 0.05,
+    "unit": "kHz"
+  },
+  {
+    "id": "final-us-044",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-doppler-angle",
+    "prompt": "A vessel is perpendicular to the ultrasound beam. What pulse-echo Doppler shift does the formula predict?",
+    "answer": "Zero, because cos(90°) = 0",
+    "source": {
+      "file": "Week11_Ultrasound3_261109_194552.pdf",
+      "page": 9,
+      "quote": "Effective ultrasound frequency of incident ultrasound beam"
+    },
+    "explanation": "The beam senses the component of blood velocity along its own direction, which is zero in this geometry.",
+    "options": [
+      "Zero, because cos(90°) = 0",
+      "The largest positive shift",
+      "The largest negative shift",
+      "A shift equal to the transmitted frequency"
+    ]
+  },
+  {
+    "id": "final-us-045",
+    "topic": "ultrasound",
+    "type": "choice",
+    "conceptId": "final-us-doppler-sign",
+    "prompt": "How do the received frequencies compare with transmission for blood moving toward and away from the transducer along the beam?",
+    "answer": "Higher toward and lower away",
+    "source": {
+      "file": "Week11_Ultrasound3_261109_194552.pdf",
+      "page": 8,
+      "quote": "Objects moving toward and away from the detector has respectively higher and lower frequency than the transmitted ultrasound frequency."
+    },
+    "explanation": "The direction along the beam determines the shift’s sign.",
+    "options": [
+      "Higher toward and lower away",
+      "Lower toward and higher away",
+      "Higher in both cases",
+      "Lower in both cases"
+    ]
+  },
+  {
+    "id": "final-m1-mri-hardware",
+    "conceptId": "final-mri-hardware",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which MRI component deliberately varies the magnetic field with position for spatial encoding?",
+    "answer": "Gradient coils",
+    "source": {
+      "file": "Week12_MRI1_261124_090636.pdf",
+      "page": 4,
+      "quote": "A set of 3 gradient coils (X, Y, Z)"
+    },
+    "options": [
+      "Gradient coils",
+      "Main superconducting magnet",
+      "RF transmit coil",
+      "RF receive coil"
+    ]
+  },
+  {
+    "id": "final-m1-mri-signal-source",
+    "conceptId": "final-mri-signal-source",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "From which nuclei does the lecture say most MRI signal arises?",
+    "answer": "Hydrogen nuclei in water and lipids",
+    "source": {
+      "file": "Week12_MRI1_261124_090636.pdf",
+      "page": 6,
+      "quote": "MRI signals are from protons (hydrogen nuclei in most cases) in water and lipid."
+    },
+    "options": [
+      "Hydrogen nuclei in water and lipids",
+      "Carbon nuclei in organic molecules",
+      "Sodium nuclei in tissue fluid",
+      "Phosphorus nuclei in cell membranes"
+    ]
+  },
+  {
+    "id": "final-m1-boltzmann-populations",
+    "conceptId": "final-boltzmann-populations",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "Write the thermal-equilibrium ratio R = N_anti/N_parallel in terms of the positive energy gap ΔE, Boltzmann’s constant k, and absolute temperature T.",
+    "answer": "R = exp(−ΔE/(kT))",
+    "aliases": [
+      "R=exp(-deltaE/(k*T))",
+      "exp(-deltaE/(k*T))",
+      "R=e^(-deltaE/(k*T))",
+      "R=e^(-deltaE/(kT))",
+      "N_anti/N_parallel=exp(-deltaE/(k*T))",
+      "R=exp(-ΔE/(kT))",
+      "e^(-ΔE/(kT))",
+      "R=e^(-ΔE/(kT))",
+      "N_anti/N_parallel=e^(-ΔE/(kT))"
+    ],
+    "explanation": "The antiparallel state has the higher energy. The negative exponent makes its population smaller. Use kelvin for T and units that make ΔE/(kT) dimensionless.",
+    "source": {
+      "file": "Week12_MRI1_261124_090636.pdf",
+      "page": 7,
+      "quote": "Ratio of numbers of protons in each of the two states from Boltzmann Equation :"
+    }
+  },
+  {
+    "id": "final-m1-spin-excess",
+    "conceptId": "final-spin-excess",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "What does MRI rely on when contributions from equal populations of opposite proton spins cancel?",
+    "answer": "The small excess of spins in the lower-energy state",
+    "source": {
+      "file": "Week12_MRI1_261124_090636.pdf",
+      "page": 7,
+      "quote": "which is called spin excess"
+    },
+    "options": [
+      "The small excess of spins in the lower-energy state",
+      "The total number of spins in both states",
+      "The equal number of paired spins that cancel",
+      "The large excess of spins in the higher-energy state"
+    ]
+  },
+  {
+    "id": "final-m1-larmor-at-3t",
+    "conceptId": "final-larmor-frequency",
+    "topic": "mri",
+    "type": "calculation",
+    "prompt": "At B₀ = 3.0 T, what is the proton Larmor frequency in MHz? Use γ/(2π) = 42.58 MHz/T.",
+    "answer": "127.7 MHz",
+    "value": 127.74,
+    "tolerance": 0.1,
+    "unit": "MHz",
+    "explanation": "Multiply 42.58 MHz/T by 3.0 T to get 127.74 MHz. The given gyromagnetic ratio is already in ordinary-frequency units.",
+    "source": {
+      "file": "Week12_MRI1_261124_090636.pdf",
+      "page": 12,
+      "quote": "Classical Precession (3)"
+    }
+  },
+  {
+    "id": "final-m1-larmor-frequency",
+    "conceptId": "final-larmor-frequency",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "Write ordinary proton Larmor frequency f₀ in terms of B₀ and the angular gyromagnetic ratio γ.",
+    "answer": "f₀ = γB₀/(2π)",
+    "aliases": [
+      "f0=gamma*B0/(2*pi)",
+      "f0=gamma*B0/(2pi)",
+      "f0=(gamma/(2*pi))*B0",
+      "gamma*B0/(2*pi)",
+      "f=gamma*B0/(2*pi)",
+      "f0=gamma B0/(2pi)",
+      "(gamma/(2*pi))*B0",
+      "(γ/(2π))B₀",
+      "γB0/(2π)",
+      "γ*B0/(2π)",
+      "f0=γ*B0/(2π)",
+      "f=γB0/(2π)"
+    ],
+    "explanation": "Angular frequency is ω₀ = γB₀ in rad/s. Dividing by 2π converts to cycles/s, or Hz. For a proton, γ/(2π) ≈ 42.58 MHz/T.",
+    "source": {
+      "file": "Week12_MRI1_261124_090636.pdf",
+      "page": 12,
+      "quote": "Classical Precession (3)"
+    }
+  },
+  {
+    "id": "final-m1-mri-net-magnetization",
+    "conceptId": "final-mri-net-magnetization",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "In which direction does equilibrium net magnetization point?",
+    "answer": "Along B₀ in the +z direction",
+    "source": {
+      "file": "Week12_MRI1_261124_090636.pdf",
+      "page": 13,
+      "quote": "along the direction of B0 (Z)"
+    },
+    "options": [
+      "Along B₀ in the +z direction",
+      "Against B₀ in the −z direction",
+      "Along the transverse RF field B₁",
+      "At the same fixed angle as an individual precessing moment"
+    ]
+  },
+  {
+    "id": "final-m1-resonance-energy",
+    "conceptId": "final-resonance-energy",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "Write the positive energy gap ΔE bridged by an RF photon in terms of Planck’s constant h and ordinary resonant frequency f.",
+    "answer": "ΔE = hf",
+    "aliases": [
+      "deltaE=h*f",
+      "deltaE=h f",
+      "deltaE=f*h",
+      "h*f",
+      "deltaE=h*f0",
+      "hf",
+      "ΔE=hf",
+      "deltaE=hf"
+    ],
+    "explanation": "Use ordinary frequency f in hertz with h in J·s. The RF frequency matches the proton precession frequency at resonance.",
+    "source": {
+      "file": "Week12_MRI1_261124_090636.pdf",
+      "page": 14,
+      "quote": "The energy of EM pulse corresponds to E=hf"
+    }
+  },
+  {
+    "id": "final-m1-mri-fid-detection",
+    "conceptId": "final-mri-fid-detection",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which magnetization component induces the detectable free induction decay?",
+    "answer": "Precessing transverse magnetization",
+    "source": {
+      "file": "Week12_MRI1_261124_090636.pdf",
+      "page": 15,
+      "quote": "Only transverse magnetization can be detected and used for imaging."
+    },
+    "options": [
+      "Precessing transverse magnetization",
+      "Recovering longitudinal magnetization",
+      "The static field B₀",
+      "The applied RF pulse B₁"
+    ]
+  },
+  {
+    "id": "final-m1-flip-angle",
+    "conceptId": "final-flip-angle",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "Write the flip angle α in radians for a resonant rectangular RF pulse with constant amplitude B₁ and duration τ. Use the angular gyromagnetic ratio γ.",
+    "answer": "α = γB₁τ",
+    "aliases": [
+      "alpha=gamma*B1*tau",
+      "alpha=gamma*B1*t",
+      "alpha=gamma B1 tau",
+      "gamma*B1*tau",
+      "alpha=gamma*B1*tau_B1",
+      "γB1τ",
+      "γ*B1*τ",
+      "γB1t",
+      "alpha=gamma*B1*duration",
+      "α=γτB₁"
+    ],
+    "explanation": "The angle is proportional to the RF pulse area. For a shaped pulse, replace B₁τ with the time integral of B₁.",
+    "source": {
+      "file": "Week12_MRI1_261124_090636.pdf",
+      "page": 16,
+      "quote": "proportional to strength of the RF field (B1) and the duration"
+    }
+  },
+  {
+    "id": "final-m1-mri-90-180",
+    "conceptId": "final-mri-90-180",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which flip angle provides the maximum transverse signal when tipping equilibrium magnetization?",
+    "answer": "90°",
+    "source": {
+      "file": "Week12_MRI1_261124_090636.pdf",
+      "page": 16,
+      "quote": "A tip angle of 90 provides the maximum transverse signal."
+    },
+    "options": [
+      "90°",
+      "180°",
+      "45°",
+      "0°"
+    ]
+  },
+  {
+    "id": "final-m1-faraday-detection",
+    "conceptId": "final-faraday-detection",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "Write the detector voltage V up to a constant factor in terms of the magnetic flux φ and time t, retaining the sign in Faraday’s law.",
+    "answer": "V ∝ −dφ/dt",
+    "aliases": [
+      "V=-dphi/dt",
+      "V propto -dphi/dt",
+      "V∝-dphi/dt",
+      "-dphi/dt",
+      "V=-d(phi)/dt",
+      "−dφ/dt",
+      "V=-dϕ/dt",
+      "V∝-dϕ/dt"
+    ],
+    "explanation": "A time-varying magnetic flux induces a voltage. The rotating transverse magnetization changes the flux through the receiver coil.",
+    "source": {
+      "file": "Week12_MRI1_261124_090636.pdf",
+      "page": 18,
+      "quote": "Faraday’s law of induction"
+    }
+  },
+  {
+    "id": "final-m1-mri-rotating-frame",
+    "conceptId": "final-mri-rotating-frame",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "In the frame rotating at the Larmor frequency, how does coherently precessing magnetization appear?",
+    "answer": "It appears stationary",
+    "source": {
+      "file": "Week12_MRI1_261124_090636.pdf",
+      "page": 19,
+      "quote": "a stationary magnetization"
+    },
+    "options": [
+      "It appears stationary",
+      "It precesses at twice its laboratory-frame frequency",
+      "It precesses at its laboratory-frame frequency in reverse",
+      "It tilts back to the longitudinal axis instantaneously"
+    ]
+  },
+  {
+    "id": "final-m2-t1-names",
+    "conceptId": "final-t1-names",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which physical description is paired with T1 relaxation?",
+    "answer": "Spin–lattice relaxation",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 2,
+      "quote": "T1 relaxation is also called spin-lattice relaxation."
+    },
+    "options": [
+      "Spin–lattice relaxation",
+      "Spin–spin relaxation",
+      "Static field dephasing",
+      "Gradient-induced dephasing"
+    ]
+  },
+  {
+    "id": "final-m2-t1-one-constant",
+    "conceptId": "final-t1-recovery",
+    "topic": "mri",
+    "type": "calculation",
+    "prompt": "A 90° pulse tips equilibrium magnetization onto the transverse plane. What percentage of M₀ has recovered longitudinally after one T₁? Give the answer as a percentage.",
+    "answer": "63.2%",
+    "value": 63.212,
+    "tolerance": 0.5,
+    "unit": "%",
+    "explanation": "At t = T₁, M_z/M₀ = 1 − e⁻¹ ≈ 0.632. Multiply by 100 to express that fraction as a percentage.",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 3,
+      "quote": "T1 relaxation"
+    }
+  },
+  {
+    "id": "final-m2-t1-recovery",
+    "conceptId": "final-t1-recovery",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "Following a 90° pulse from equilibrium, write the longitudinal magnetization M_z(t) in terms of equilibrium magnetization M₀, elapsed time t, and T₁.",
+    "answer": "M_z(t) = M₀[1 − exp(−t/T₁)]",
+    "aliases": [
+      "Mz(t)=M0*(1-exp(-t/T1))",
+      "Mz=M0*(1-exp(-t/T1))",
+      "M_z(t)=M0*(1-exp(-t/T1))",
+      "Mz(t)=M0*(1-e^(-t/T1))",
+      "Mz=M0(1-e^(-t/T1))",
+      "M0*(1-exp(-t/T1))",
+      "Mz(t)=M0(1-e^(-t/T1))",
+      "M0(1-e^(-t/T1))",
+      "M0(1-exp(-t/T1))",
+      "M_z(t)=M0(1-exp(-t/T1))",
+      "M_z(t)=M0*(1-e^(-t/T1))",
+      "M0[1-e^(-t/T1)]"
+    ],
+    "explanation": "The 90° pulse leaves M_z(0) = 0. Longitudinal magnetization then approaches M₀ with time constant T₁.",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 3,
+      "quote": "When =90"
+    }
+  },
+  {
+    "id": "final-m2-t2-intrinsic-decay",
+    "conceptId": "final-t2-intrinsic-decay",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "Immediately after a 90° excitation, transverse magnetization magnitude is M₀. In the intrinsic T₂ model, write its magnitude M_xy(t) as a function of t.",
+    "answer": "M_xy(t) = M₀ exp(−t/T₂)",
+    "aliases": [
+      "Mxy(t)=M0*exp(-t/T2)",
+      "M_xy(t)=M0*exp(-t/T2)",
+      "Mxy=M0*exp(-t/T2)",
+      "Mxy(t)=M0*e^(-t/T2)",
+      "Mxy=M0e^(-t/T2)",
+      "M0*exp(-t/T2)",
+      "My(t)=M0*exp(-t/T2)",
+      "M0e^(-t/T2)",
+      "M0*e^(-t/T2)",
+      "M_xy=M0e^(-t/T2)",
+      "My=M0e^(-t/T2)"
+    ],
+    "explanation": "Here sin(90°) = 1. Intrinsic spin–spin dephasing leaves e⁻¹ of the starting transverse magnetization after one T₂. Static field variations add a separate effect.",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 4,
+      "quote": "After flipping at flip angle of , the transverse magnetization"
+    }
+  },
+  {
+    "id": "final-m2-t2-mechanism",
+    "conceptId": "final-t2-mechanism",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which mechanism produces intrinsic T2 decay?",
+    "answer": "Random interactions between proton spins",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 4,
+      "quote": "random interactions between proton spins"
+    },
+    "options": [
+      "Random interactions between proton spins",
+      "Static variations in the main magnetic field",
+      "Net energy exchange with the lattice",
+      "Dephasing from a deliberately applied readout gradient"
+    ]
+  },
+  {
+    "id": "final-m2-t1-t2-parameters",
+    "conceptId": "final-t1-t2-parameters",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "How does the lecture characterize the dependence of intrinsic T1 and T2?",
+    "answer": "They depend on the tissue and can depend on field strength",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 5,
+      "quote": "depending on magnetic field strength but not on scan parameters"
+    },
+    "options": [
+      "They depend on the tissue and can depend on field strength",
+      "They are set directly by the operator’s choice of TR and TE",
+      "They are independent of field strength and identical in all tissues",
+      "They are determined by the image matrix and field of view"
+    ]
+  },
+  {
+    "id": "final-m2-t2-prime-cause",
+    "conceptId": "final-t2-prime-cause",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which added effect makes measured free transverse decay faster than pure T2 decay?",
+    "answer": "spatial magnetic field inhomogeneities in the B0 field.",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 6,
+      "quote": "spatial magnetic field inhomogeneities in the B0 field."
+    },
+    "options": [
+      "spatial magnetic field inhomogeneities in the B0 field.",
+      "random interactions between proton spins",
+      "transition from high energy state to low energy state.",
+      "strength of the RF field"
+    ]
+  },
+  {
+    "id": "final-m2-t2-refocus",
+    "conceptId": "final-t2-refocus",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "What can reverse the phase dispersion attributable to static field inhomogeneity?",
+    "answer": "A 180° RF pulse",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 7,
+      "quote": "The dephasing effects due to magnetic field inhomogeneities can be reversed (by using 180 RF pulse as discussed later)."
+    },
+    "options": [
+      "A 180° RF pulse",
+      "A second 90° excitation pulse",
+      "A stronger readout gradient with the same polarity",
+      "A shorter TR without a refocusing pulse"
+    ]
+  },
+  {
+    "id": "final-m2-t2star-from-two-times",
+    "conceptId": "final-t2star-rates",
+    "topic": "mri",
+    "type": "calculation",
+    "prompt": "A tissue has T₂ = 80 ms and T₂′ = 80 ms. Calculate T₂* in milliseconds.",
+    "answer": "40 ms",
+    "value": 40,
+    "tolerance": 0.2,
+    "unit": "ms",
+    "explanation": "1/T₂* = 1/80 + 1/80 = 1/40 ms⁻¹, so T₂* is 40 ms. Adding the times directly would predict decay that is slower than either process.",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 7,
+      "quote": "Actual transverse relaxation time T2* considering magnetic field inhomogeneities is"
+    }
+  },
+  {
+    "id": "final-m2-t2star-rates",
+    "conceptId": "final-t2star-rates",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "Write the relationship among measured transverse relaxation time T₂*, intrinsic T₂, and the field-inhomogeneity contribution T₂′ (T2prime).",
+    "answer": "1/T₂* = 1/T₂ + 1/T₂′",
+    "aliases": [
+      "1/T2*=1/T2+1/T2prime",
+      "1/T2*=1/T2+1/T2'",
+      "1/T2star=1/T2+1/T2prime",
+      "1/T2star=1/T2+1/T2'",
+      "1/T2*=1/T2prime+1/T2",
+      "T2*=1/(1/T2+1/T2')",
+      "T2star=1/(1/T2+1/T2prime)",
+      "T2*=T2*T2'/(T2+T2')",
+      "T2*=T2T2'/(T2+T2')",
+      "1/T2*=1/T2'+1/T2",
+      "T2*=(1/T2+1/T2')^-1"
+    ],
+    "explanation": "The two rates add. The measured T₂* is shorter than T₂ when static field inhomogeneity makes a finite contribution.",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 7,
+      "quote": "Actual transverse relaxation time T2* considering magnetic field inhomogeneities is"
+    }
+  },
+  {
+    "id": "final-m2-mri-fid-spectrum",
+    "conceptId": "final-mri-fid-spectrum",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "What does Fourier analysis of the unencoded FID give here?",
+    "answer": "Resonance frequencies for water and fat",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 8,
+      "quote": "the resonance frequencies for free water and also for lipid (fat)."
+    },
+    "options": [
+      "Resonance frequencies for water and fat",
+      "Positions of individual water and fat spins",
+      "A map of proton density across the selected slice",
+      "The phase-encoding line number in k-space"
+    ]
+  },
+  {
+    "id": "final-m2-spatial-offset",
+    "conceptId": "final-spatial-offset",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "In the rotating frame at the center Larmor frequency, write the angular frequency offset Δω at position z for a constant gradient G_z and angular gyromagnetic ratio γ.",
+    "answer": "Δω = γG_z z",
+    "aliases": [
+      "deltaomega=gamma*G_z*z",
+      "deltaomega=gamma*Gz*z",
+      "deltaomega=gamma*z*Gz",
+      "omega_z=gamma*G_z*z",
+      "omegaz=gamma*z*Gz",
+      "gamma*Gz*z",
+      "γG_z z",
+      "γGz*z",
+      "Δω=γzGz",
+      "Δω=γ*Gz*z",
+      "γG_z*z",
+      "Δω=gamma*G_z*z"
+    ],
+    "explanation": "The gradient adds zG_z to the main field. In the rotating frame the uniform B₀ contribution has been removed, leaving a signed offset proportional to z.",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 9,
+      "quote": "Three separate gradient coils are used to generate spatially varying magnetic fields, and thus spatial varying precession frequencies"
+    }
+  },
+  {
+    "id": "final-m2-slice-thickness",
+    "conceptId": "final-slice-thickness",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "The RF excitation band runs from ω_s − Δω_s to ω_s + Δω_s. Write slice thickness Δz using the positive slice-gradient magnitude G and angular gyromagnetic ratio γ.",
+    "answer": "Δz = 2Δω_s/(γG)",
+    "aliases": [
+      "deltaz=2*deltaomega_s/(gamma*G)",
+      "deltaz=2*deltaomega_s/(gamma G)",
+      "thk=2*deltaomega_s/(gamma*G)",
+      "deltaz=2*deltaomegas/(gamma*G)",
+      "2*deltaomega_s/(gamma*G)",
+      "deltaz=2deltaomegas/(gammaG)",
+      "2Δω_s/(γG)",
+      "2*Δω_s/(γ*G)",
+      "Δz=2*Δω_s/(γ*G)",
+      "Δz=2Δωs/(γG)",
+      "thk=2Δω_s/(γG)"
+    ],
+    "explanation": "The total bandwidth is twice the half-bandwidth Δω_s. At fixed RF bandwidth, a stronger gradient selects a thinner slice.",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 13,
+      "quote": "Assume excitation bandwidth of RF pulse S."
+    }
+  },
+  {
+    "id": "final-m2-phase-encode-angle",
+    "conceptId": "final-phase-encode-angle",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "In the rotating frame, write phase accrued φ by a spin at y under a constant phase-encoding gradient G_y for time τ. Use angular gyromagnetic ratio γ and the slide’s positive-phase convention.",
+    "answer": "φ = γG_y yτ",
+    "aliases": [
+      "phi=gamma*G_y*y*tau",
+      "phi=gamma*Gy*y*tau",
+      "phi=gamma*G_y*tau*y",
+      "phi_pe=gamma*Gy*y*tau",
+      "gamma*Gy*y*tau",
+      "γG_y yτ",
+      "γ*Gy*y*τ",
+      "φ=γG_yτy",
+      "φ=γ*Gy*y*τ"
+    ],
+    "explanation": "The gradient creates angular frequency offset γG_y y. Multiply by the time that it acts. The phase offset remains after the gradient turns off.",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 16,
+      "quote": "Spatially dependent phase shift"
+    }
+  },
+  {
+    "id": "final-m2-fov-kspace-spacing",
+    "conceptId": "final-fov-kspace-spacing",
+    "topic": "mri",
+    "type": "calculation",
+    "prompt": "Adjacent samples along k_x are 4 cycles/m apart. What is the field of view along x in meters?",
+    "answer": "0.25 m",
+    "value": 0.25,
+    "tolerance": 0.01,
+    "unit": "m",
+    "explanation": "The slide labels k-space spacing as Δk_x = 1/FOV_x. For 4 cycles/m, the field of view is 1/4 m = 0.25 m.",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 20,
+      "quote": "K-space Formalism"
+    }
+  },
+  {
+    "id": "final-m2-mri-reconstruction",
+    "conceptId": "final-mri-reconstruction",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "What numerical operation reconstructs the MR image from sampled two-dimensional k-space?",
+    "answer": "2D inverse Fourier transform under the stated transform convention",
+    "source": {
+      "file": "Week13_MRI2_261124_091828.pdf",
+      "page": 21,
+      "quote": "2D FFT (or inverse FFT)"
+    },
+    "options": [
+      "2D inverse Fourier transform under the stated transform convention",
+      "Inverse Radon transform",
+      "Filtered backprojection",
+      "One-dimensional Fourier transform along the readout axis alone"
+    ]
+  },
+  {
+    "id": "final-walk-rf-sinc",
+    "conceptId": "final-rf-sinc",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which RF pulse shape in time approximates a rectangular excitation profile in frequency?",
+    "answer": "A sinc-like RF pulse",
+    "source": {
+      "file": "Week13_ISMRM2024_BasicMRIWalkthrough_SungHongPark_261124_095002.pdf",
+      "page": 8,
+      "quote": "sinc-like pulse shape."
+    },
+    "options": [
+      "A sinc-like RF pulse",
+      "A rectangular RF pulse",
+      "A triangular RF pulse",
+      "A constant RF field applied continuously"
+    ]
+  },
+  {
+    "id": "final-walk-slice-thickness-full-band",
+    "conceptId": "final-slice-thickness",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "A slice-selection RF pulse has full angular bandwidth BW and a positive gradient G. Write slice thickness Δz using the angular gyromagnetic ratio γ.",
+    "answer": "Δz = BW/(γG)",
+    "aliases": [
+      "deltaz=BW/(gamma*G)",
+      "deltaz=BW/(gamma G)",
+      "thk=BW/(gamma*G)",
+      "BW/(gamma*G)",
+      "BW/(γG)",
+      "BW/(γ*G)",
+      "Δz=BW/(γ*G)",
+      "thk=BW/(γG)"
+    ],
+    "explanation": "A single full bandwidth BW equals the whole frequency interval covered by the selected slice. The other MRI deck calls half of this bandwidth Δω_s and writes 2Δω_s in the numerator.",
+    "source": {
+      "file": "Week13_ISMRM2024_BasicMRIWalkthrough_SungHongPark_261124_095002.pdf",
+      "page": 9,
+      "quote": "The slice selection gradient strength also affects the"
+    }
+  },
+  {
+    "id": "final-walk-mri-slice-refocus",
+    "conceptId": "final-mri-slice-refocus",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which slice-gradient lobe reverses slice-selection dephasing?",
+    "answer": "Opposite polarity with half the slice-selection area",
+    "source": {
+      "file": "Week13_ISMRM2024_BasicMRIWalkthrough_SungHongPark_261124_095002.pdf",
+      "page": 10,
+      "quote": "applying a negative gradient with half the area of the slice gradient"
+    },
+    "options": [
+      "Opposite polarity with half the slice-selection area",
+      "Opposite polarity with all of the slice-selection area",
+      "Same polarity with half the slice-selection area",
+      "Same polarity with all of the slice-selection area"
+    ]
+  },
+  {
+    "id": "final-walk-kspace-coordinate",
+    "conceptId": "final-kspace-gradient-area",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "During one isolated constant gradient lobe along x, write the k-space displacement Δk_x using gradient amplitude G_x, elapsed time t, and ordinary-frequency gyromagnetic ratio g = γ/(2π).",
+    "answer": "Δk_x = gG_x t",
+    "aliases": [
+      "deltak_x=g*G_x*t",
+      "deltakx=g*Gx*t",
+      "kx=g*Gx*t",
+      "g*Gx*t",
+      "deltak_x=g*t*G_x",
+      "g Gx t",
+      "g G_x t",
+      "Δk_x=g*G_x*t",
+      "Δk_x=G_x*t*g",
+      "Δk_x=g*Gx*t"
+    ],
+    "explanation": "k-space displacement equals g times the signed gradient area. A negative lobe moves left on the k_x axis. For a shaped waveform use its time integral.",
+    "source": {
+      "file": "Week13_ISMRM2024_BasicMRIWalkthrough_SungHongPark_261124_095002.pdf",
+      "page": 19,
+      "quote": "the integral area of gradient as a function of time along each axis."
+    }
+  },
+  {
+    "id": "final-walk-kspace-gradient-area",
+    "conceptId": "final-kspace-gradient-area",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "What determines the k-space coordinate along each axis at a particular time?",
+    "answer": "The signed area accumulated under the gradient waveform along that axis",
+    "source": {
+      "file": "Week13_ISMRM2024_BasicMRIWalkthrough_SungHongPark_261124_095002.pdf",
+      "page": 19,
+      "quote": "the integral area of gradient as a function of time along each axis."
+    },
+    "options": [
+      "The signed area accumulated under the gradient waveform along that axis",
+      "The instantaneous gradient amplitude alone",
+      "The maximum gradient amplitude reached before readout",
+      "The unsigned area accumulated under all three gradient waveforms"
+    ]
+  },
+  {
+    "id": "final-walk-kspace-prephase",
+    "conceptId": "final-kspace-prephase",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "What does the negative prephasing gradient initially do in k-space?",
+    "answer": "Moves toward negative k_x before positive readout",
+    "source": {
+      "file": "Week13_ISMRM2024_BasicMRIWalkthrough_SungHongPark_261124_095002.pdf",
+      "page": 21,
+      "quote": "trajectory move left initially"
+    },
+    "options": [
+      "Moves toward negative k_x before positive readout",
+      "Moves toward positive k_x before positive readout",
+      "Moves toward negative k_y to select the phase-encoding line",
+      "Holds the trajectory at the k-space origin"
+    ]
+  },
+  {
+    "id": "final-walk-readout-gradient-role",
+    "conceptId": "final-readout-gradient-role",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "When is the frequency-encoding gradient switched on in this Cartesian walkthrough?",
+    "answer": "During ADC sampling",
+    "source": {
+      "file": "Week13_ISMRM2024_BasicMRIWalkthrough_SungHongPark_261124_095002.pdf",
+      "page": 23,
+      "quote": "during data sampling."
+    },
+    "options": [
+      "During ADC sampling",
+      "During the RF excitation only",
+      "During phase encoding only, ending before ADC sampling",
+      "After ADC sampling has finished"
+    ]
+  },
+  {
+    "id": "final-walk-phase-encoding-kspace",
+    "conceptId": "final-phase-encoding-kspace",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which part of Cartesian k-space is repositioned by changing the phase-encoding gradient between repetitions?",
+    "answer": "The k_y coordinate of the readout line",
+    "source": {
+      "file": "Week13_ISMRM2024_BasicMRIWalkthrough_SungHongPark_261124_095002.pdf",
+      "page": 25,
+      "quote": "horizontal line to be filled in K-space."
+    },
+    "options": [
+      "The k_y coordinate of the readout line",
+      "The k_x sample spacing within each readout line",
+      "The readout line’s direction of travel along k_x",
+      "The k_x coordinate where readout crosses the center"
+    ]
+  },
+  {
+    "id": "final-walk-phase-persistence",
+    "conceptId": "final-phase-persistence",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "What happens after the phase-encoding gradient turns off?",
+    "answer": "The existing phase offsets persist while the frequencies become equal again",
+    "source": {
+      "file": "Week13_ISMRM2024_BasicMRIWalkthrough_SungHongPark_261124_095002.pdf",
+      "page": 26,
+      "quote": "Phase separation stops and all precession rotate at the same frequency."
+    },
+    "options": [
+      "The existing phase offsets persist while the frequencies become equal again",
+      "The phase offsets disappear as soon as the gradient switches off",
+      "The frequencies remain different and the offsets continue to grow",
+      "The phase offsets reverse sign as soon as the gradient switches off"
+    ]
+  },
+  {
+    "id": "final-m3-mri-te",
+    "conceptId": "final-mri-te",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "What does TE measure in a conventional spin-echo sequence?",
+    "answer": "Time from excitation to the center of the echo",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 2,
+      "quote": "Time from the RF excitation to the center of the data sampling."
+    },
+    "options": [
+      "Time from excitation to the center of the echo",
+      "Time between successive excitations",
+      "Time from excitation to the 180° pulse",
+      "Time from the echo center to the next excitation"
+    ]
+  },
+  {
+    "id": "final-m3-mri-tr",
+    "conceptId": "final-mri-tr",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "What does TR measure for a conventional single-slice acquisition?",
+    "answer": "Time between successive excitations of the slice",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 2,
+      "quote": "Time between successive RF excitations."
+    },
+    "options": [
+      "Time between successive excitations of the slice",
+      "Time from excitation to the center of the echo",
+      "Time from excitation to the 180° pulse",
+      "Time from the 180° pulse to the center of the echo"
+    ]
+  },
+  {
+    "id": "final-m3-mri-gre-formation",
+    "conceptId": "final-mri-gre-formation",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "How is a gradient echo formed?",
+    "answer": "Opposite-polarity readout gradient lobes dephase and then rephase spins",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 4,
+      "quote": "Application of back to back readout gradients with opposite polarity"
+    },
+    "options": [
+      "Opposite-polarity readout gradient lobes dephase and then rephase spins",
+      "A 180° RF pulse refocuses the spins",
+      "A second 90° RF pulse refocuses the spins",
+      "Two readout gradient lobes of the same polarity refocus the spins"
+    ]
+  },
+  {
+    "id": "final-m3-gre-steady-state",
+    "conceptId": "final-gre-steady-state",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "Recall the steady-state gradient-echo signal S, normalized to equilibrium magnitude and receiver scale, using TR, TE, flip angle α, T₁, and T₂*. Assume residual transverse magnetization does not persist between excitations.",
+    "answer": "S = [(1 − exp(−TR/T₁))/(1 − cos(α) exp(−TR/T₁))] sin(α) exp(−TE/T₂*)",
+    "aliases": [
+      "S=(1-exp(-TR/T1))*sin(alpha)*exp(-TE/T2*)/(1-cos(alpha)*exp(-TR/T1))",
+      "S=(1-exp(-TR/T1))/(1-cos(alpha)*exp(-TR/T1))*sin(alpha)*exp(-TE/T2*)",
+      "S=(1-exp(-TR/T1))*sin(alpha)*exp(-TE/T2star)/(1-cos(alpha)*exp(-TR/T1))",
+      "S=(1-e^(-TR/T1))*sin(alpha)*e^(-TE/T2*)/(1-cos(alpha)*e^(-TR/T1))",
+      "(1-exp(-TR/T1))*sin(alpha)*exp(-TE/T2*)/(1-cos(alpha)*exp(-TR/T1))",
+      "(1-e^(-TR/T1))*sin(alpha)*e^(-TE/T2*)/(1-cos(alpha)*e^(-TR/T1))",
+      "S=(1-e^(-TR/T1))/(1-cos(alpha)*e^(-TR/T1))*sin(alpha)*e^(-TE/T2*)",
+      "S=(1-exp(-TR/T1))/(1-cos(alpha)*exp(-TR/T1))*sin(alpha)*exp(-TE/T2star)"
+    ],
+    "explanation": "The fraction accounts for incomplete longitudinal recovery at steady state. The sine tips part of the longitudinal magnetization into the transverse plane. The final exponential accounts for T₂* decay before gradient-echo readout.",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 6,
+      "quote": "In reality, T2 should be replaced with T2* (field inhomogeneity)"
+    }
+  },
+  {
+    "id": "final-m3-ernst-angle",
+    "conceptId": "final-ernst-angle",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "Write the flip angle α_E that maximizes the steady-state gradient-echo signal for a given TR and T₁ in the lecture’s model.",
+    "answer": "α_E = arccos(exp(−TR/T₁))",
+    "aliases": [
+      "alpha_E=acos(exp(-TR/T1))",
+      "alpha_E=arccos(exp(-TR/T1))",
+      "alpha=arccos(exp(-TR/T1))",
+      "alpha_E=acos(e^(-TR/T1))",
+      "alpha_E=cos^-1(e^(-TR/T1))",
+      "arccos(exp(-TR/T1))",
+      "alphaE=arccos(exp(-TR/T1))",
+      "cos(alpha_E)=exp(-TR/T1)",
+      "acos(e^(-TR/T1))",
+      "acos(exp(-TR/T1))",
+      "arccos(e^(-TR/T1))",
+      "cos^-1(e^(-TR/T1))",
+      "alpha=acos(exp(-TR/T1))",
+      "alpha_E=arccos(e^(-TR/T1))",
+      "cos(alpha_E)=e^(-TR/T1)"
+    ],
+    "explanation": "Take the inverse cosine of the longitudinal decay factor. The result increases toward 90° when TR is long compared with T₁.",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 7,
+      "quote": "For a given shorter TR, there exists an optimal flip angle that maximizes MR signals."
+    }
+  },
+  {
+    "id": "final-m3-ernst-angle-example",
+    "conceptId": "final-ernst-angle",
+    "topic": "mri",
+    "type": "calculation",
+    "prompt": "If TR equals T₁, calculate the Ernst angle in degrees. Round to the nearest degree.",
+    "answer": "68°",
+    "value": 68,
+    "tolerance": 0.5,
+    "unit": "°",
+    "explanation": "With TR/T₁ = 1, the angle is arccos(e⁻¹) ≈ arccos(0.368) ≈ 68.4°, or 68° to the nearest degree.",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 8,
+      "quote": "Ernst Angle (2)"
+    }
+  },
+  {
+    "id": "final-m3-spin-echo-refocusing",
+    "conceptId": "final-spin-echo-refocusing",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which dephasing is refocused in a spin echo?",
+    "answer": "Progressive dephasing due to static field offsets",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 10,
+      "quote": "Progressive dephasing can be recovered by applying an 180 RF."
+    },
+    "options": [
+      "Progressive dephasing due to static field offsets",
+      "Irreversible loss of coherence from spin–spin interactions",
+      "Loss of longitudinal magnetization through T₁ recovery",
+      "Both static-field and microscopic spin–spin dephasing"
+    ]
+  },
+  {
+    "id": "final-m3-spin-echo-pulse-timing",
+    "conceptId": "final-spin-echo-pulse-timing",
+    "topic": "mri",
+    "type": "calculation",
+    "prompt": "A conventional spin echo peaks 80 ms after the 90° excitation. How many milliseconds after excitation should the 180° pulse be centered?",
+    "answer": "40 ms",
+    "value": 40,
+    "tolerance": 0.2,
+    "unit": "ms",
+    "explanation": "The 180° pulse sits halfway between excitation and the echo center. For TE = 80 ms, pulse timing is TE/2 = 40 ms.",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 11,
+      "quote": "time between the 180 RF and the center of the echo."
+    }
+  },
+  {
+    "id": "final-m3-spin-echo-one-t2",
+    "conceptId": "final-spin-echo-signal",
+    "topic": "mri",
+    "type": "calculation",
+    "prompt": "In the simple spin-echo signal model with effectively complete longitudinal recovery, what percentage of the initial signal remains at TE = T₂?",
+    "answer": "36.8%",
+    "value": 36.788,
+    "tolerance": 0.5,
+    "unit": "%",
+    "explanation": "With full T₁ recovery the recovery factor is approximately one. The decay factor at TE = T₂ is e⁻¹ ≈ 0.368, or 36.8%.",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 12,
+      "quote": "Spin Echo Imaging"
+    }
+  },
+  {
+    "id": "final-m3-spin-echo-signal",
+    "conceptId": "final-spin-echo-signal",
+    "topic": "mri",
+    "type": "formula",
+    "prompt": "Write the simple spin-echo signal model S using equilibrium signal scale S₀ (proton density), TR, TE, T₁, and T₂.",
+    "answer": "S = S₀[1 − exp(−TR/T₁)] exp(−TE/T₂)",
+    "aliases": [
+      "S=S0*(1-exp(-TR/T1))*exp(-TE/T2)",
+      "S=S0*(1-e^(-TR/T1))*e^(-TE/T2)",
+      "S/S0=(1-exp(-TR/T1))*exp(-TE/T2)",
+      "S=S0(1-e^(-TR/T1))e^(-TE/T2)",
+      "S=S0*exp(-TE/T2)*(1-exp(-TR/T1))",
+      "S0(1-e^(-TR/T1))e^(-TE/T2)",
+      "S0*(1-exp(-TR/T1))*exp(-TE/T2)",
+      "S=S0(1-exp(-TR/T1))exp(-TE/T2)"
+    ],
+    "explanation": "The first factor is proton density, the bracket is longitudinal recovery during TR, and the last factor is intrinsic transverse decay before the echo. Ideal spin-echo refocusing reverses dispersion from static field offsets.",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 12,
+      "quote": "This resultant image has information about"
+    }
+  },
+  {
+    "id": "final-m3-spin-echo-t2-weighting",
+    "conceptId": "final-spin-echo-t2-weighting",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which contrast is favored by long TR and long TE in spin echo?",
+    "answer": "T2-weighted image",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 16,
+      "quote": "T2-weighted image"
+    },
+    "options": [
+      "T2-weighted image",
+      "T1-weighted image",
+      "Proton or spin density weighted image",
+      "T2*-weighted"
+    ]
+  },
+  {
+    "id": "final-m3-spin-echo-pd-weighting",
+    "conceptId": "final-spin-echo-pd-weighting",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which contrast is favored by long TR and short TE in spin echo?",
+    "answer": "Proton or spin density weighted image",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 17,
+      "quote": "Proton or spin density weighted image"
+    },
+    "options": [
+      "Proton or spin density weighted image",
+      "T2-weighted image",
+      "T1-weighted image",
+      "T2*-weighted"
+    ]
+  },
+  {
+    "id": "final-m3-spin-echo-t1-weighting",
+    "conceptId": "final-spin-echo-t1-weighting",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which contrast is favored by short TR and short TE in spin echo?",
+    "answer": "T1-weighted image",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 18,
+      "quote": "T1-weighted image"
+    },
+    "options": [
+      "T1-weighted image",
+      "T2-weighted image",
+      "Proton or spin density weighted image",
+      "T2*-weighted"
+    ]
+  },
+  {
+    "id": "final-m3-mri-3d-encoding",
+    "conceptId": "final-mri-3d-encoding",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "What additional operation replaces slice selection in the lecture’s description of 3D imaging?",
+    "answer": "A second phase-encoding direction",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 20,
+      "quote": "2nd phase encoding gradients."
+    },
+    "options": [
+      "A second phase-encoding direction",
+      "A second frequency readout along the same line",
+      "An additional RF refocusing pulse",
+      "A longer readout without extra spatial encoding"
+    ]
+  },
+  {
+    "id": "final-m3-fast-spin-echo",
+    "conceptId": "final-fast-spin-echo",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "How does fast spin echo acquire multiple k-space lines after one excitation?",
+    "answer": "Multiple 180° pulses generate a train of spin echoes, each encoding a different line",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 21,
+      "quote": "Multiple 180 RF pulses allow us to get multiple spin echoes."
+    },
+    "options": [
+      "Multiple 180° pulses generate a train of spin echoes, each encoding a different line",
+      "One 180° pulse produces echoes following several separate excitations",
+      "A single spin echo provides all phase-encoding lines without changing the gradients",
+      "Alternating readout gradients alone form a train of gradient echoes"
+    ]
+  },
+  {
+    "id": "final-m3-epi-effective-te",
+    "conceptId": "final-epi-effective-te",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which echoes set effective TE in EPI?",
+    "answer": "The echoes sampling the k-space center",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 23,
+      "quote": "echoes filling the K-space center"
+    },
+    "options": [
+      "The echoes sampling the k-space center",
+      "The first echo acquired on the outermost line",
+      "The last echo acquired on the outermost line",
+      "The time between the first and last echoes"
+    ]
+  },
+  {
+    "id": "final-m3-epi-mechanism",
+    "conceptId": "final-epi-mechanism",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "How does single-shot echo planar imaging fill many k-space lines?",
+    "answer": "Repeated gradient dephasing and rephasing acquire several k-space lines",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 23,
+      "quote": "Repeated gradient dephasing and rephasing to acquire multiple K-space lines."
+    },
+    "options": [
+      "Repeated gradient dephasing and rephasing acquire several k-space lines",
+      "Multiple 180° pulses generate multiple RF-refocused echoes",
+      "Each k-space line requires a separate RF excitation",
+      "One gradient echo samples all of k-space without any phase encoding"
+    ]
+  },
+  {
+    "id": "final-m3-bold-definition",
+    "conceptId": "final-bold-definition",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "What generates most functional MRI contrast in the lecture?",
+    "answer": "Blood oxygenation level dependent (BOLD) contrast",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 25,
+      "quote": "blood oxygenation level dependent (BOLD) contrast."
+    },
+    "options": [
+      "Blood oxygenation level dependent (BOLD) contrast",
+      "Proton density contrast",
+      "Diffusion tensor contrast",
+      "T₁ recovery contrast"
+    ]
+  },
+  {
+    "id": "final-m3-deoxy-hb-magnetism",
+    "conceptId": "final-deoxy-hb-magnetism",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "Which magnetic property of deoxyhemoglobin explains local field distortion and greater dephasing?",
+    "answer": "Paramagnetic",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 26,
+      "quote": "paramagnetic"
+    },
+    "options": [
+      "Paramagnetic",
+      "Diamagnetic",
+      "Ferromagnetic",
+      "Antiferromagnetic"
+    ]
+  },
+  {
+    "id": "final-m3-bold-activation",
+    "conceptId": "final-bold-activation",
+    "topic": "mri",
+    "type": "choice",
+    "prompt": "What happens to local concentration of deoxyhemoglobin in the illustrated hemodynamic response?",
+    "answer": "It decreases because the flow increase exceeds the increase in oxygen consumption",
+    "source": {
+      "file": "Week14_MRI3_261203_094836.pdf",
+      "page": 27,
+      "quote": "concentration of deoxygenated hemoglobin decreases."
+    },
+    "options": [
+      "It decreases because the flow increase exceeds the increase in oxygen consumption",
+      "It increases because oxygen consumption rises more than flow",
+      "It is unchanged because blood volume falls by the amount flow increases",
+      "It increases because local blood flow falls during activation"
+    ]
+  }
+]

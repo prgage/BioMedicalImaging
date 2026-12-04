@@ -1,0 +1,266 @@
+=== PDF PAGE 1 ===
+BiS 452
+     Biomedical Imaging
+         Fall 2026
+          Week 12
+Magnetic Resonance Imaging 1
+          Sung-Hong Park, PhD
+Dept. of Bio and Brain Engineering, KAIST
+
+                                            1
+
+=== PDF PAGE 2 ===
+Advantages of MRI
+• No ionizing radiation (noninvasive)
+• Imaging in any 2D or 3D planes
+• Excellent soft tissue contrast
+• Relatively high spatial resolution (~ 1mm or less)
+• No limitation in depth.
+• Anatomical, physiological, metabolic, and
+  functional imaging within one single modality
+• Virtually all parts of the body can be diagnosed.
+                                                       2
+
+=== PDF PAGE 3 ===
+Disadvantages of MRI
+• Image acquisition is slower than CT or ultrasound.
+(typically it takes ~30 min for acquisition of several
+different types of scan)
+• Some patients cannot be scanned with MRI
+  because of strong magnetic field (e.g., pacemaker,
+  metallic implant)
+• MRI is much more expensive than CT or
+  ultrasound.
+                                                         3
+
+=== PDF PAGE 4 ===
+Three Major Hardware Components of
+                MRI
+• Magnet (typically superconducting)
+• A radiofrequency transmitter and receiver
+• A set of 3 gradient coils (X, Y, Z)
+
+
+
+
+                                              4
+
+=== PDF PAGE 5 ===
+Overview of MRI
+• Typical clinical MRI has a field strength of 3T, 60,000
+  times greater than the earth’s magnetic field.
+• The magnetic field causes protons to precess at a
+  frequency proportional to the strength of the
+  magnetic field, i.e., the resonant frequency.
+• A radiofrequency (RF) coil transmits and receives
+  signals at the resonant frequency .
+• Gradient coils modulate the resonant frequency
+  dependent on spatial location along X, Y, and Z.          5
+
+=== PDF PAGE 6 ===
+Effects of Magnetic Fields on Protons
+                in the Body (1)
+• MRI signals are from protons (hydrogen nuclei in most cases) in water and
+    lipid.
+• Proton is a spinning charged particle : magnetic moment ()
+• A nucleus with either an odd atomic number or an odd mass number has
+    an angular momentum P, called “spin”.
+• Relationship between magnetic moment and spin angular momentum (P)
+                             : gyromagnetic ratio (267.54 MHz/T)
+•   Random orientation of the magnetic
+    moments without B0
+•   The magnetic moments are aligned at
+    two angles of =54.7 (called magic
+    angle) in the existence of an external
+    magnetic field B0 (quantum mechanics)                                 6
+
+=== PDF PAGE 7 ===
+Effects of Magnetic Fields on Protons
+             in the Body (2)
+• The energy difference (E) = hB0/2
+• h : Plank’s constant (6.63 x 10-34 Js)
+• Ratio of numbers of protons in each of the two states from
+  Boltzmann Equation :
+
+
+• k : Boltzmann’s constant (1.38x10-23 J/K)
+• T : temperature in Kelvin
+• MRI detects the small difference between Nanti-parallel and
+  Nparallel, which is called spin excess, not the total # of protons
+  (Ntotal).
+                                                                       7
+
+=== PDF PAGE 8 ===
+Effects of Magnetic Fields on Protons
+            in the Body (3)
+
+
+
+
+                                        8
+
+=== PDF PAGE 9 ===
+Effects of Magnetic Fields on Protons
+            in the Body (4)
+
+
+
+
+                         10-23
+
+
+
+
+                                        9
+
+=== PDF PAGE 10 ===
+Classical Precession (1)
+• B0 field aligns the proton magnetic moment with itself,
+  creating a torque C as follows.
+
+
+
+
+• iN : a unit vector normal to both  and B0.
+• The torque causes the proton to precess around B0.
+
+                                                            10
+
+=== PDF PAGE 11 ===
+Classical Precession (2)
+• The angular precession frequency can be calculated by combining
+  the quantum mechanical analysis and classical analysis.
+• Torque (C) is defined as the time rate of change in angular
+  momentum
+•  : precession angle.
+• Approximation
+
+
+
+
+• Placing a proton in a magnetic field causes it to precess around B0
+  at a frequency proportional to B0 (B0), called Larmor frequency.     11
+
+=== PDF PAGE 12 ===
+Classical Precession (3)
+
+
+
+
+                           12
+
+=== PDF PAGE 13 ===
+Classical Precession (4)
+      • There are many proton spins parallel or anti-parallel to B0 with
+         slightly more spins parallel to B0  Net Magnetization
+      • Net magnetization (sum of all magnetizations): a simple vector
+          along the direction of B0 (Z) determined by the slightly higher
+          number of spins parallel to B0 (majority of parallel and anti-
+          parallel spins are cancelled out)
+      • Net magnetization (M0)
+
+
+
+
+                                                                                      13
+
+(Spin angular momentum along z-axis        ℏ   ·   , ∴ magnetic moment along z−axis
+(https://en.wikipedia.org/wiki/Spin-1/2)
+
+=== PDF PAGE 14 ===
+Effects of a RF pulse on Magnetization
+• Magnetic Resonance : Application of electromagnetic (EM)
+  field, usually referred to as radiofrequency field, to change
+  states of some spins parallel to B0 to those anti-parallel to B0.
+• The energy of EM pulse corresponds to E=hf
+
+
+
+
+• The frequency of the RF pulse for magnetic resonance is
+  identical to the precession frequency.
+
+                                                                      14
+
+=== PDF PAGE 15 ===
+Creation of Transverse Magnetization (1)
+     Spin excess           Excitation                   90° RF                  Relaxation
+                                        RF                        Antenna
+            RF                z                           z       (RF coils)
+       z                                                                            z
+
+
+
+
+                                                                 FID
+
+                                        y'                         y'
+                   y'     x'                       x'                                        y'
+x'                                                                             x'
+
+
+
+ •     Longitudinal magnetization : decreases overall. Some protons pick up energy,
+       go from low energy (parallel) to high energy (antiparallel)
+ •     Transverse magnetization : protons precess in phase (appears)
+ •     Free induction decay (FID) signals detectable (transverse magnetization).
+ •     Only transverse magnetization can be detected and used for imaging. Why?
+        Most non-excited spins are along the longitudinal direction.
+ •     The transverse magnetization is rotating at 0.  rotating frame (x’-y’-z) 15
+
+=== PDF PAGE 16 ===
+Creation of Transverse Magnetization (2)
+• Magnetic component of the RF pulse, termed the B1 field,
+  produces a torque which causes the net magnetization to
+  rotate toward the xy-plane (MZ , Mxy ).
+
+
+
+
+• Tip angle or flip angle () is the rotation angle of the net
+  magnetization, proportional to strength of the RF field (B1) and
+  the duration (B1)
+
+• A tip angle of 90 provides the maximum transverse signal.
+• A tip angle of 180 : no transverse signal (+z  -z)               16
+
+=== PDF PAGE 17 ===
+Creation of Transverse Magnetization (3)
+
+
+
+
+                                       17
+
+=== PDF PAGE 18 ===
+Faraday Induction: the Basis of MR Signal
+             Detection (1)
+• An RF coil (typically a pair of RF coils with 90 to each other) for
+  detection.
+• Faraday’s law of induction :
+  (V : voltage in detector,  : magnetic flux)
+
+
+• After 90 RF pulse,
+
+
+
+
+                                                                         18
+
+=== PDF PAGE 19 ===
+Rotating Reference Frame
+• It is convenient to express and visualize the evolution of the
+  magnetic vector in a frame of reference, called rotating frame, that
+  is rotating at the Larmor frequency (0):
+
+
+
+
+• The precessing magnetization can be represented in a simpler form
+  (look like a stationary magnetization ).
+
+
+
+
+                                                                     19

@@ -1,0 +1,87 @@
+{
+  "id": "Week11_Ultrasound2_261110_091842",
+  "file": "Week11_Ultrasound2_261110_091842.pdf",
+  "pageCount": 20,
+  "pages": [
+    {
+      "page": 1,
+      "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n             Week 11\n           Ultrasound 2\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+    },
+    {
+      "page": 2,
+      "text": "Overall Ultrasound Instrumentation\n                    • Short periodic voltage\n                      pulses by pulse\n                      generator and then\n                      amplified\n                    • Transducer converts\n                      voltage signals into\n                      mechanical pressure\n                      wave.\n                    • Backscattered pressure\n                      waves are detected in\n                      transducer, converted\n                      into voltage signals,\n                      amplified, ADC\n                      converted.\n                    • Tx/Rx isolation by switch2"
+    },
+    {
+      "page": 3,
+      "text": "Single Element Ultrasound\n                Transducers (1)\n• Piezoelectricity : electricity resulting from pressure. Reversible\n  ( pressure resulting from electricity)\n• Piezoelectricity in Ultrasound : convert an oscillating voltage to\n  changes in physical dimension, and vice versa.\n• Lead zirconate titanate (PZT) : piezoelectric material used in\n  Ultrasound\n\n\n\n\n                                                                       3"
+    },
+    {
+      "page": 4,
+      "text": "Single Element Ultrasound\n                   Transducers (2)\n• The PZT element has natural resonant frequency (f0) with its thickness (t)\n  being ½ of ultrasound wavelength in crystal\n\n\n\n• ccrystal in PZT crystal  4000 m/s.\n• Thickness of crystal operating at 3MHz  0.67 mm\n• ZPZT = ~30 x 105 g cm-2 s-1, Zskin=~1.7 x 105 g cm-2 s-1\n• Huge ultrasound reflection from skin without a matching layer of an\n  intermediate impedance.\n• Thickness of matching layer = ¼ of ultrasound wavelength (for maximum\n  transmission in both directions)\n  (180 phase changes from high acoustic impedance to low acoustic\nimpedance.)                                                                    4"
+    },
+    {
+      "page": 5,
+      "text": "Single Element Ultrasound\n               Transducers (3)\n• Damping layer : a backing material and epoxy\n\n\n\n\n                                                 5"
+    },
+    {
+      "page": 6,
+      "text": "Beam Geometry (1)\n• Near-field, or Fresnel, zone : region close to transducer face,\n  many areas having zero intensity, not good for imaging. Lateral\n  beamwidth close to transducer diameter.\n• Far-field, or Fraunhofer, zone : region away from transducer,\n  intensity decays exponentially. Diverging lateral beamwidth.\n• Near-field boundary (NFB): boundary between the two zones\n\n\n\n      Near     Far\n              field                          • zNFB : distance btw\n      field\n      zone    zone                             transducer and NFB\n                                             • r : transducer radius\n                                             •  : wavelength\n      Near- field\n      boundary                               • Freq.     6"
+    },
+    {
+      "page": 7,
+      "text": "Beam Geometry (2)\n\n\n\n\n      1+2*5tan(3.6)  1.63 cm (???)\n\n                                       7"
+    },
+    {
+      "page": 8,
+      "text": "Lateral and Axial Resolution\n• In lateral direction, the beam shape is approximately\n  Gaussian.\n• Lateral resolution :     FWHM = 2.36 \n        ( : standard deviation of Gaussian function)\n\n• Axial resolution : resolution along the depth direction.\n• Axial resolution = pdc / 2 (pd : pulse duration)\n• With fixed cycles per pulse duration, higher frequency\n  provides better axial resolution.\n• Tradeoff between spatial resolution (axial and lateral)\n  and penetration depth for ultrasound frequency.\n                                                             8"
+    },
+    {
+      "page": 9,
+      "text": "Axial Resolution\n\n\n\n\n                   9"
+    },
+    {
+      "page": 10,
+      "text": "Transducer Focusing\n• Lateral resolution of a single transducer element is bad.\n• Transducer focusing to make tighter ultrasound beam.\n• Either placing a concave lens or manufacturing\n  piezoelectric element itself with curved surface\n• f-number (f#) : representing shape of curvature\n\n• Aperture dimension : size of the element\n• Focal distance (F) : distance btw transducer and the\n  focal point where ultrasound beam is focused\n  (narrowed).  radius of curvature of lens or element.\n• Lateral resolution : F / D (D : transducer diameter)\n                                                              10"
+    },
+    {
+      "page": 11,
+      "text": "Transducer Focusing (2)\n• Tradeoff between depth-of-focus and lateral resolution\n\n\n\n\n                                                           11"
+    },
+    {
+      "page": 12,
+      "text": "Transducer Arrays\n• Large arrays comprising many small piezoelectric\n  elements\n• 2D images to be acquired by electronically steering the\n  ultrasound beam at a fixed position by the operator.\n• Dynamically changing the focus during pulse\n  transmission and signal reception (high resolution\n  throughout the image)\n• Two basic types of array transducer, linear and phased.\n                                                            12"
+    },
+    {
+      "page": 13,
+      "text": "Linear Arrays (1)\n• Elements are unfocused, and mechanically and electronically\n  isolated from one another\n• Good for imaging with a large field of view.\n• Mainstay of musculoskeletal applications\n• Size of pitch (distance btw centres) is from /2 to 3/2.\n• Typically 1 cm in width and 10-15 cm in length.\n\n\n\n\n                                                                13"
+    },
+    {
+      "page": 14,
+      "text": "Linear Arrays (2)\n• Delayed sequential excitation of a small subgroup of elements (typically 8 to\n  16) generates a focused beam from interference of the diverging wavelets.\n• The time delay determines depth of focus and can be changed during scanning.\n• The same delay is applied during the receiving phase for focusing effects on\n  return, generating one single scan line in real-time 2D image.\n• Another group of elements for next line by shifting position of one element.\n\n\n\n\n                                                                           14"
+    },
+    {
+      "page": 15,
+      "text": "Phase Arrays (1)\n• Much smaller than linear arrays, typically 1-3 cm in length and 1 cm in width,\n  fewer elements, each element being less than 1 mm in width.\n• Useful when there is a small ‘acoustic window’ without facing bone or air.\n  (e.g. cardiac imaging between the ribs, transoesophageal echocardiography\n  (식도 초음파심장검진법))\n\n\n\n\n                                                                             15"
+    },
+    {
+      "page": 16,
+      "text": "Phase Arrays (2) Beam Forming\n• For each line in image, every element in the array is excited by voltage pulses\n  applied at slightly different times.\n• Beam forming : sum of all individual waves from each element makes an\n  effective wavefront.\n\n\n\n\n                                                                              16"
+    },
+    {
+      "page": 17,
+      "text": "Phase Arrays (3) Beam Steering\n• Changing time delays allows beam steering.\n\n\n\n\n• Changing number of elements excited allows dynamic focusing along depth\n  direction\n\n\n\n\n                                                                      17"
+    },
+    {
+      "page": 18,
+      "text": "Phase Arrays (4) Receiver Beam\n                 Forming\n• Receiver beam forming : While signal reception, the effective focal\n  length and aperture of the transducer can be change dynamically.\n• Reverse of dynamic focusing performed during signal transmission\n• Incremental delays for voltages recorded by each element of the\n  transducer  backscattered signals effectively being “in focus”.\n\n\n\n\n                                                                        18"
+    },
+    {
+      "page": 19,
+      "text": "Time Gain Compensation\n• Signals from fat/tissue boundaries close to transducers are stronger\n  than signals from deeper regions within body.\n• Total range of signal amplitudes can be as high as 100 dB.\n• Time gain compensation : the amplification factor is increased as a\n  function of time after transmission of the ultrasound pulse.\n• Compressing the dynamic range of backscattered echoes.\n\n\n\n\n                                                                         19"
+    },
+    {
+      "page": 20,
+      "text": "Multi-dimensional Arrays\n• 1D phased arrays can focus and steer the ultrasound only in lateral direction,\n  with focusing in elevation dimension using a lens or curved elements.\n• Adding 3-10 rows along the elevation dimension : 1.5-dimensional array, still\n  requires movement along the elevation dimension\n• Number of rows and number of elements are almost the same : 2-\n  dimensional array, no need to move the transducer. Full 3D data acquisition.\n  Commercially available these days.\n\n\n\n\n                 1.5D                                   2D\n\n\n\n\n                                                                             20"
+    }
+  ]
+}

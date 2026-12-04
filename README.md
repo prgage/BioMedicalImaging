@@ -1,20 +1,19 @@
 # Lumen — Biomedical imaging study room
 
-A responsive study app built from the PDFs in `lecture_note/`. The question bank, lecture library, and browser saves work as before. A Vercel Function and optional Neon PostgreSQL database add anonymous access-code accounts that restore progress across devices. The backend uses the official Neon serverless driver over HTTPS.
+A responsive study app built from the PDFs in `lecture_note/`. The Midterm and Final study areas each have their own questions, lecture library, and study preferences. A Vercel Function and optional Neon PostgreSQL database provide anonymous access-code accounts that restore progress across devices. The backend uses the official Neon serverless driver over HTTPS.
 
 ## Study features
 
-- Select one or several topics: **Signals & systems**, **Image quality**, **X-ray & CT**, and **Nuclear medicine**.
-- **223 curated questions**: 65 definition matches, 65 matching typed terms, 82 concept checks, and 11 ordered procedures.
-- Correct answers retain the original slide wording. Every answer includes a lecture PDF, a 1-based PDF page number, and an evidence excerpt. The original PDFs are available in the Slide library. After each practice answer is revealed, the cited slide appears immediately below it as a mobile-friendly image, with enlargement and a link to the exact page of the full PDF.
-- Only definition-to-term questions require typing. Capitalization, surrounding/repeated spaces, and equivalent hyphen characters are flexible. Alternative terms/abbreviations are accepted only when listed on the cited slide.
+- **Midterm** has 223 questions on signals and systems, image quality, X-ray and CT, and nuclear medicine. Its definition and term answers keep the original slide wording and accept the cited aliases.
+- **Final** has 120 questions on nuclear medicine, ultrasound, and MRI. It includes 38 typed formula recalls, 17 numerical calculations, 63 concept checks, and two sequencing questions. Use **Practice formulas only** for equation recall. Formula grading accepts common keyboard notation and listed equivalents. Calculation feedback shows the steps and the requested units.
+- Every answer includes a lecture PDF, a 1-based PDF page number, and an evidence excerpt. The Slide library has nine Midterm decks and eight Final decks. After each practice answer is revealed, the cited slide appears below it with an enlargement and a link to the exact PDF page.
 - Practice gives immediate feedback. The mock exam offers 10, 20, or 40 questions and 15-, 30-, or 60-minute limits, balances selected topics, and avoids repeating the same concept in different question forms. Feedback appears after submission. Unanswered items count as incorrect.
 - Sessions save automatically. Exams use an absolute deadline, so leaving or refreshing does not restart the timer. Expired saved exams submit when resumed or reloaded.
 - Review missed questions, see topic progress, and export/import progress backups between devices.
 - Choose **Save with a code** to generate a private access code without giving a name, email, or password. Enter it on another device to restore completed progress, the unfinished session (including exam deadlines), and study preferences. New accounts include existing browser progress; signing in to another account keeps guest browser progress separate.
 - Account saves retry after reconnecting. If two devices edit concurrently, choose which progress copy to keep; outdated saves cannot silently replace newer progress.
 
-Topic coverage: 41 signals and systems questions, 39 image quality questions, 83 X-ray and CT questions, and 60 nuclear medicine questions. Nine lecture decks (197 PDF pages) are included in the library. Questions are curated from readable text and selected procedures; they are not an exhaustive transcription or the lecturer's exam. Formula fragments that cannot be extracted reliably are excluded. Procedure sequences and representative source pages were checked visually.
+Midterm covers 197 PDF pages. Final covers 175 PDF pages, including the ISMRM MRI walkthrough. The Final library uses the original PDFs embedded in the eight Samsung Notes files. Final equations were checked against the rendered source slides, including equations that text extraction could only partially read.
 
 ## Run locally
 
@@ -91,14 +90,14 @@ Browser-only users can still use **My progress → Export progress / Import back
 
 ## Content and validation
 
-- `content/signals-quality.json`, `content/xray.json`, `content/nuclear.json`: hand-curated question bank.
+- `content/signals-quality.json`, `content/xray.json`, `content/nuclear.json`, and `content/final.json` hold the question banks.
 - `content/sources.json`: extracted PDF text indexed by filename and PDF page.
 - `content/extracted/`: readable per-deck text used during curation.
 - `public/assets/core.js`: pure selection, grading, streak, and progress logic.
 - `public/assets/app.js`: browser interface and guest/account persistence.
 - `public/assets/account.js`: access-code sessions, local recovery cache, and conflict-aware synchronization.
 - `api/account.js`, `server/`: Vercel account API, schema validation, and Neon PostgreSQL/local storage.
-- `public/assets/slides.js`, `public/slides/`: inline source-slide review and 98 checked-in JPEG previews.
+- `public/assets/slides.js` and `public/slides/` provide inline source-slide review and JPEG previews.
 - `public/assets/style.css`: responsive layouts.
 
 ```sh
@@ -107,9 +106,9 @@ npm test
 npm run build
 ```
 
-Slide preview regeneration is a developer-only task: install Poppler (`pdftoppm`) and run `node scripts/render-slides.mjs`. The Vercel build uses the checked-in images, validates that every cited preview exists, and does not require Poppler or Python.
+To regenerate slide previews, install Poppler (`pdftoppm`) and run `node scripts/render-slides.mjs`. Use `--missing` to render only new previews. The Vercel build uses the checked-in images and validates that every cited preview exists.
 
-The validator fails the build if an answer, accepted alias, or source excerpt is absent from its cited PDF page after whitespace normalization. It also checks all distractors against the slide corpus, unique IDs/options, question types, and ordering structure. It does not replace semantic or visual review. Source PDF Symbol-font characters are retained in raw evidence and mapped to their visible Greek/arrow symbols only when displayed.
+The validator checks exact source excerpts, exam scope, unique IDs, question types, choice structure, and calculation grading values. Midterm adds verbatim checks for answers, aliases, and choices. Final uses authored concept checks and worked answers grounded in the cited slides. Source PDF Symbol-font characters are retained in raw evidence and translated for display.
 
 To add a question, follow the existing schema, include its exact evidence, and use the same `conceptId` for alternative question forms of the same concept. Rebuild after editing. If replacing the underlying PDFs, install Poppler (`pdftotext` and `pdfinfo`), run `python3 scripts/extract-pdfs.py`, and recheck affected questions before building.
 

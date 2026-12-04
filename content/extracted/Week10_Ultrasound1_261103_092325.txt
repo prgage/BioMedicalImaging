@@ -1,0 +1,252 @@
+=== PDF PAGE 1 ===
+BiS 452
+     Biomedical Imaging
+         Fall 2026
+             Week 11
+           Ultrasound 1
+          Sung-Hong Park, PhD
+Dept. of Bio and Brain Engineering, KAIST
+
+                                            1
+
+=== PDF PAGE 2 ===
+Introduction
+•   Advantages of ultrasound
+    - Least expensive
+    - most portable (including handheld unit smaller than
+      laptop computer)
+    - continuous imaging at a real-time frame rate
+    - almost no safety concern.
+    - Structural information
+    - Blood flow information measured in real time
+    - Blood velocity measurement within a given blood vessel
+                                                               2
+
+=== PDF PAGE 3 ===
+Introduction
+•   Applications of ultrasound
+    - Obstetrics (산과)
+    - Gynecology (부인과)
+    - Fetal (태아) monitoring such as heart function
+    - Cadiovascular applications : detection of mitral valve
+      septal insufficiencies
+    - Liver cysts
+    - Aortic aneurysms
+    - Atherosclerosis in the carotids
+    - Guidance of path and position of needle in tissue biopsies
+                                                                   3
+
+=== PDF PAGE 4 ===
+What is ultrasound? (1)
+•   A mechanical wave with frequency range 115 MHz
+•   Speed of sound in tissue : ~1540 m/s (vs 340m/s in air)
+•   Wavelengths of ultrasound in tissue : ~0.11.5 mm
+•   Transducers produce ultrasound for transmission to tissue
+    and also receive ultrasound reflected from the boundaries
+    between tissues.
+•   Calculation of distance to the boundary by measuring time
+    difference between transmission and reception of ultrasound
+•   Sequential repetition of above procedure by multiple
+    transducers to form entire images in fractions of a second
+    (real-time imaging)
+                                                                 4
+
+=== PDF PAGE 5 ===
+What is ultrasound? (2)
+
+
+
+
+                          5
+
+=== PDF PAGE 6 ===
+Recent Technical Advances
+•   Transducers cover large frequency bandwidths enabling
+    efficient harmonic imaging
+
+•   2D transducers for 3D ultrasound imaging in real-time
+
+•   Incorporation of digital electronics into receiver beam-
+    forming and new data acquisition strategies improved image
+    qualities significantly.
+
+•   New ultrasound contrast agents based on microbubbles
+    increase the signal intensity from blood by orders of
+    magnitude.
+                                                                 6
+
+=== PDF PAGE 7 ===
+Wave Propagation
+
+
+
+
+•   The direction of particle vibration and wave propagation are
+    the same, i.e., ultrasound is considered pure longitudinal wave.
+•   Particle displacement W (115MHz) : order of 10 nm
+•   c : speed of ultrasound,  : tissue density,
+     : compressibility                                           7
+
+=== PDF PAGE 8 ===
+Characteristic Acoustic Impedance (1)
+•   Particle velocity along the direction of energy propagation
+
+
+
+•   Pressure (p) :
+
+•   Positive and negative pressures correspond to compressional
+    and rarefactional forces.
+
+•   Characteristic acoustic impedance (Z)
+
+
+
+
+                                                                  8
+
+=== PDF PAGE 9 ===
+Acoustic Properties of Biological
+            Tissues
+
+
+
+
+                                    9
+
+=== PDF PAGE 10 ===
+Characteristic Acoustic Impedance (2)
+             Example 4.1
+
+
+
+
+                                    10
+
+=== PDF PAGE 11 ===
+Reflection, Transmission and
+    Refraction at tissue boundaries (1)
+
+
+
+
+• Reflection and transmission pressure coefficients : Tp = Rp + 1
+• Reflection and transmission intensity coefficients : TI = 1RI
+                                                                    11
+
+=== PDF PAGE 12 ===
+Reflection, Transmission and
+    Refraction at tissue boundaries (2)
+• When 90 incidence (I=0), the reflected signals are strongest.
+
+
+
+
+• If either Z1 or Z2 is zero, TI=0  backscattered signal detection
+  by transducer is maximized, but no signal from deeper region.
+  (e.g., air pocket in GI tract)
+• If Z1 = Z2 , no backscattering  tissue boundary undetectable 12
+
+=== PDF PAGE 13 ===
+Scattering by Small Structures
+• When ultrasound strikes structures with size  its wavelength,
+  the wave is scattered in all directions (Rayleigh scattering).
+                                             a. Rayleigh scattering
+                                             b. Constructive scattering
+                                                (small structures close
+                                                together)
+                                             c. Mixture of constructive
+                                                and destructive
+                                                scattering known as
+                                                speckle (small
+                                                structures far from one
+                                                another)
+                                             d. Exemplary image of
+                                                speckle (high & low
+                                                signals)            13
+
+=== PDF PAGE 14 ===
+Absorption and Attenuation of
+        Ultrasound Energy in Tissue
+• Ultrasound energy is attenuated by a number of mechanisms
+  including reflection, scatter, and absorption.
+   Higher signals at boundaries close to surface, weaker signals
+  at boundaries deep in the body
+• Absorption : Ultrasound energy is absorbed by tissue,
+  converted into heat.
+• Two mechanisms of absorption : relaxation absorption
+  (dominant), classical absorption (friction by displacement, less
+  important).
+                                                                 14
+
+=== PDF PAGE 15 ===
+Relaxation Absorption (1)
+• Elastic properties of tissue determine relaxation time () for the
+  tissue to return back to original position after displacement.
+• The particles returning back to original position from the first
+  pressure can either coincide with or oppose to the pressure
+  followed by the next pressure, depending on the relaxation time.
+• The case of opposing to the following pressure leads to higher
+  energy loss than the case of coincidence.
+• Relaxation absorption of ultrasound refers to this energy loss
+  depending on tissue elastic properties and thus relaxation time.
+                                                                     15
+
+=== PDF PAGE 16 ===
+Relaxation Absorption (2)
+• Relaxation absorption coefficient (r)
+                 2𝐵 𝑓/𝑓        (f : ultrasound frequency, fr :
+            𝛽
+                 1  𝑓/𝑓
+                               relaxation frequency (= 1/) )
+• Higher r represents more energy absorbed in the body.
+• Tissue has broad range of  and fr.      𝛽,     ∝
+                                                         𝑓/𝑓 ,
+                                                       1  𝑓/𝑓 ,
+• r in tissue is sum of them. i.e.,
+
+
+
+
+                                                                  16
+
+=== PDF PAGE 17 ===
+Attenuation Coefficients (1)
+• Exponential decrease in both pressure and intensity of
+  ultrasound beam as a function of propagation distance, z (e.g.
+  scattering, absorption)
+• I(z) = I(z=0)ez ,  : intensity attenuation coefficient (cm-1)
+• p(z) = p(z=0)ez ,  : pressure attenuation coefficient (cm-1)
+•  equals to 2 and is often represented in dB per cm.
+• (dB/cm) = 4.343 (cm-1)
+• 3dB reduction corresponds to reduction in intensity by a factor
+  of 2.
+• Freq. dependence of  for soft tissue = 1 dBcm-1MHz-1             17
+
+=== PDF PAGE 18 ===
+Attenuation Coefficients (2)
+       Example 4.3
+
+
+
+
+                               18
+
+=== PDF PAGE 19 ===
+Overall Ultrasound Instrumentation
+                    • Short periodic voltage
+                      pulses by pulse
+                      generator and then
+                      amplified
+                    • Transducer converts
+                      voltage signals into
+                      mechanical pressure
+                      wave.
+                    • Backscattered pressure
+                      waves are detected in
+                      transducer, converted
+                      into voltage signals,
+                      amplified, ADC
+                      converted.
+                    • Tx/Rx isolation by switch
+                                             19

@@ -1,0 +1,83 @@
+{
+  "id": "Week10_Ultrasound1_261103_092325",
+  "file": "Week10_Ultrasound1_261103_092325.pdf",
+  "pageCount": 19,
+  "pages": [
+    {
+      "page": 1,
+      "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n             Week 11\n           Ultrasound 1\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+    },
+    {
+      "page": 2,
+      "text": "Introduction\n•   Advantages of ultrasound\n    - Least expensive\n    - most portable (including handheld unit smaller than\n      laptop computer)\n    - continuous imaging at a real-time frame rate\n    - almost no safety concern.\n    - Structural information\n    - Blood flow information measured in real time\n    - Blood velocity measurement within a given blood vessel\n                                                               2"
+    },
+    {
+      "page": 3,
+      "text": "Introduction\n•   Applications of ultrasound\n    - Obstetrics (산과)\n    - Gynecology (부인과)\n    - Fetal (태아) monitoring such as heart function\n    - Cadiovascular applications : detection of mitral valve\n      septal insufficiencies\n    - Liver cysts\n    - Aortic aneurysms\n    - Atherosclerosis in the carotids\n    - Guidance of path and position of needle in tissue biopsies\n                                                                   3"
+    },
+    {
+      "page": 4,
+      "text": "What is ultrasound? (1)\n•   A mechanical wave with frequency range 115 MHz\n•   Speed of sound in tissue : ~1540 m/s (vs 340m/s in air)\n•   Wavelengths of ultrasound in tissue : ~0.11.5 mm\n•   Transducers produce ultrasound for transmission to tissue\n    and also receive ultrasound reflected from the boundaries\n    between tissues.\n•   Calculation of distance to the boundary by measuring time\n    difference between transmission and reception of ultrasound\n•   Sequential repetition of above procedure by multiple\n    transducers to form entire images in fractions of a second\n    (real-time imaging)\n                                                                 4"
+    },
+    {
+      "page": 5,
+      "text": "What is ultrasound? (2)\n\n\n\n\n                          5"
+    },
+    {
+      "page": 6,
+      "text": "Recent Technical Advances\n•   Transducers cover large frequency bandwidths enabling\n    efficient harmonic imaging\n\n•   2D transducers for 3D ultrasound imaging in real-time\n\n•   Incorporation of digital electronics into receiver beam-\n    forming and new data acquisition strategies improved image\n    qualities significantly.\n\n•   New ultrasound contrast agents based on microbubbles\n    increase the signal intensity from blood by orders of\n    magnitude.\n                                                                 6"
+    },
+    {
+      "page": 7,
+      "text": "Wave Propagation\n\n\n\n\n•   The direction of particle vibration and wave propagation are\n    the same, i.e., ultrasound is considered pure longitudinal wave.\n•   Particle displacement W (115MHz) : order of 10 nm\n•   c : speed of ultrasound,  : tissue density,\n     : compressibility                                           7"
+    },
+    {
+      "page": 8,
+      "text": "Characteristic Acoustic Impedance (1)\n•   Particle velocity along the direction of energy propagation\n\n\n\n•   Pressure (p) :\n\n•   Positive and negative pressures correspond to compressional\n    and rarefactional forces.\n\n•   Characteristic acoustic impedance (Z)\n\n\n\n\n                                                                  8"
+    },
+    {
+      "page": 9,
+      "text": "Acoustic Properties of Biological\n            Tissues\n\n\n\n\n                                    9"
+    },
+    {
+      "page": 10,
+      "text": "Characteristic Acoustic Impedance (2)\n             Example 4.1\n\n\n\n\n                                    10"
+    },
+    {
+      "page": 11,
+      "text": "Reflection, Transmission and\n    Refraction at tissue boundaries (1)\n\n\n\n\n• Reflection and transmission pressure coefficients : Tp = Rp + 1\n• Reflection and transmission intensity coefficients : TI = 1RI\n                                                                    11"
+    },
+    {
+      "page": 12,
+      "text": "Reflection, Transmission and\n    Refraction at tissue boundaries (2)\n• When 90 incidence (I=0), the reflected signals are strongest.\n\n\n\n\n• If either Z1 or Z2 is zero, TI=0  backscattered signal detection\n  by transducer is maximized, but no signal from deeper region.\n  (e.g., air pocket in GI tract)\n• If Z1 = Z2 , no backscattering  tissue boundary undetectable 12"
+    },
+    {
+      "page": 13,
+      "text": "Scattering by Small Structures\n• When ultrasound strikes structures with size  its wavelength,\n  the wave is scattered in all directions (Rayleigh scattering).\n                                             a. Rayleigh scattering\n                                             b. Constructive scattering\n                                                (small structures close\n                                                together)\n                                             c. Mixture of constructive\n                                                and destructive\n                                                scattering known as\n                                                speckle (small\n                                                structures far from one\n                                                another)\n                                             d. Exemplary image of\n                                                speckle (high & low\n                                                signals)            13"
+    },
+    {
+      "page": 14,
+      "text": "Absorption and Attenuation of\n        Ultrasound Energy in Tissue\n• Ultrasound energy is attenuated by a number of mechanisms\n  including reflection, scatter, and absorption.\n   Higher signals at boundaries close to surface, weaker signals\n  at boundaries deep in the body\n• Absorption : Ultrasound energy is absorbed by tissue,\n  converted into heat.\n• Two mechanisms of absorption : relaxation absorption\n  (dominant), classical absorption (friction by displacement, less\n  important).\n                                                                 14"
+    },
+    {
+      "page": 15,
+      "text": "Relaxation Absorption (1)\n• Elastic properties of tissue determine relaxation time () for the\n  tissue to return back to original position after displacement.\n• The particles returning back to original position from the first\n  pressure can either coincide with or oppose to the pressure\n  followed by the next pressure, depending on the relaxation time.\n• The case of opposing to the following pressure leads to higher\n  energy loss than the case of coincidence.\n• Relaxation absorption of ultrasound refers to this energy loss\n  depending on tissue elastic properties and thus relaxation time.\n                                                                     15"
+    },
+    {
+      "page": 16,
+      "text": "Relaxation Absorption (2)\n• Relaxation absorption coefficient (r)\n                 2𝐵 𝑓/𝑓        (f : ultrasound frequency, fr :\n            𝛽\n                 1  𝑓/𝑓\n                               relaxation frequency (= 1/) )\n• Higher r represents more energy absorbed in the body.\n• Tissue has broad range of  and fr.      𝛽,     ∝\n                                                         𝑓/𝑓 ,\n                                                       1  𝑓/𝑓 ,\n• r in tissue is sum of them. i.e.,\n\n\n\n\n                                                                  16"
+    },
+    {
+      "page": 17,
+      "text": "Attenuation Coefficients (1)\n• Exponential decrease in both pressure and intensity of\n  ultrasound beam as a function of propagation distance, z (e.g.\n  scattering, absorption)\n• I(z) = I(z=0)ez ,  : intensity attenuation coefficient (cm-1)\n• p(z) = p(z=0)ez ,  : pressure attenuation coefficient (cm-1)\n•  equals to 2 and is often represented in dB per cm.\n• (dB/cm) = 4.343 (cm-1)\n• 3dB reduction corresponds to reduction in intensity by a factor\n  of 2.\n• Freq. dependence of  for soft tissue = 1 dBcm-1MHz-1             17"
+    },
+    {
+      "page": 18,
+      "text": "Attenuation Coefficients (2)\n       Example 4.3\n\n\n\n\n                               18"
+    },
+    {
+      "page": 19,
+      "text": "Overall Ultrasound Instrumentation\n                    • Short periodic voltage\n                      pulses by pulse\n                      generator and then\n                      amplified\n                    • Transducer converts\n                      voltage signals into\n                      mechanical pressure\n                      wave.\n                    • Backscattered pressure\n                      waves are detected in\n                      transducer, converted\n                      into voltage signals,\n                      amplified, ADC\n                      converted.\n                    • Tx/Rx isolation by switch\n                                             19"
+    }
+  ]
+}

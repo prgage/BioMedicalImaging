@@ -6,6 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { PGlite } from '@electric-sql/pglite';
 import { createAccountHandler } from '../api/account.js';
+import { normalizeSnapshot } from '../server/account-schema.mjs';
 import { FileAccountStorage, NeonAccountStorage, createAccountStorage, generateCode, hashCode, normalizeCode } from '../server/account-storage.mjs';
 
 const initialSnapshot = () => ({
@@ -81,6 +82,26 @@ test('local progress remains available when the server handler is recreated', as
   const restored = await second.request('POST', { action: 'login', code: created.body.code });
   assert.equal(restored.status, 200);
   assert.deepEqual(restored.body.snapshot, resumedSnapshot());
+});
+
+test('account snapshots retain separate final preferences and an unfinished formula session', () => {
+  const snapshot = resumedSnapshot();
+  snapshot.settings.exam = 'final';
+  snapshot.settings.final = { topics: ['ultrasound', 'mri'], types: ['formula', 'calculation'], count: '10', examCount: '40', duration: '60' };
+  snapshot.session = {
+    ...snapshot.session,
+    ids: ['final-mri-larmor'],
+    topics: ['mri'],
+    position: 0,
+    responses: { 'final-mri-larmor': 'f0=gamma*B0/(2*pi)' },
+    orders: {},
+    options: {},
+  };
+  snapshot.progress.sessions.push({ id: 'completed-final', mode: 'practice', total: 3, correct: 2, topics: ['nuclear-final', 'ultrasound'], date: '2026-11-20T12:00:00.000Z' });
+  assert.deepEqual(normalizeSnapshot(snapshot), snapshot);
+  assert.deepEqual(normalizeSnapshot(resumedSnapshot()), resumedSnapshot());
+  snapshot.settings.final.topics.push('signals');
+  assert.throws(() => normalizeSnapshot(snapshot), /Invalid progress data/);
 });
 
 test('Neon PostgreSQL persists access-code login and unfinished sessions across server instances', async t => {

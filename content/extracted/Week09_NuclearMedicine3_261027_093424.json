@@ -1,0 +1,115 @@
+{
+  "id": "Week09_NuclearMedicine3_261027_093424",
+  "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+  "pageCount": 27,
+  "pages": [
+    {
+      "page": 1,
+      "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n            Week 9\n       Nuclear Medicine 3\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+    },
+    {
+      "page": 2,
+      "text": "Single Photon Emission Computed\n           Tomography\n             (SPECT)\n\n\n\n                                  2"
+    },
+    {
+      "page": 3,
+      "text": "Single Photon Emission Computed\n            Tomography (SPECT)\n• Tomographic imaging of planar scintigraphy\n• Myocardial or brain perfusion studies : coronary artery disease,\n     myocardial infarction, stroke, epilepsy, Alzheimer disease,…\n•     SPECT with multiple Anger camera detectors (heads)\n\n                                        Increase sensitivity\n                                        Improve SNR\n                                        Reduce scan time\n                                       (motion  , tracer washout )\n                                        Improve resolution\n\n\n    A Three-head SPECT System                                          3"
+    },
+    {
+      "page": 4,
+      "text": "Single Photon Emission Computed\n           Tomography (SPECT)\n•   The Anger camera is typically rotated 360 rather than 180\n    in a single head system.\n     Source-to-detector distance affects -ray scatter, tissue\n      attenuation, spatial resolution, etc.\n     Projections at 180 to one another are not identical.\n•   A multi-slice data set is formed from typically 500,000\n    counts with spatial resolution of ~7mm.\n•   Myocardial SPECT : typically 100,000 counts, spatial\n    resolution twice as coarse as that of the brain scan\n     Longer distance from source to detector                     4"
+    },
+    {
+      "page": 5,
+      "text": "Data Processing in SPECT\n               (1) Scatter Correction\n•    Accepted range of energies : 127153 keV\n     Compton scattered -rays up to 50 can be detected.\n•    Dual- or multiple-energy window and multi-channel analyzer\n•    Dual-energy window : Sprimary – Ssecondary* Wm/2Ws, where Wm and Ws\n     are primary and secondary window widths (typically 26 and 33 keV)\n•    Triple-energy window : Sprimary – Ssecondary, sum* Wm/2Ws, where Wm and\n     Ws are primary and secondary window widths (typically 26 and 3 keV)\n\n\n                    Dual                  Triple\n\n\n\n\n                                                                               5"
+    },
+    {
+      "page": 6,
+      "text": "Data Processing in SPECT\n           (2) Attenuation Correction\n•   -rays from deeper regions within the body are attenuated more.\n•   Chang’s multiplicative method : assume uniform attenuation\n    within the body . Acquire image without correction. Scale each\n    projection up with e+x. Works well for brain and abdomen.\n\n\n\n\n•   Transmission scan with a source of 153Gd emitting -rays at 102\n    keV. Dual-energy windows to acquire both 153Gd and 99mTc.\n    Reference transmission scan without patient. Attenuation\n    coefficients are calculated and the image is corrected.\n                                                                      6"
+    },
+    {
+      "page": 7,
+      "text": "Iterative Reconstruction for SPECT\n• The convolution backprojection (equivalently filtered\n  backprojection, FBP) is commonly used in SPECT.\n• Physical factors (Compton scattering, attenuation, etc) can be\n  modeled for better reflection of reality.\n• Iterative reconstruction algorithms\n   Initialize the model\n   Initial guess of the distribution of radioactivity using FBP\n   Generating a new sinogram based on the model\n   Calculating the error between the measured sinogram and\n     the estimation\n   Updating the model parameter(s) to reduce the error.\n   Repeat the above procedure until the error is minimized.\n                                                                   7"
+    },
+    {
+      "page": 8,
+      "text": "SPECT/CT\n•   Since 2005, increasing trend of SPECT/CT rather than SPECT alone.\n•   Patient table moving through CT and SPECT\n•   Typically two-head SPECT and multi-slice CT are combined.\n•   Advantages : (i) better attenuation correction for SPECT, (ii) fusion\n    of high-resolution anatomical (CT) and functional (SPECT) images.\n•   CT can be used for attenuation correction of SPECT (CT vs 153Gd\n    transmission scan)  High SNR, quick scan, no cross-talk, but\n    scans performed serially not simultaneously.\n\n\n\n\n                                                                            8"
+    },
+    {
+      "page": 9,
+      "text": "Clinical Applications of SPECT/CT\n          (1) Myocardial Perfusion\n•   Assessing myocardial perfusion to diagnose coronary artery\n    disease and damage to the heart muscle following an infarction\n    (heart attack).\n\n\n\n\n                            Common site of\n                            vessel occlusion\n\n\n\n\n                        Common site of\n                        myocardial infarction\n                                                                     9"
+    },
+    {
+      "page": 10,
+      "text": "Clinical Applications of SPECT/CT\n             (2) Brain SPECT scan\n•   99mTc-exametazime (trade name Ceretec) is used to measure\n\n    blood perfusion in the brain.\n     Passes through the blood brain barrier\n     accumulates over time to an amount proportional to regional\n      cerebral blood flow (rCBF)\n                   Normal             Alzheimer’s Disease\n\n\n\n\n                                                                    10"
+    },
+    {
+      "page": 11,
+      "text": "Positron Emission Tomography\n            (PET)\n\n\n\n\n                               11"
+    },
+    {
+      "page": 12,
+      "text": "Positron Emission Tomography (PET)\n• Measures the location of the line on which a positron is\n  annihilated, an event that produces two annihilation -ray\n  photons with energies of 511 keV moving 180 back to back.\n\n• PET has 1001000 times higher SNR and better spatial\n  resolution than SPECT\n\n   Collimation not required\n\n   Reduced attenuation of higher energy (511 keV vs 140 keV)\n     -ray in tissue\n\n   Use of a complete ring of detectors\n                                                               12"
+    },
+    {
+      "page": 13,
+      "text": "Radiotracers used for PET\n• The most common PET radionuclides are isotopes of\n  elements of natural organic molecules\n   PET provides information of physiologic and biochemical\n  processes (e.g. blood flow, oxygenation, glucose, metabolism, …)\n• Relatively short half-lives of the radionuclides :\n  Must be synthesized on-site using a cyclotron\n\n\n\n\n  \n                                                                 13"
+    },
+    {
+      "page": 14,
+      "text": "Elements of PET\n\n\n\n\n                                   Formation of lines of response\n\n• Similarities to SPECT : photo-multiplier tubes (PMT), pulse height\n   analyzer, …\n\n• Differences from SPECT : no collimator, thousands of small solid-\n   state detectors, annihilation coincidence circuitry.                14"
+    },
+    {
+      "page": 15,
+      "text": "Instrumentation of PET (1)\n\n\n\n\n• When a positron is emitted, it travels up to several millimeters.\n• It meets with a free electron.  annihilation  two 511 keV\n  (gamma ray) photons appear and move 180 back to back.\n• We can use a Anger camera to detect the signal and can reconstruct\n  an image like scintigraphy or SPECT, but we don’t do that.\n• Electronic circuits perform annihilation coincidence detection (ACD).\n  Only simultaneous gamma rays detected within a time window\n                                                                      15\n  (typically 2 to 20 ns) are declared as events."
+    },
+    {
+      "page": 16,
+      "text": "Instrumentation of PET (2)\n• An event declared by a pair of simultaneous gamma rays must have\n  occurred somewhere along the line joining the two detectors\n  (coincidence line).\n• A typical modern PET scanner has 3 rings of detectors.\n• Each ring has 48 detector blocks and each detector block has 8 x 8\n  subcrystals backed by four photomultiplier tubes (PMTs).\n• Center of mass calculation based on relative PMT signal heights\n  determines which subcrystal detected the event.\n• Pulse height analyzer to filter out the Compton scattering and\n  multiple detection of photons in the same way as scintigraphy.\n\n\n\n\n                                                                       16"
+    },
+    {
+      "page": 17,
+      "text": "Instrumentation of PET (3)\n   Annihilation Coincidence Detection\n• Time difference for two annihilation -ray photons to be\n  detected on the detectors  distance to the detectors\n• A delay time  after detection of an -ray.\n• Coincidence can be decided by summed signals from multiple\n  channels to be greater than a threshold intensity.\n• Coincidence resolving time = 2 = typically 612 ns\n\n\n\n\n                                                               17"
+    },
+    {
+      "page": 18,
+      "text": "Instrumentation of PET (3)\n   Annihilation Coincidence Detection\n• Example 3.4\n\nA head in the shape of an ellipse with major dimensions 28 and\n22cm is placed within a circular head PET scanner with diameter\n45cm. What is maximum time difference for an event between\ntwo detectors?\n\n(ans.) Maximum distance between two -rays from an event to\ntravel = 28 cm\n\nSpeed of -rays = 3 x 108 m/s = 3 x 1010 cm/s\n\n t = 28 cm / (3 x 1010 cm/s) = 0.93 ns < 1 ns                  18"
+    },
+    {
+      "page": 19,
+      "text": "Image Formation for PET (1)\n\n\n\n\n• PET measures line integrals of activity, which is the measured\n  number of event counts (N).\n\n\n• The number of coincidence event (Nc) at position s0 on L(l,)\n\n\n                              ( does not depend on s0!!)         19"
+    },
+    {
+      "page": 20,
+      "text": "Image Formation for PET (2)\n• Capturing all events along the line\n\n\n\n    K : constant determined by detector area and efficiency\n\n\n\n• The attenuation term can be corrected by a measurement in PET.\n• Assume correction of the attenuation term :\n\n The measured signals are Radon transform of the radioactivity.\n\n\n\n                                                              20"
+    },
+    {
+      "page": 21,
+      "text": "Attenuation Correction for PET\n• PET has a straightforward approach for handling attenuation.\n• Suppose (x,y) were known.\n• Attenuation corrected measurement\n\n\n\n\n• More accurate image of activity\n\n\n\n• Methods to measure integrals of attenuation coefficient, (x,y).\n   a transmission study using a small radioactive source (68Ge)\noutside the body to acquire projection data\n   combined PET-CT system: use CT                                   21"
+    },
+    {
+      "page": 22,
+      "text": "Corrections for Accidental Multiple\n      Coincidences and Scattering\n\n\n\n\n• Two separate disintegrations can occur very closely in time.\n  Additional second measurement with 60 ns delay provides random\n   accidental coincidences. Subtracted from the original images.\n  Estimates the number of multiple coincidences btw two detectors.\n• Scattered  ray(s) provide a wrong line of reconstruction (LOR).\n  Measure signal intensity outside the patient, fit them into Gaussian\n   shape to estimate scattering amount inside the patient.\n  Multiple energy windows similar to SPECT                               22"
+    },
+    {
+      "page": 23,
+      "text": "Iterative Reconstruction for PET\n• The convolution backprojection (equivalently filtered\n  backprojection, FBP) is commonly used in SPECT and PET.\n• Physical factors (Compton scattering, attenuation, etc) can be\n  modeled for better reflection of reality.\n• Iterative reconstruction algorithms\n   Initialize the model\n   Initial guess of the distribution of radioactivity using FBP\n   Generating a new sinogram based on the model\n   Calculating the error between the measured sinogram and\n     the estimation\n   Updating the model parameter(s) to reduce the error.\n   Repeat the above procedure until the error is minimized.\n                                                               23"
+    },
+    {
+      "page": 24,
+      "text": "Clinical Applications of PET/CT\n     (1) Whole body scan\n\n\n\n\n                                  24"
+    },
+    {
+      "page": 25,
+      "text": "Clinical Applications of PET/CT\n         (2) Brain scan\n\n\n\n\n                                  25"
+    },
+    {
+      "page": 26,
+      "text": "Image Quality in SPECT and PET\n         (1) Spatial Resolution\n• SPECT has worse resolution in deeper body region.\n• PET has uniform spatial resolution throughout the body.\n• h(r) represents point spread function (PSF) of SPECT or PET.\n• h(r) for SPECT : collimator PSF, detector width, windowing for\n  backprojection, etc.\n• h(r) for PET : positron range function, detector width,\n  annihilation angle distribution of mean 180 and FWHM 0.5,\n  windowing for backprojection, etc.\n\n\n                                                                 26"
+    },
+    {
+      "page": 27,
+      "text": "Image Quality in SPECT and PET\n        (2) Attenuation and Scatter\n• Coincidence counting in PET\n  - B : a true coincidence\n  - A and D : random or accidental coincidences\n  - C : scattered coincidence\n  - scatter is estimated in projection level and\n    subtracted prior to reconstruction\n• Attenuation : Perfect attenuation correction is theoretically\n    possible for PET but not for SPECT\n  - SPECT : 140 keV, 0.145 cm-1 (water),\n  - PET : 511 keV, 0.095 cm-1 (water)\n  - PET has higher attenuation than SPECT, because of longer travel\ndistance of two photons.\n  - SPECT : introducing average attenuation correction factor.    27"
+    }
+  ]
+}

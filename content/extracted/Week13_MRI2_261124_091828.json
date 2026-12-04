@@ -1,0 +1,91 @@
+{
+  "id": "Week13_MRI2_261124_091828",
+  "file": "Week13_MRI2_261124_091828.pdf",
+  "pageCount": 21,
+  "pages": [
+    {
+      "page": 1,
+      "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n          Week 13\nMagnetic Resonance Imaging 2\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+    },
+    {
+      "page": 2,
+      "text": "T1 and T2 relaxation times\n• After transmission of RF energy (or magnetic resonance),\n  longitudinal magnetization (Mz) decreases and transverse\n  magnetization (Mxy) increases.\n• When the application of RF energy stops, the magnetization\n  returns back to original, i.e., Mz=M0, Mx=0, and My=0.\n• The time constants for the longitudinal and transverse\n  magnetizations returning back to original are T1 and T2,\n  respectively.\n• T1 relaxation is also called spin-lattice relaxation.\n• T2 relaxation is also called spin-spin relaxation.\n                                                               2"
+    },
+    {
+      "page": 3,
+      "text": "T1 relaxation\n• After flipping at flip angle of , the longitudinal magnetization\n  Mz as a function of time can be represented as follows.\n\n\n         When =90,\n\n\n\n\n• T1 relaxation involves energy loss: transition from high energy\n  state to low energy state.\n                                                                    3"
+    },
+    {
+      "page": 4,
+      "text": "T2 relaxation\n• After flipping at flip angle of , the transverse magnetization\n  My (assuming applied along x-direction)\n\n\n\n\n• T2 relaxation is about random interactions between proton\n  spins  variations in precession speed  loosing phase\n  coherence in an irreversible way.                                 4"
+    },
+    {
+      "page": 5,
+      "text": "T1 and T2 relaxation times in Tissues\n• Different tissues (e.g., tumor) have different T1 and T2 relaxation times,\n  providing contrast in MRI images.\n• Tissues with longer T1 generally have longer T2, but it is not always true.\n• T1 is always longer than T2.\n• T1 and T2 are intrinsic parameters of tissue depending on magnetic field\n  strength but not on scan parameters.\n\n\n\n\n                                                                                5"
+    },
+    {
+      "page": 6,
+      "text": "*\n                 T2 relaxation (1)\n• T2 relaxation is about variations in precession speed due to\n  spin-spin interactions, resulting in loss of phase coherence.\n• In reality, the loss of phase coherence is accelerated due to\n  spatial magnetic field inhomogeneities in the B0 field.\n  (remember =B0)\n• Two sources of magnetic field inhomogeneities\n- impossible to make a magnet generating perfectly uniform B0\n- local variations in magnetic fields due to different magnetic\n   susceptibilities of different tissue parts of the body.\n\n                                                                  6"
+    },
+    {
+      "page": 7,
+      "text": "*\n                 T2 relaxation (2)\n• Actual transverse relaxation time T2* considering magnetic\n  field inhomogeneities is\n\n\n• T2’ : relaxation effects of magnetic field inhomogeneities\n• After magnetic resonance, the transverse magnetization\n  decays with time constant T2* (not T2).\n• T2* is always shorter than T2.\n• T2* values vary depending on not only tissues but also scan\n  parameters (spatial resolution).\n• The dephasing effects due to magnetic field inhomogeneities\n  can be reversed (by using 180 RF pulse as discussed later).   7"
+    },
+    {
+      "page": 8,
+      "text": "Free Induction Decay (FID)\n• Free induction decay : Proton spins precess freely after the RF pulse\n  is turned off, detected via electromagnetic induction, and decays to\n  zero equilibrium value.\n\n\n\n\n• Fourier transform of free induction decay (FID) signals provides the\n  resonance frequencies for free water and also for lipid (fat).\n• Distribution of free water peak is a Lorenzian lineshape related to\n  magnetic field inhomogeneity.                                        8"
+    },
+    {
+      "page": 9,
+      "text": "Magnetic Resonance Imaging\n• FID signals have no spatial information.\n• Three separate gradient coils are used to generate spatially varying\n  magnetic fields, and thus spatial varying precession frequencies\n   Fourier transform provides spatial information (i.e., image).\n• X axis : left-right, Y axis : anterior-posterior, Z axis : head-feet\n\n\n\n\n• Similar expressions can be derived for x and y gradients.\n                                                                         9"
+    },
+    {
+      "page": 10,
+      "text": "Example 5.4\n\n\n\n\n              10"
+    },
+    {
+      "page": 11,
+      "text": "Image Acquisition\n• Image formation is composed of three independent procedures of\n  slice selection, frequency encoding, and phase encoding.\n• Slice selection and frequency encoding are performed during RF\n  transmission (magnetic resonance) and data reception, respectively,\n  therefore no increase in scan time.\n• A pulse sequence diagram\n\n\n\n\n• Gradient pulse represents its strength (slope in field-space domain)11"
+    },
+    {
+      "page": 12,
+      "text": "Slice Selection (1)\n• MRI can acquire images along any direction.\n• RF transmission in the existence of GX, GY, or GZ, or their\n  combinations enables imaging along any direction.\n\n\n\n\n                                                                12"
+    },
+    {
+      "page": 13,
+      "text": "Slice Selection (2)\n• Assume excitation bandwidth of RF pulse S.\n• Protons of precession frequencies within the excitation bandwidths\n  are excited (rotated) into transverse plane.\n\n\n\n\n• Slice thickness (thk) :\n• (Convention) RF bandwidth is fixed and Thk is determined by\n  operator. The slice selection gradient strength (Gslice) is calculated.\n                                                                            13"
+    },
+    {
+      "page": 14,
+      "text": "Slice Selection (3)\n\n\n\n\n                      14"
+    },
+    {
+      "page": 15,
+      "text": "Slice Selection (4)\n• Within the excited slice, each position along the slice selection has\n  different precession frequencies.\n\n\n\n\n• Reversing the dephasing (slice refocusing gradient) :\n  application of negative slice selection gradient (Gref)\n  during the time of ref corresponding to the half of\n  the area of the slice selection as follows.\n                                                                          15"
+    },
+    {
+      "page": 16,
+      "text": "Phase Encoding\n• After slice selection is applied, the other two\n  directions are encoded via phase and frequency of\n  MR signals.\n• Phase encoding gradient (Gphase) is turned on for a\n  period of pe.\n• Proton precession frequency y=Gphase y\n• Spatially dependent phase shift pe(Gy, pe)= ype= Gphase y pe\n\n\n\n\n                                                                       16"
+    },
+    {
+      "page": 17,
+      "text": "Frequency Encoding\n• After slice selection and phase encoding gradients\n  are applied along two directions, the remaining\n  direction is encoded by frequency.\n• Frequency encoding gradient (Gfreq) is turned on\n  while the receiver is gated on and data are\n  acquired .\n• Proton precession frequency x=Gfreq x, is determined by spatial\n  location along x direction.\n• To have the refocused (in-phase) signal at the center, a prephasing\n  gradient is applied before the frequency encoding.\n• Overall, phase and frequency of the signals are determined by the\n  position along phase and frequency encoding directions (e.g. y and\n  x), respectively.                                                     17"
+    },
+    {
+      "page": 18,
+      "text": "Phase and Frequency Encoding\n\n\n\n\n                               18"
+    },
+    {
+      "page": 19,
+      "text": "Mathematical Representation of\n       Frequency and Phase Encoding\n    • MRI signals without frequency and phase encodings\n\n\n\n    • Frequency encoding :\n\n\n\n    • Phase encoding :\n\n\n    • After demodulation :\n\n\n\n(Fourier space or K-space )                              19"
+    },
+    {
+      "page": 20,
+      "text": "K-space Formalism\n\n\n\n\n• Frequency encoding : Gx is fixed and t is changing to fill data along kx.\n• Phase encoding : Tp is fixed and Gy is changing to fill data along ky.\n•   Net effects of frequency and phase encoding are similar in k-space.\n•   Integral areas of the gradients determine the location of the data point on\n    the k-space.                                                              20"
+    },
+    {
+      "page": 21,
+      "text": "Image Formation\n\n• MR image is formed by applying 2D FFT (or inverse FFT) to\n  K-space data.\n\n\n\n\n                                                              21"
+    }
+  ]
+}

@@ -849,5 +849,761 @@
         "text": "Clinical Applications of Planar\n               Scintigraphy (2)\n• Whole body scanning using 99mTc\n  phosphonates (e.g. hydroxymethylene-\n  diphosphonate, HMDP, Osteoscan) for\n  detecting bone tumors and soft-tissue tumors\n  deforming and remodeling bone structure.\n\n• 23 hours after injection of the radiotracer.\n\n• Further localized scans are performed when\n  any suspected tumors are detected.\n\n• Signal voids in tumors (no delivery of tracers)   19"
       }
     ]
+  },
+  {
+    "id": "Week09_NuclearMedicine3_261027_093424",
+    "file": "Week09_NuclearMedicine3_261027_093424.pdf",
+    "pageCount": 27,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n            Week 9\n       Nuclear Medicine 3\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "Single Photon Emission Computed\n           Tomography\n             (SPECT)\n\n\n\n                                  2"
+      },
+      {
+        "page": 3,
+        "text": "Single Photon Emission Computed\n            Tomography (SPECT)\n• Tomographic imaging of planar scintigraphy\n• Myocardial or brain perfusion studies : coronary artery disease,\n     myocardial infarction, stroke, epilepsy, Alzheimer disease,…\n•     SPECT with multiple Anger camera detectors (heads)\n\n                                        Increase sensitivity\n                                        Improve SNR\n                                        Reduce scan time\n                                       (motion  , tracer washout )\n                                        Improve resolution\n\n\n    A Three-head SPECT System                                          3"
+      },
+      {
+        "page": 4,
+        "text": "Single Photon Emission Computed\n           Tomography (SPECT)\n•   The Anger camera is typically rotated 360 rather than 180\n    in a single head system.\n     Source-to-detector distance affects -ray scatter, tissue\n      attenuation, spatial resolution, etc.\n     Projections at 180 to one another are not identical.\n•   A multi-slice data set is formed from typically 500,000\n    counts with spatial resolution of ~7mm.\n•   Myocardial SPECT : typically 100,000 counts, spatial\n    resolution twice as coarse as that of the brain scan\n     Longer distance from source to detector                     4"
+      },
+      {
+        "page": 5,
+        "text": "Data Processing in SPECT\n               (1) Scatter Correction\n•    Accepted range of energies : 127153 keV\n     Compton scattered -rays up to 50 can be detected.\n•    Dual- or multiple-energy window and multi-channel analyzer\n•    Dual-energy window : Sprimary – Ssecondary* Wm/2Ws, where Wm and Ws\n     are primary and secondary window widths (typically 26 and 33 keV)\n•    Triple-energy window : Sprimary – Ssecondary, sum* Wm/2Ws, where Wm and\n     Ws are primary and secondary window widths (typically 26 and 3 keV)\n\n\n                    Dual                  Triple\n\n\n\n\n                                                                               5"
+      },
+      {
+        "page": 6,
+        "text": "Data Processing in SPECT\n           (2) Attenuation Correction\n•   -rays from deeper regions within the body are attenuated more.\n•   Chang’s multiplicative method : assume uniform attenuation\n    within the body . Acquire image without correction. Scale each\n    projection up with e+x. Works well for brain and abdomen.\n\n\n\n\n•   Transmission scan with a source of 153Gd emitting -rays at 102\n    keV. Dual-energy windows to acquire both 153Gd and 99mTc.\n    Reference transmission scan without patient. Attenuation\n    coefficients are calculated and the image is corrected.\n                                                                      6"
+      },
+      {
+        "page": 7,
+        "text": "Iterative Reconstruction for SPECT\n• The convolution backprojection (equivalently filtered\n  backprojection, FBP) is commonly used in SPECT.\n• Physical factors (Compton scattering, attenuation, etc) can be\n  modeled for better reflection of reality.\n• Iterative reconstruction algorithms\n   Initialize the model\n   Initial guess of the distribution of radioactivity using FBP\n   Generating a new sinogram based on the model\n   Calculating the error between the measured sinogram and\n     the estimation\n   Updating the model parameter(s) to reduce the error.\n   Repeat the above procedure until the error is minimized.\n                                                                   7"
+      },
+      {
+        "page": 8,
+        "text": "SPECT/CT\n•   Since 2005, increasing trend of SPECT/CT rather than SPECT alone.\n•   Patient table moving through CT and SPECT\n•   Typically two-head SPECT and multi-slice CT are combined.\n•   Advantages : (i) better attenuation correction for SPECT, (ii) fusion\n    of high-resolution anatomical (CT) and functional (SPECT) images.\n•   CT can be used for attenuation correction of SPECT (CT vs 153Gd\n    transmission scan)  High SNR, quick scan, no cross-talk, but\n    scans performed serially not simultaneously.\n\n\n\n\n                                                                            8"
+      },
+      {
+        "page": 9,
+        "text": "Clinical Applications of SPECT/CT\n          (1) Myocardial Perfusion\n•   Assessing myocardial perfusion to diagnose coronary artery\n    disease and damage to the heart muscle following an infarction\n    (heart attack).\n\n\n\n\n                            Common site of\n                            vessel occlusion\n\n\n\n\n                        Common site of\n                        myocardial infarction\n                                                                     9"
+      },
+      {
+        "page": 10,
+        "text": "Clinical Applications of SPECT/CT\n             (2) Brain SPECT scan\n•   99mTc-exametazime (trade name Ceretec) is used to measure\n\n    blood perfusion in the brain.\n     Passes through the blood brain barrier\n     accumulates over time to an amount proportional to regional\n      cerebral blood flow (rCBF)\n                   Normal             Alzheimer’s Disease\n\n\n\n\n                                                                    10"
+      },
+      {
+        "page": 11,
+        "text": "Positron Emission Tomography\n            (PET)\n\n\n\n\n                               11"
+      },
+      {
+        "page": 12,
+        "text": "Positron Emission Tomography (PET)\n• Measures the location of the line on which a positron is\n  annihilated, an event that produces two annihilation -ray\n  photons with energies of 511 keV moving 180 back to back.\n\n• PET has 1001000 times higher SNR and better spatial\n  resolution than SPECT\n\n   Collimation not required\n\n   Reduced attenuation of higher energy (511 keV vs 140 keV)\n     -ray in tissue\n\n   Use of a complete ring of detectors\n                                                               12"
+      },
+      {
+        "page": 13,
+        "text": "Radiotracers used for PET\n• The most common PET radionuclides are isotopes of\n  elements of natural organic molecules\n   PET provides information of physiologic and biochemical\n  processes (e.g. blood flow, oxygenation, glucose, metabolism, …)\n• Relatively short half-lives of the radionuclides :\n  Must be synthesized on-site using a cyclotron\n\n\n\n\n  \n                                                                 13"
+      },
+      {
+        "page": 14,
+        "text": "Elements of PET\n\n\n\n\n                                   Formation of lines of response\n\n• Similarities to SPECT : photo-multiplier tubes (PMT), pulse height\n   analyzer, …\n\n• Differences from SPECT : no collimator, thousands of small solid-\n   state detectors, annihilation coincidence circuitry.                14"
+      },
+      {
+        "page": 15,
+        "text": "Instrumentation of PET (1)\n\n\n\n\n• When a positron is emitted, it travels up to several millimeters.\n• It meets with a free electron.  annihilation  two 511 keV\n  (gamma ray) photons appear and move 180 back to back.\n• We can use a Anger camera to detect the signal and can reconstruct\n  an image like scintigraphy or SPECT, but we don’t do that.\n• Electronic circuits perform annihilation coincidence detection (ACD).\n  Only simultaneous gamma rays detected within a time window\n                                                                      15\n  (typically 2 to 20 ns) are declared as events."
+      },
+      {
+        "page": 16,
+        "text": "Instrumentation of PET (2)\n• An event declared by a pair of simultaneous gamma rays must have\n  occurred somewhere along the line joining the two detectors\n  (coincidence line).\n• A typical modern PET scanner has 3 rings of detectors.\n• Each ring has 48 detector blocks and each detector block has 8 x 8\n  subcrystals backed by four photomultiplier tubes (PMTs).\n• Center of mass calculation based on relative PMT signal heights\n  determines which subcrystal detected the event.\n• Pulse height analyzer to filter out the Compton scattering and\n  multiple detection of photons in the same way as scintigraphy.\n\n\n\n\n                                                                       16"
+      },
+      {
+        "page": 17,
+        "text": "Instrumentation of PET (3)\n   Annihilation Coincidence Detection\n• Time difference for two annihilation -ray photons to be\n  detected on the detectors  distance to the detectors\n• A delay time  after detection of an -ray.\n• Coincidence can be decided by summed signals from multiple\n  channels to be greater than a threshold intensity.\n• Coincidence resolving time = 2 = typically 612 ns\n\n\n\n\n                                                               17"
+      },
+      {
+        "page": 18,
+        "text": "Instrumentation of PET (3)\n   Annihilation Coincidence Detection\n• Example 3.4\n\nA head in the shape of an ellipse with major dimensions 28 and\n22cm is placed within a circular head PET scanner with diameter\n45cm. What is maximum time difference for an event between\ntwo detectors?\n\n(ans.) Maximum distance between two -rays from an event to\ntravel = 28 cm\n\nSpeed of -rays = 3 x 108 m/s = 3 x 1010 cm/s\n\n t = 28 cm / (3 x 1010 cm/s) = 0.93 ns < 1 ns                  18"
+      },
+      {
+        "page": 19,
+        "text": "Image Formation for PET (1)\n\n\n\n\n• PET measures line integrals of activity, which is the measured\n  number of event counts (N).\n\n\n• The number of coincidence event (Nc) at position s0 on L(l,)\n\n\n                              ( does not depend on s0!!)         19"
+      },
+      {
+        "page": 20,
+        "text": "Image Formation for PET (2)\n• Capturing all events along the line\n\n\n\n    K : constant determined by detector area and efficiency\n\n\n\n• The attenuation term can be corrected by a measurement in PET.\n• Assume correction of the attenuation term :\n\n The measured signals are Radon transform of the radioactivity.\n\n\n\n                                                              20"
+      },
+      {
+        "page": 21,
+        "text": "Attenuation Correction for PET\n• PET has a straightforward approach for handling attenuation.\n• Suppose (x,y) were known.\n• Attenuation corrected measurement\n\n\n\n\n• More accurate image of activity\n\n\n\n• Methods to measure integrals of attenuation coefficient, (x,y).\n   a transmission study using a small radioactive source (68Ge)\noutside the body to acquire projection data\n   combined PET-CT system: use CT                                   21"
+      },
+      {
+        "page": 22,
+        "text": "Corrections for Accidental Multiple\n      Coincidences and Scattering\n\n\n\n\n• Two separate disintegrations can occur very closely in time.\n  Additional second measurement with 60 ns delay provides random\n   accidental coincidences. Subtracted from the original images.\n  Estimates the number of multiple coincidences btw two detectors.\n• Scattered  ray(s) provide a wrong line of reconstruction (LOR).\n  Measure signal intensity outside the patient, fit them into Gaussian\n   shape to estimate scattering amount inside the patient.\n  Multiple energy windows similar to SPECT                               22"
+      },
+      {
+        "page": 23,
+        "text": "Iterative Reconstruction for PET\n• The convolution backprojection (equivalently filtered\n  backprojection, FBP) is commonly used in SPECT and PET.\n• Physical factors (Compton scattering, attenuation, etc) can be\n  modeled for better reflection of reality.\n• Iterative reconstruction algorithms\n   Initialize the model\n   Initial guess of the distribution of radioactivity using FBP\n   Generating a new sinogram based on the model\n   Calculating the error between the measured sinogram and\n     the estimation\n   Updating the model parameter(s) to reduce the error.\n   Repeat the above procedure until the error is minimized.\n                                                               23"
+      },
+      {
+        "page": 24,
+        "text": "Clinical Applications of PET/CT\n     (1) Whole body scan\n\n\n\n\n                                  24"
+      },
+      {
+        "page": 25,
+        "text": "Clinical Applications of PET/CT\n         (2) Brain scan\n\n\n\n\n                                  25"
+      },
+      {
+        "page": 26,
+        "text": "Image Quality in SPECT and PET\n         (1) Spatial Resolution\n• SPECT has worse resolution in deeper body region.\n• PET has uniform spatial resolution throughout the body.\n• h(r) represents point spread function (PSF) of SPECT or PET.\n• h(r) for SPECT : collimator PSF, detector width, windowing for\n  backprojection, etc.\n• h(r) for PET : positron range function, detector width,\n  annihilation angle distribution of mean 180 and FWHM 0.5,\n  windowing for backprojection, etc.\n\n\n                                                                 26"
+      },
+      {
+        "page": 27,
+        "text": "Image Quality in SPECT and PET\n        (2) Attenuation and Scatter\n• Coincidence counting in PET\n  - B : a true coincidence\n  - A and D : random or accidental coincidences\n  - C : scattered coincidence\n  - scatter is estimated in projection level and\n    subtracted prior to reconstruction\n• Attenuation : Perfect attenuation correction is theoretically\n    possible for PET but not for SPECT\n  - SPECT : 140 keV, 0.145 cm-1 (water),\n  - PET : 511 keV, 0.095 cm-1 (water)\n  - PET has higher attenuation than SPECT, because of longer travel\ndistance of two photons.\n  - SPECT : introducing average attenuation correction factor.    27"
+      }
+    ]
+  },
+  {
+    "id": "Week10_Ultrasound1_261103_092325",
+    "file": "Week10_Ultrasound1_261103_092325.pdf",
+    "pageCount": 19,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n             Week 11\n           Ultrasound 1\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "Introduction\n•   Advantages of ultrasound\n    - Least expensive\n    - most portable (including handheld unit smaller than\n      laptop computer)\n    - continuous imaging at a real-time frame rate\n    - almost no safety concern.\n    - Structural information\n    - Blood flow information measured in real time\n    - Blood velocity measurement within a given blood vessel\n                                                               2"
+      },
+      {
+        "page": 3,
+        "text": "Introduction\n•   Applications of ultrasound\n    - Obstetrics (산과)\n    - Gynecology (부인과)\n    - Fetal (태아) monitoring such as heart function\n    - Cadiovascular applications : detection of mitral valve\n      septal insufficiencies\n    - Liver cysts\n    - Aortic aneurysms\n    - Atherosclerosis in the carotids\n    - Guidance of path and position of needle in tissue biopsies\n                                                                   3"
+      },
+      {
+        "page": 4,
+        "text": "What is ultrasound? (1)\n•   A mechanical wave with frequency range 115 MHz\n•   Speed of sound in tissue : ~1540 m/s (vs 340m/s in air)\n•   Wavelengths of ultrasound in tissue : ~0.11.5 mm\n•   Transducers produce ultrasound for transmission to tissue\n    and also receive ultrasound reflected from the boundaries\n    between tissues.\n•   Calculation of distance to the boundary by measuring time\n    difference between transmission and reception of ultrasound\n•   Sequential repetition of above procedure by multiple\n    transducers to form entire images in fractions of a second\n    (real-time imaging)\n                                                                 4"
+      },
+      {
+        "page": 5,
+        "text": "What is ultrasound? (2)\n\n\n\n\n                          5"
+      },
+      {
+        "page": 6,
+        "text": "Recent Technical Advances\n•   Transducers cover large frequency bandwidths enabling\n    efficient harmonic imaging\n\n•   2D transducers for 3D ultrasound imaging in real-time\n\n•   Incorporation of digital electronics into receiver beam-\n    forming and new data acquisition strategies improved image\n    qualities significantly.\n\n•   New ultrasound contrast agents based on microbubbles\n    increase the signal intensity from blood by orders of\n    magnitude.\n                                                                 6"
+      },
+      {
+        "page": 7,
+        "text": "Wave Propagation\n\n\n\n\n•   The direction of particle vibration and wave propagation are\n    the same, i.e., ultrasound is considered pure longitudinal wave.\n•   Particle displacement W (115MHz) : order of 10 nm\n•   c : speed of ultrasound,  : tissue density,\n     : compressibility                                           7"
+      },
+      {
+        "page": 8,
+        "text": "Characteristic Acoustic Impedance (1)\n•   Particle velocity along the direction of energy propagation\n\n\n\n•   Pressure (p) :\n\n•   Positive and negative pressures correspond to compressional\n    and rarefactional forces.\n\n•   Characteristic acoustic impedance (Z)\n\n\n\n\n                                                                  8"
+      },
+      {
+        "page": 9,
+        "text": "Acoustic Properties of Biological\n            Tissues\n\n\n\n\n                                    9"
+      },
+      {
+        "page": 10,
+        "text": "Characteristic Acoustic Impedance (2)\n             Example 4.1\n\n\n\n\n                                    10"
+      },
+      {
+        "page": 11,
+        "text": "Reflection, Transmission and\n    Refraction at tissue boundaries (1)\n\n\n\n\n• Reflection and transmission pressure coefficients : Tp = Rp + 1\n• Reflection and transmission intensity coefficients : TI = 1RI\n                                                                    11"
+      },
+      {
+        "page": 12,
+        "text": "Reflection, Transmission and\n    Refraction at tissue boundaries (2)\n• When 90 incidence (I=0), the reflected signals are strongest.\n\n\n\n\n• If either Z1 or Z2 is zero, TI=0  backscattered signal detection\n  by transducer is maximized, but no signal from deeper region.\n  (e.g., air pocket in GI tract)\n• If Z1 = Z2 , no backscattering  tissue boundary undetectable 12"
+      },
+      {
+        "page": 13,
+        "text": "Scattering by Small Structures\n• When ultrasound strikes structures with size  its wavelength,\n  the wave is scattered in all directions (Rayleigh scattering).\n                                             a. Rayleigh scattering\n                                             b. Constructive scattering\n                                                (small structures close\n                                                together)\n                                             c. Mixture of constructive\n                                                and destructive\n                                                scattering known as\n                                                speckle (small\n                                                structures far from one\n                                                another)\n                                             d. Exemplary image of\n                                                speckle (high & low\n                                                signals)            13"
+      },
+      {
+        "page": 14,
+        "text": "Absorption and Attenuation of\n        Ultrasound Energy in Tissue\n• Ultrasound energy is attenuated by a number of mechanisms\n  including reflection, scatter, and absorption.\n   Higher signals at boundaries close to surface, weaker signals\n  at boundaries deep in the body\n• Absorption : Ultrasound energy is absorbed by tissue,\n  converted into heat.\n• Two mechanisms of absorption : relaxation absorption\n  (dominant), classical absorption (friction by displacement, less\n  important).\n                                                                 14"
+      },
+      {
+        "page": 15,
+        "text": "Relaxation Absorption (1)\n• Elastic properties of tissue determine relaxation time () for the\n  tissue to return back to original position after displacement.\n• The particles returning back to original position from the first\n  pressure can either coincide with or oppose to the pressure\n  followed by the next pressure, depending on the relaxation time.\n• The case of opposing to the following pressure leads to higher\n  energy loss than the case of coincidence.\n• Relaxation absorption of ultrasound refers to this energy loss\n  depending on tissue elastic properties and thus relaxation time.\n                                                                     15"
+      },
+      {
+        "page": 16,
+        "text": "Relaxation Absorption (2)\n• Relaxation absorption coefficient (r)\n                 2𝐵 𝑓/𝑓        (f : ultrasound frequency, fr :\n            𝛽\n                 1  𝑓/𝑓\n                               relaxation frequency (= 1/) )\n• Higher r represents more energy absorbed in the body.\n• Tissue has broad range of  and fr.      𝛽,     ∝\n                                                         𝑓/𝑓 ,\n                                                       1  𝑓/𝑓 ,\n• r in tissue is sum of them. i.e.,\n\n\n\n\n                                                                  16"
+      },
+      {
+        "page": 17,
+        "text": "Attenuation Coefficients (1)\n• Exponential decrease in both pressure and intensity of\n  ultrasound beam as a function of propagation distance, z (e.g.\n  scattering, absorption)\n• I(z) = I(z=0)ez ,  : intensity attenuation coefficient (cm-1)\n• p(z) = p(z=0)ez ,  : pressure attenuation coefficient (cm-1)\n•  equals to 2 and is often represented in dB per cm.\n• (dB/cm) = 4.343 (cm-1)\n• 3dB reduction corresponds to reduction in intensity by a factor\n  of 2.\n• Freq. dependence of  for soft tissue = 1 dBcm-1MHz-1             17"
+      },
+      {
+        "page": 18,
+        "text": "Attenuation Coefficients (2)\n       Example 4.3\n\n\n\n\n                               18"
+      },
+      {
+        "page": 19,
+        "text": "Overall Ultrasound Instrumentation\n                    • Short periodic voltage\n                      pulses by pulse\n                      generator and then\n                      amplified\n                    • Transducer converts\n                      voltage signals into\n                      mechanical pressure\n                      wave.\n                    • Backscattered pressure\n                      waves are detected in\n                      transducer, converted\n                      into voltage signals,\n                      amplified, ADC\n                      converted.\n                    • Tx/Rx isolation by switch\n                                             19"
+      }
+    ]
+  },
+  {
+    "id": "Week11_Ultrasound2_261110_091842",
+    "file": "Week11_Ultrasound2_261110_091842.pdf",
+    "pageCount": 20,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n             Week 11\n           Ultrasound 2\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "Overall Ultrasound Instrumentation\n                    • Short periodic voltage\n                      pulses by pulse\n                      generator and then\n                      amplified\n                    • Transducer converts\n                      voltage signals into\n                      mechanical pressure\n                      wave.\n                    • Backscattered pressure\n                      waves are detected in\n                      transducer, converted\n                      into voltage signals,\n                      amplified, ADC\n                      converted.\n                    • Tx/Rx isolation by switch2"
+      },
+      {
+        "page": 3,
+        "text": "Single Element Ultrasound\n                Transducers (1)\n• Piezoelectricity : electricity resulting from pressure. Reversible\n  ( pressure resulting from electricity)\n• Piezoelectricity in Ultrasound : convert an oscillating voltage to\n  changes in physical dimension, and vice versa.\n• Lead zirconate titanate (PZT) : piezoelectric material used in\n  Ultrasound\n\n\n\n\n                                                                       3"
+      },
+      {
+        "page": 4,
+        "text": "Single Element Ultrasound\n                   Transducers (2)\n• The PZT element has natural resonant frequency (f0) with its thickness (t)\n  being ½ of ultrasound wavelength in crystal\n\n\n\n• ccrystal in PZT crystal  4000 m/s.\n• Thickness of crystal operating at 3MHz  0.67 mm\n• ZPZT = ~30 x 105 g cm-2 s-1, Zskin=~1.7 x 105 g cm-2 s-1\n• Huge ultrasound reflection from skin without a matching layer of an\n  intermediate impedance.\n• Thickness of matching layer = ¼ of ultrasound wavelength (for maximum\n  transmission in both directions)\n  (180 phase changes from high acoustic impedance to low acoustic\nimpedance.)                                                                    4"
+      },
+      {
+        "page": 5,
+        "text": "Single Element Ultrasound\n               Transducers (3)\n• Damping layer : a backing material and epoxy\n\n\n\n\n                                                 5"
+      },
+      {
+        "page": 6,
+        "text": "Beam Geometry (1)\n• Near-field, or Fresnel, zone : region close to transducer face,\n  many areas having zero intensity, not good for imaging. Lateral\n  beamwidth close to transducer diameter.\n• Far-field, or Fraunhofer, zone : region away from transducer,\n  intensity decays exponentially. Diverging lateral beamwidth.\n• Near-field boundary (NFB): boundary between the two zones\n\n\n\n      Near     Far\n              field                          • zNFB : distance btw\n      field\n      zone    zone                             transducer and NFB\n                                             • r : transducer radius\n                                             •  : wavelength\n      Near- field\n      boundary                               • Freq.     6"
+      },
+      {
+        "page": 7,
+        "text": "Beam Geometry (2)\n\n\n\n\n      1+2*5tan(3.6)  1.63 cm (???)\n\n                                       7"
+      },
+      {
+        "page": 8,
+        "text": "Lateral and Axial Resolution\n• In lateral direction, the beam shape is approximately\n  Gaussian.\n• Lateral resolution :     FWHM = 2.36 \n        ( : standard deviation of Gaussian function)\n\n• Axial resolution : resolution along the depth direction.\n• Axial resolution = pdc / 2 (pd : pulse duration)\n• With fixed cycles per pulse duration, higher frequency\n  provides better axial resolution.\n• Tradeoff between spatial resolution (axial and lateral)\n  and penetration depth for ultrasound frequency.\n                                                             8"
+      },
+      {
+        "page": 9,
+        "text": "Axial Resolution\n\n\n\n\n                   9"
+      },
+      {
+        "page": 10,
+        "text": "Transducer Focusing\n• Lateral resolution of a single transducer element is bad.\n• Transducer focusing to make tighter ultrasound beam.\n• Either placing a concave lens or manufacturing\n  piezoelectric element itself with curved surface\n• f-number (f#) : representing shape of curvature\n\n• Aperture dimension : size of the element\n• Focal distance (F) : distance btw transducer and the\n  focal point where ultrasound beam is focused\n  (narrowed).  radius of curvature of lens or element.\n• Lateral resolution : F / D (D : transducer diameter)\n                                                              10"
+      },
+      {
+        "page": 11,
+        "text": "Transducer Focusing (2)\n• Tradeoff between depth-of-focus and lateral resolution\n\n\n\n\n                                                           11"
+      },
+      {
+        "page": 12,
+        "text": "Transducer Arrays\n• Large arrays comprising many small piezoelectric\n  elements\n• 2D images to be acquired by electronically steering the\n  ultrasound beam at a fixed position by the operator.\n• Dynamically changing the focus during pulse\n  transmission and signal reception (high resolution\n  throughout the image)\n• Two basic types of array transducer, linear and phased.\n                                                            12"
+      },
+      {
+        "page": 13,
+        "text": "Linear Arrays (1)\n• Elements are unfocused, and mechanically and electronically\n  isolated from one another\n• Good for imaging with a large field of view.\n• Mainstay of musculoskeletal applications\n• Size of pitch (distance btw centres) is from /2 to 3/2.\n• Typically 1 cm in width and 10-15 cm in length.\n\n\n\n\n                                                                13"
+      },
+      {
+        "page": 14,
+        "text": "Linear Arrays (2)\n• Delayed sequential excitation of a small subgroup of elements (typically 8 to\n  16) generates a focused beam from interference of the diverging wavelets.\n• The time delay determines depth of focus and can be changed during scanning.\n• The same delay is applied during the receiving phase for focusing effects on\n  return, generating one single scan line in real-time 2D image.\n• Another group of elements for next line by shifting position of one element.\n\n\n\n\n                                                                           14"
+      },
+      {
+        "page": 15,
+        "text": "Phase Arrays (1)\n• Much smaller than linear arrays, typically 1-3 cm in length and 1 cm in width,\n  fewer elements, each element being less than 1 mm in width.\n• Useful when there is a small ‘acoustic window’ without facing bone or air.\n  (e.g. cardiac imaging between the ribs, transoesophageal echocardiography\n  (식도 초음파심장검진법))\n\n\n\n\n                                                                             15"
+      },
+      {
+        "page": 16,
+        "text": "Phase Arrays (2) Beam Forming\n• For each line in image, every element in the array is excited by voltage pulses\n  applied at slightly different times.\n• Beam forming : sum of all individual waves from each element makes an\n  effective wavefront.\n\n\n\n\n                                                                              16"
+      },
+      {
+        "page": 17,
+        "text": "Phase Arrays (3) Beam Steering\n• Changing time delays allows beam steering.\n\n\n\n\n• Changing number of elements excited allows dynamic focusing along depth\n  direction\n\n\n\n\n                                                                      17"
+      },
+      {
+        "page": 18,
+        "text": "Phase Arrays (4) Receiver Beam\n                 Forming\n• Receiver beam forming : While signal reception, the effective focal\n  length and aperture of the transducer can be change dynamically.\n• Reverse of dynamic focusing performed during signal transmission\n• Incremental delays for voltages recorded by each element of the\n  transducer  backscattered signals effectively being “in focus”.\n\n\n\n\n                                                                        18"
+      },
+      {
+        "page": 19,
+        "text": "Time Gain Compensation\n• Signals from fat/tissue boundaries close to transducers are stronger\n  than signals from deeper regions within body.\n• Total range of signal amplitudes can be as high as 100 dB.\n• Time gain compensation : the amplification factor is increased as a\n  function of time after transmission of the ultrasound pulse.\n• Compressing the dynamic range of backscattered echoes.\n\n\n\n\n                                                                         19"
+      },
+      {
+        "page": 20,
+        "text": "Multi-dimensional Arrays\n• 1D phased arrays can focus and steer the ultrasound only in lateral direction,\n  with focusing in elevation dimension using a lens or curved elements.\n• Adding 3-10 rows along the elevation dimension : 1.5-dimensional array, still\n  requires movement along the elevation dimension\n• Number of rows and number of elements are almost the same : 2-\n  dimensional array, no need to move the transducer. Full 3D data acquisition.\n  Commercially available these days.\n\n\n\n\n                 1.5D                                   2D\n\n\n\n\n                                                                             20"
+      }
+    ]
+  },
+  {
+    "id": "Week11_Ultrasound3_261109_194552",
+    "file": "Week11_Ultrasound3_261109_194552.pdf",
+    "pageCount": 9,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n             Week 11\n           Ultrasound 3\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "Ultrasound Imaging Modes\n• Three basic modes of diagnostic anatomical\n imaging with ultrasound : A-mode, M-mode, and\n B-mode\n• Compound imaging\n• 3-dimensional imaging\n• Blood flow imaging\n\n\n                                                 2"
+      },
+      {
+        "page": 3,
+        "text": "A-mode Scanning: Opthalmic\n              Pachymetry\n• An amplitude (A) mode scan acquires one-dimensional\n  “line-image” which plots amplitude of backscattered echo\n  vs time.\n• Opthalmic Corneal Pachymetry : a noninvasive technique\n  measuring corneal (각막) thickness. Glaucoma (녹내장), ...\n\n\n\n\n                      Corneal thickness\n                                                             3"
+      },
+      {
+        "page": 4,
+        "text": "M-mode Echocardiography\n• Motion (M) mode scanning acquires a continuous series of\n  A-mode lines and displays them as a function of time.\n• Cardiac or foetal cardiac imaging\n\n\n\n\n                                                             4"
+      },
+      {
+        "page": 5,
+        "text": "2D B-mode Scanning\n• Brightness (B) mode scanning produces a 2D image .\n• Most commonly used in clinical diagnosis\n• Each line in the image is an A-mode line.\n• Electronic steering of the beam for linear and phased arrays.\n• 3D B-mode imaging with 1.5-D or 2-D phased arrays.\n\n\n\n\n                                                                  5"
+      },
+      {
+        "page": 6,
+        "text": "2D B-mode Scanning (2)\n\n\n\n\n• 1540 m/s  10 cm x 2 (back & forth)  130 s\n• 64 Hz  15.6 ms per image  120 lines\n\n\n                                                 6"
+      },
+      {
+        "page": 7,
+        "text": "Compound Scanning\n• Compound scanning acquires an ultrasound image from\n  multiple angles and then combines the images together.\n• Multiple angles using a phased array with different beam\n  forming schemes.\n• Reduces the degree of speckle in the image.\n• Boundaries parallel to the beam can be also detected well.\n• Artifacts (e.g. acoustic enhancement and shadowing) : \n• Increased scan time, much lower frame rate\n\n\nConventional                                     Compound scan\nB-mode scan                                      with 9 angles\n\n                                                               7"
+      },
+      {
+        "page": 8,
+        "text": "Doppler Ultrasound for Blood Flow\n          Measurements (1)\n• Doppler effects : Objects moving toward and away from the\n  detector has respectively higher and lower frequency than\n  the transmitted ultrasound frequency.\n• Blood flow measurement with Doppler ultrasound\n   Doppler effects from red blood cells (RBC) in B-mode\n     imaging can be used for measurement of blood velocity.\n   B-mode images can be also used for measurement of\n     blood diameter.\n   Blood flow = blood velocity * blood cross-sectional area =\n     blood volume / unit time.\n                                                                 8"
+      },
+      {
+        "page": 9,
+        "text": "Doppler Ultrasound for Blood Flow\n        Measurements (2)\n                                • feff : Effective ultrasound\n                                  frequency of incident\n                                  ultrasound beam\n\n\n\n\n• When fi=5MHz, =45, and v=50cm/s,  fD= 2.3 kHz              9"
+      }
+    ]
+  },
+  {
+    "id": "Week12_MRI1_261124_090636",
+    "file": "Week12_MRI1_261124_090636.pdf",
+    "pageCount": 19,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n          Week 12\nMagnetic Resonance Imaging 1\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "Advantages of MRI\n• No ionizing radiation (noninvasive)\n• Imaging in any 2D or 3D planes\n• Excellent soft tissue contrast\n• Relatively high spatial resolution (~ 1mm or less)\n• No limitation in depth.\n• Anatomical, physiological, metabolic, and\n  functional imaging within one single modality\n• Virtually all parts of the body can be diagnosed.\n                                                       2"
+      },
+      {
+        "page": 3,
+        "text": "Disadvantages of MRI\n• Image acquisition is slower than CT or ultrasound.\n(typically it takes ~30 min for acquisition of several\ndifferent types of scan)\n• Some patients cannot be scanned with MRI\n  because of strong magnetic field (e.g., pacemaker,\n  metallic implant)\n• MRI is much more expensive than CT or\n  ultrasound.\n                                                         3"
+      },
+      {
+        "page": 4,
+        "text": "Three Major Hardware Components of\n                MRI\n• Magnet (typically superconducting)\n• A radiofrequency transmitter and receiver\n• A set of 3 gradient coils (X, Y, Z)\n\n\n\n\n                                              4"
+      },
+      {
+        "page": 5,
+        "text": "Overview of MRI\n• Typical clinical MRI has a field strength of 3T, 60,000\n  times greater than the earth’s magnetic field.\n• The magnetic field causes protons to precess at a\n  frequency proportional to the strength of the\n  magnetic field, i.e., the resonant frequency.\n• A radiofrequency (RF) coil transmits and receives\n  signals at the resonant frequency .\n• Gradient coils modulate the resonant frequency\n  dependent on spatial location along X, Y, and Z.          5"
+      },
+      {
+        "page": 6,
+        "text": "Effects of Magnetic Fields on Protons\n                in the Body (1)\n• MRI signals are from protons (hydrogen nuclei in most cases) in water and\n    lipid.\n• Proton is a spinning charged particle : magnetic moment ()\n• A nucleus with either an odd atomic number or an odd mass number has\n    an angular momentum P, called “spin”.\n• Relationship between magnetic moment and spin angular momentum (P)\n                             : gyromagnetic ratio (267.54 MHz/T)\n•   Random orientation of the magnetic\n    moments without B0\n•   The magnetic moments are aligned at\n    two angles of =54.7 (called magic\n    angle) in the existence of an external\n    magnetic field B0 (quantum mechanics)                                 6"
+      },
+      {
+        "page": 7,
+        "text": "Effects of Magnetic Fields on Protons\n             in the Body (2)\n• The energy difference (E) = hB0/2\n• h : Plank’s constant (6.63 x 10-34 Js)\n• Ratio of numbers of protons in each of the two states from\n  Boltzmann Equation :\n\n\n• k : Boltzmann’s constant (1.38x10-23 J/K)\n• T : temperature in Kelvin\n• MRI detects the small difference between Nanti-parallel and\n  Nparallel, which is called spin excess, not the total # of protons\n  (Ntotal).\n                                                                       7"
+      },
+      {
+        "page": 8,
+        "text": "Effects of Magnetic Fields on Protons\n            in the Body (3)\n\n\n\n\n                                        8"
+      },
+      {
+        "page": 9,
+        "text": "Effects of Magnetic Fields on Protons\n            in the Body (4)\n\n\n\n\n                         10-23\n\n\n\n\n                                        9"
+      },
+      {
+        "page": 10,
+        "text": "Classical Precession (1)\n• B0 field aligns the proton magnetic moment with itself,\n  creating a torque C as follows.\n\n\n\n\n• iN : a unit vector normal to both  and B0.\n• The torque causes the proton to precess around B0.\n\n                                                            10"
+      },
+      {
+        "page": 11,
+        "text": "Classical Precession (2)\n• The angular precession frequency can be calculated by combining\n  the quantum mechanical analysis and classical analysis.\n• Torque (C) is defined as the time rate of change in angular\n  momentum\n•  : precession angle.\n• Approximation\n\n\n\n\n• Placing a proton in a magnetic field causes it to precess around B0\n  at a frequency proportional to B0 (B0), called Larmor frequency.     11"
+      },
+      {
+        "page": 12,
+        "text": "Classical Precession (3)\n\n\n\n\n                           12"
+      },
+      {
+        "page": 13,
+        "text": "Classical Precession (4)\n      • There are many proton spins parallel or anti-parallel to B0 with\n         slightly more spins parallel to B0  Net Magnetization\n      • Net magnetization (sum of all magnetizations): a simple vector\n          along the direction of B0 (Z) determined by the slightly higher\n          number of spins parallel to B0 (majority of parallel and anti-\n          parallel spins are cancelled out)\n      • Net magnetization (M0)\n\n\n\n\n                                                                                      13\n\n(Spin angular momentum along z-axis        ℏ   ·   , ∴ magnetic moment along z−axis\n(https://en.wikipedia.org/wiki/Spin-1/2)"
+      },
+      {
+        "page": 14,
+        "text": "Effects of a RF pulse on Magnetization\n• Magnetic Resonance : Application of electromagnetic (EM)\n  field, usually referred to as radiofrequency field, to change\n  states of some spins parallel to B0 to those anti-parallel to B0.\n• The energy of EM pulse corresponds to E=hf\n\n\n\n\n• The frequency of the RF pulse for magnetic resonance is\n  identical to the precession frequency.\n\n                                                                      14"
+      },
+      {
+        "page": 15,
+        "text": "Creation of Transverse Magnetization (1)\n     Spin excess           Excitation                   90° RF                  Relaxation\n                                        RF                        Antenna\n            RF                z                           z       (RF coils)\n       z                                                                            z\n\n\n\n\n                                                                 FID\n\n                                        y'                         y'\n                   y'     x'                       x'                                        y'\nx'                                                                             x'\n\n\n\n •     Longitudinal magnetization : decreases overall. Some protons pick up energy,\n       go from low energy (parallel) to high energy (antiparallel)\n •     Transverse magnetization : protons precess in phase (appears)\n •     Free induction decay (FID) signals detectable (transverse magnetization).\n •     Only transverse magnetization can be detected and used for imaging. Why?\n        Most non-excited spins are along the longitudinal direction.\n •     The transverse magnetization is rotating at 0.  rotating frame (x’-y’-z) 15"
+      },
+      {
+        "page": 16,
+        "text": "Creation of Transverse Magnetization (2)\n• Magnetic component of the RF pulse, termed the B1 field,\n  produces a torque which causes the net magnetization to\n  rotate toward the xy-plane (MZ , Mxy ).\n\n\n\n\n• Tip angle or flip angle () is the rotation angle of the net\n  magnetization, proportional to strength of the RF field (B1) and\n  the duration (B1)\n\n• A tip angle of 90 provides the maximum transverse signal.\n• A tip angle of 180 : no transverse signal (+z  -z)               16"
+      },
+      {
+        "page": 17,
+        "text": "Creation of Transverse Magnetization (3)\n\n\n\n\n                                       17"
+      },
+      {
+        "page": 18,
+        "text": "Faraday Induction: the Basis of MR Signal\n             Detection (1)\n• An RF coil (typically a pair of RF coils with 90 to each other) for\n  detection.\n• Faraday’s law of induction :\n  (V : voltage in detector,  : magnetic flux)\n\n\n• After 90 RF pulse,\n\n\n\n\n                                                                         18"
+      },
+      {
+        "page": 19,
+        "text": "Rotating Reference Frame\n• It is convenient to express and visualize the evolution of the\n  magnetic vector in a frame of reference, called rotating frame, that\n  is rotating at the Larmor frequency (0):\n\n\n\n\n• The precessing magnetization can be represented in a simpler form\n  (look like a stationary magnetization ).\n\n\n\n\n                                                                     19"
+      }
+    ]
+  },
+  {
+    "id": "Week13_ISMRM2024_BasicMRIWalkthrough_SungHongPark_261124_095002",
+    "file": "Week13_ISMRM2024_BasicMRIWalkthrough_SungHongPark_261124_095002.pdf",
+    "pageCount": 28,
+    "pages": [
+      {
+        "page": 1,
+        "text": "ISMRM Weekend Course, Pulse Sequence Design\n              Sunday, 05 May 2024\n\n\n\n Basic MR Acquisition Walkthrough\n                 Sung-Hong Park\n        Dept. of Bio and Brain Engineering\nKorea Advanced Institute of Science and Technology\n                      (KAIST)"
+      },
+      {
+        "page": 2,
+        "text": "In this talk, we will discuss how MR images are formed.\n\n• How to sequence gradient pulses to get an image\n• Slice selection\n• K-space\n• Frequency encoding\n• Phase encoding\n                                                          2"
+      },
+      {
+        "page": 3,
+        "text": "How to sequence gradient pulses to get an image\n\n\n\n\n                                                  3"
+      },
+      {
+        "page": 4,
+        "text": "Free Induction Decay (FID)\n     Spin Excess               Excitation               90° RF                      Relaxation\n\n        z' RF                     z' RF                 z'                             z'\n                                                                 Antenna\n                                                                 (RF Coils)\n\n\n\n                                                             FID\n                   y'                       y'                     y'                             y'\n\nx'                        x'                       x'                          x'\n\n\n\nThe RF pulse causes magnetic resonance.                           Signal\n                                                                 Amplitude\nWhen the RF pulse stops, the net magnetization (𝑴𝑴)\nrecovers back to the initial state (relaxation).                              Envelope\n\nMR signal called free induction decay (FID) is\n                                                                                                 Time\ndetectable during the relaxation.                                               FID\n\n                                                                                                        4"
+      },
+      {
+        "page": 5,
+        "text": "Sequencing of RF pulse, data sampling (ADC), and gradients\n                                                                 MR Image\n  RF\n\n\n\n                                            FID\n\n\n                                 Sampling\n ADC\n (analog-to-digital converter)\n                                                  RF pulse (TX) and data sampling (ADC) (RX)\n  𝐺𝐺𝑧𝑧                                            are needed to get an MR signal.\n                                                  The FID signal cannot be directly\n                                                  converted to an MR image (there is no\n  𝐺𝐺𝑥𝑥\n                                 ?                time for spatial encoding).\n  𝐺𝐺𝑦𝑦                                            How to sequence gradient pulses relative\n                                                  to RF pulse (TX) and ADC (RX) to form an\n                                                  MR image?                                    5"
+      },
+      {
+        "page": 6,
+        "text": "Gradient Pulses and Precession Frequencies\n                                          Gradient pulses spatially modulate the magnetic\n𝐺𝐺𝑧𝑧                          ?           field strength that is proportional to the\n                                          precession frequency.\n𝐺𝐺𝑥𝑥                          ?           To get an tomographic MR image, gradient\n                                          pulses along X, Y, and Z should be combined with\n𝐺𝐺𝑦𝑦                          ?           RF pulse (TX) and ADC (RX) in a special way.\n\n       Slice selection                      K-space                          MR Image\n                               (phase Y\n                              encoding)\n\n\n\n\n                         𝑍𝑍\n                                                        X (Freq. encoding)                   6"
+      },
+      {
+        "page": 7,
+        "text": "Slice Selection\n\n\n\n\n                  7"
+      },
+      {
+        "page": 8,
+        "text": "Slice Selection\nSlice selection determines the position of a slice to be excited by an RF pulse.\nSlice selection gradient linearly changes the precession frequency of the magnetic momentums along\nthe direction of the gradient pulsing.\nRemember, Larmor frequency (𝜔𝜔) depends on local magnetic field (𝜔𝜔 = 𝛾𝛾 𝐵𝐵).\n                       𝜔𝜔    ∆𝑧𝑧, slice thickness\n             Freq.\n\n\n                 𝜔𝜔2                                   RF                  Time\n\n                 𝜔𝜔0\n                                              𝑧𝑧\n                                          Space        𝐺𝐺𝑧𝑧\n                  𝜔𝜔1    ∆𝜔𝜔\n        Transmission RF excitation\n           frequency bandwidth         𝐺𝐺𝑧𝑧\n\nWithout the slice selection gradient, the RF pulse will excite all the body region (𝜔𝜔0 ).\nIn case of axial imaging, gradient along Z-axis (𝐺𝐺𝑧𝑧 ) is used as slice selection.\nSince the ideal excitation profile in frequency domain is a rect function, RF pulse shape in time domain is\ntypically designed in a sinc-like pulse shape.                                                              8"
+      },
+      {
+        "page": 9,
+        "text": "Slice selection (cont.)\n        Strong gradient                    Weak gradient   An RF pulse induces slice-selective excitation in the\n                                                           specific position and thickness determined by its\nRF                                 RF                      transmission frequency (𝜔𝜔1 ) and a bandwidth (∆𝜔𝜔).\n                                                           • Transmission frequency: slice position\n𝐺𝐺𝑧𝑧1                              𝐺𝐺𝑧𝑧𝑧                   • Bandwidth: slice thickness (thk)\n                                                           The slice selection gradient strength also affects the\n                    𝜔𝜔\n                           Thin slice   Thick slice        slice thickness (thk).\n                                                           • 𝜔𝜔 = 𝛾𝛾 𝐵𝐵 = 𝛾𝛾Gzz\n                                                           • thk = ∆ω/𝛾𝛾Gz\n            𝐺𝐺𝑧𝑧𝑧\n        𝐺𝐺𝑧𝑧𝑧                                              The RF pulse shape and duration (and thus the RF\n                                                      𝑧𝑧   bandwidth, ∆ω) are generally predetermined as a\n                                                           matter of convenience.\n          ∆𝜔𝜔        𝜔𝜔1\nRF excitation                                              Then, the slice thickness and position (from an\n                           Strong gradient Weak gradient\n  bandwidth                                                operator) determines gradient strength and\n                                                                                                                    9\n                                                           transmission frequency."
+      },
+      {
+        "page": 10,
+        "text": "Slice selection (cont.)\nSlice selection gradient enables us to selectively excite a slice of interest, but also cause a\nproblem of nonuniform precession frequencies within the excited slice.\n                                                                 τ\n                      𝜔𝜔       ∆𝑧𝑧, slice thickness\n\n                                                      RF\n                                                                              Slice refocusing gradient\n\n                                                      𝐺𝐺𝑧𝑧\n                                                𝑧𝑧                                           z'\n\n\n                   𝜔𝜔0     ∆𝜔𝜔                                                                    in phase\n          Transmission RF excitation                                                                  y'\n             frequency bandwidth         𝐺𝐺𝑧𝑧\n                                                                                      x'\n\n\nThe phase induced by the nonuniform precession frequencies is proportional to γGZzτ/2, where τ\nis the RF pulse duration.\nThe same phase with opposite polarity can be induced by applying a negative gradient with half\nthe area of the slice gradient, which is typically called slice refocusing gradient, compensating for\nthe phase induced by the slice-selection gradient.                                                           10"
+      },
+      {
+        "page": 11,
+        "text": "K-space\n\n\n\n\n          11"
+      },
+      {
+        "page": 12,
+        "text": "K-space\n\nRF\n                FID\n                                            Now we have selected slice position and\n       Slice selection gradient             thickness to be excited.\n𝐺𝐺𝑧𝑧            Slice refocusing gradient\n                                            Only the magnetization in the slice is tipped by\n                                            the RF pulse and has the transverse\n                  sampling\nADC\n                                            magnetization component.\n\n                                            Generally free induction decay (FID) is not\n                                            directly used for imaging. Why?\n                                             FID at this point does not have spatial\n                                            information.\n                                             Need time for spatial encoding by using\n                        𝑧𝑧                  gradient coils.\n                                            (Exceptions : spiral imaging, radial imaging, etc)\n                                                                                           12"
+      },
+      {
+        "page": 13,
+        "text": "K-space (cont.)\nMR signals after slice selection have spatially uniform precession frequency\n(i.e., f0 : Larmor frequency) and thus can be described as follows.\n                                        ∞\n                           𝑆𝑆 𝑡𝑡 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗2𝜋𝜋𝑓𝑓0 𝑡𝑡 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑\n                                       −∞\nh(x,y) represents the final image to be generated. Then, it’s Fourier\ntransform 𝐻𝐻 𝑢𝑢, 𝑣𝑣 can be described as follows.\n                                                    ∞\n            𝐹𝐹𝐹𝐹2𝐷𝐷 {ℎ(𝑥𝑥, 𝑦𝑦)} = 𝐻𝐻 𝑢𝑢, 𝑣𝑣 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑢𝑢𝑢𝑢 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑣𝑣𝑣𝑣 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑\n                                                   −∞\n\nIf we can acquire 𝐻𝐻 𝑢𝑢, 𝑣𝑣 from MRI, then we can generate the image ℎ(𝑥𝑥, 𝑦𝑦)\nby applying for inverse Fourier transform to the acquired data 𝐻𝐻 𝑢𝑢, 𝑣𝑣 .\nWe need to convert above 𝑆𝑆 𝑡𝑡 into 𝐻𝐻 𝑢𝑢, 𝑣𝑣 , i.e., convert 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑓𝑓0 𝑡𝑡 to\n𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑢𝑢𝑢𝑢 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑣𝑣𝑣𝑣 by gradient pulsing along the other two directions (X, Y).\n                                                                                                   13"
+      },
+      {
+        "page": 14,
+        "text": "K-space (cont.)\n                Image, h(x,y)                          K-space, H(u,v)\n\n\n                                        2D FT\n\n\n\n\n                                       ∞\n𝐹𝐹𝐹𝐹2𝐷𝐷{ℎ(𝑥𝑥, 𝑦𝑦)} = 𝐻𝐻 𝑢𝑢, 𝑣𝑣 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑢𝑢𝑢𝑢 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑣𝑣𝑣𝑣 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑\n                                      −∞\n\n The MRI data acquisition is to generate H(u,v), a frequency domain\n determined as Fourier transform of the image domain, called K-space.\n\n u and v are typically replaced with kx and ky.\n                                                                                      14"
+      },
+      {
+        "page": 15,
+        "text": "K-space and Gradients\n      The role of gradient pulse is to modulate the precession freq. as a function\n      of spatial location\n                                                                                                   τ\n                             ∞\n            𝑆𝑆 𝑡𝑡 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑓𝑓0 𝑡𝑡 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑                                  RF\n                                                                                                        Slice refocusing gradient\n                            −∞\n𝑓𝑓 𝑥𝑥, 𝑦𝑦 = 𝛾𝛾(𝐵𝐵\n            � 0 + 𝑥𝑥𝑥𝑥𝑥𝑥 + 𝑦𝑦𝑦𝑦𝑦𝑦) (where 𝛾𝛾𝐵𝐵\n                                          � 0 = 𝑓𝑓0 )                                      𝐺𝐺𝑧𝑧\n\n                                                                                                                   𝑡𝑡𝑥𝑥\nReplace 𝑓𝑓0 with 𝑓𝑓 𝑥𝑥, 𝑦𝑦 .                                                               𝐺𝐺𝑥𝑥        𝐺𝐺𝑥𝑥\n\n                 ∞                                                                                               𝑡𝑡y\n                                                                                                       𝐺𝐺𝑦𝑦\n𝑆𝑆 𝑡𝑡 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋�𝛾𝛾(𝐵𝐵0 𝑡𝑡+𝑥𝑥𝑥𝑥𝑥𝑥 𝑡𝑡𝑥𝑥+𝑦𝑦𝑦𝑦𝑦𝑦𝑦𝑦𝑦𝑦) 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑                  𝐺𝐺𝑦𝑦\n               −∞                                                                                                 𝑡𝑡\n                                                                                           ADC                              ADC\n\n                         ∞\n= 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋�𝛾𝛾𝐵𝐵0 𝑡𝑡 � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋 𝛾𝛾� 𝐺𝐺𝑥𝑥 𝑡𝑡𝑥𝑥 𝑥𝑥 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋 𝛾𝛾� 𝐺𝐺𝑦𝑦 𝑡𝑡𝑦𝑦 𝑦𝑦 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑\n                        −∞                                                                                                          15"
+      },
+      {
+        "page": 16,
+        "text": "K-space and Gradients (cont.)\nPhase of the acquired data is modulated as a function of x and y.\n                               ∞\n𝑆𝑆 𝑡𝑡 = 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋�𝛾𝛾𝐵𝐵0 𝑡𝑡 � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋 𝛾𝛾�𝐺𝐺𝑥𝑥𝑡𝑡𝑥𝑥 𝑥𝑥 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋 𝛾𝛾�𝐺𝐺𝑦𝑦𝑡𝑡𝑦𝑦 𝑦𝑦 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑\n                              −∞\n\nAfter demodulation of data, 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋�𝛾𝛾𝐵𝐵0 𝑡𝑡 will be removed.\n                ∞\n𝑆𝑆 𝑡𝑡 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋 𝛾𝛾�𝐺𝐺𝑥𝑥𝑡𝑡𝑥𝑥 𝑥𝑥 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋 𝛾𝛾�𝐺𝐺𝑦𝑦𝑡𝑡𝑦𝑦 𝑦𝑦 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑\n              −∞\n\nComparison with 𝐻𝐻 𝑢𝑢, 𝑣𝑣 .\n                     ∞\n𝐻𝐻 𝑢𝑢, 𝑣𝑣 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑢𝑢𝑢𝑢 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑣𝑣𝑣𝑣 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑\n                    −∞\n\nThe ADC data point corresponds to K-space location u and v as follows.\n\n               𝑘𝑘𝑥𝑥 = 𝑢𝑢 = 𝛾𝛾𝐺𝐺\n                           � 𝑥𝑥 𝑡𝑡𝑥𝑥            ,            𝑘𝑘𝑦𝑦 = 𝑣𝑣 = 𝛾𝛾𝐺𝐺\n                                                                         � 𝑦𝑦 𝑡𝑡𝑦𝑦                   16"
+      },
+      {
+        "page": 17,
+        "text": "K-space and Gradients (cont.)\nThe gradient strength and duration determines K-space location u and v.\n                                                               τ\n𝑘𝑘𝑥𝑥 = 𝑢𝑢 = 𝛾𝛾𝐺𝐺\n            � 𝑥𝑥 𝑡𝑡𝑥𝑥           𝑘𝑘𝑦𝑦 = 𝑣𝑣 = 𝛾𝛾𝐺𝐺\n                                            � 𝑦𝑦 𝑡𝑡𝑦𝑦\n                                                        RF\n             K-space, H(u,v)                                        Slice refocusing gradient\n                     ky\n                                                        𝐺𝐺𝑧𝑧\n\n                                                                                𝑡𝑡𝑥𝑥\n                                                        𝐺𝐺𝑥𝑥       𝐺𝐺𝑥𝑥\n                                  kx\n                                                                               𝑡𝑡y\n                                                        𝐺𝐺𝑦𝑦       𝐺𝐺𝑦𝑦\n                        (u,v)                                                          Sampling\n                                                                                       one point\n                                                                          𝑡𝑡\n                                                        ADC\n\nHow to coordinate Gx, Gy, and ADC to fill all the k-space points (u,v)?\n Frequency encoding and phase encoding.                                                           17"
+      },
+      {
+        "page": 18,
+        "text": "Frequency Encoding\n\n\n\n\n                     18"
+      },
+      {
+        "page": 19,
+        "text": "K-space Trajectory\nPlease keep in mind, with respect to spatial encoding, the coordinate in k-space\nat a certain time is determined by the integral area of gradient as a function of\ntime along each axis.     𝑘𝑘𝑥𝑥 = 𝑢𝑢 = 𝛾𝛾𝐺𝐺\n                                      � 𝑥𝑥 𝑡𝑡𝑥𝑥 𝐺𝐺 𝑘𝑘 =𝛾𝛾 ̂⋅Area\n                          𝑘𝑘𝑦𝑦 = 𝑣𝑣 = 𝛾𝛾𝐺𝐺\n                                      � 𝑦𝑦 𝑡𝑡𝑦𝑦             𝑡𝑡\n\nPulse sequence provides a real time trajectory in k-space.\n <Simple example>                                          k-space\n             Pulse sequence                                      𝑘𝑘𝑦𝑦\n                                                                            ⑤\n          ①②③ ④       ⑤       ⑥⑦⑧                                ⑥\n                                                       ⑦\n   𝐺𝐺𝑥𝑥\n                                    time\n                                                           ⑧            ②   𝑘𝑘𝑥𝑥\n                                                                 ①\n   𝐺𝐺𝑦𝑦\n                                    time\n                                                       ④                ③\n\n                                                                                    19"
+      },
+      {
+        "page": 20,
+        "text": "Frequency Encoding\nThere are infinitely many ways of filling the K-space.\nOne simple and common way of filling the K-space is to fix gradient strength and\nduration along one direction (e.g., Gy) and then apply a constant gradient along the\nother direction (e.g. Gx) for a time period during which data sampling is performed.\nLet’s assume Gy=0 for simplicity. 𝑘𝑘𝑥𝑥 = 𝑢𝑢 = 𝛾𝛾𝐺𝐺\n                                                � 𝑥𝑥 𝑡𝑡𝑥𝑥   K-space, F(u,v)\n                                                                ky\n          τ                         𝑘𝑘𝑦𝑦 = 𝑣𝑣 = 𝛾𝛾𝐺𝐺\n                                                � 𝑦𝑦 𝑡𝑡𝑦𝑦\n                                                                      𝑢𝑢 = 𝛾𝛾𝐺𝐺\n                                                                           � 𝑥𝑥 𝑡𝑡𝑥𝑥\n RF\n               Slice refocusing gradient\n\n 𝐺𝐺𝑧𝑧\n                                                                         (u,v)         kx\n\n                               𝑡𝑡𝑥𝑥\n 𝐺𝐺𝑥𝑥                𝐺𝐺𝑥𝑥\n\n                                           This scheme fills only the right-hand side of the K-space.\n ADC\n                            Sampling       How to fill both sides of the K-space?            20"
+      },
+      {
+        "page": 21,
+        "text": "Frequency Encoding and Gradient Echo\n                        FID                       In k-space, the prephase gradient makes the\n RF                                               trajectory move left initially and then covers all the\n                                     Echo         way to the right during data sampling.\n𝐺𝐺𝑧𝑧\n                                                  FID component decays rapidly because of the field\n        prephase gradient\n 𝐺𝐺𝑥𝑥                       ②                 ③   inhomogeneity from 𝐺𝐺𝑥𝑥 gradient.\n                    ①\n                                   sampling       As the prephased signal is rewound by frequency\nADC\n                                                  encoding gradient, phase coherence is recovered\n           0                          TE\n                            𝑘𝑘𝑦𝑦                  and then lost again.\n\n Sampling begins\n                    Echo                          This procedure is called frequency encoding.\n                                    ③ 𝑘𝑘\n              ②                          𝑥𝑥\n\n                            ①                     The echo formulated by prephasing gradient and\n                                                  frequency-encoding gradient is called gradient     21"
+      },
+      {
+        "page": 22,
+        "text": "Frequency Encoding (another perspective)\n\nTo give spatial information, gradient coils change the frequency or phase of\nprecession spin depending on the position, and the signal is detected by receiver coil.\nThen how do we obtain spatial information from the detected signal?\n Fourier transform (FT)\n                                                               No spatial information\n\n\n   Without gradient                                            FT\n                      𝐵𝐵0                                                       location\n                                                        time\n                                       location\n\n\n\n                                                                    Spatial information\n                                                               FT\n    With gradient\n                      𝐵𝐵0 + 𝐺𝐺𝑥𝑥 ⋅𝑥𝑥                    time\n                                                                                 location\n                                       location\n                                                                                            22"
+      },
+      {
+        "page": 23,
+        "text": "Frequency Encoding (cont.)\n                                  FID\n\n    RF                                                             The frequency encoding gradient (𝐺𝐺𝑥𝑥 in\n                                           Echo                    this example) is also called readout\n   𝐺𝐺𝑧𝑧                                                            gradient because the gradient is turned on\n                 prephase gradient\n                                                                   during data sampling.\n     𝐺𝐺𝑥𝑥                            ②              ③\n                             ①                                     Signals from two objects at different\n\n                                         Sampling\n                                                                   locations (e.g. along X) are detected as\n  ADC\n                   0                        TE\n                                                                   different frequency components in time (K-\n                                                                   space), which are converted into their\n                                          FT                       original locations in image by Fourier\n𝐵𝐵0 + 𝐺𝐺𝑥𝑥 ⋅𝑥𝑥                                                     transform.\n                                                        Location\n                       Location                            (X)\n                          (X)                                                                                 23"
+      },
+      {
+        "page": 24,
+        "text": "Phase Encoding\n\n\n\n\n                 24"
+      },
+      {
+        "page": 25,
+        "text": "Phase Encoding\nNow let’s change the gradient along the last direction\n                                                                                             FID\n(Gy in this example)                                            RF\nGiving different spatial information along y-axis (i.e.,                                               Echo\n                                                               𝐺𝐺𝑧𝑧\nGy) prior to the sampling.\nThe gradient strength (Gy) and timing (ty) determines K-        𝐺𝐺𝑥𝑥\n\nspace position, 𝑣𝑣 = 𝛾𝛾𝐺𝐺\n                     � 𝑦𝑦 𝑡𝑡𝑦𝑦, Adjusting the height of the                                  𝑡𝑡𝑦𝑦\nhorizontal line to be filled in K-space.                        𝐺𝐺𝑦𝑦                  𝐺𝐺𝑦𝑦\n\nBy repeating the RF excitation and ADC sampling in\n                                                                                                    Sampling\nmultiple times with different Gy values, we can fill all the   ADC\n                                                                                                    𝑘𝑘𝑦𝑦\nK-space region.\nThis encoding scheme (along Y direction here) is called                𝑣𝑣 = �\n                                                                            𝛾𝛾𝐺𝐺𝑦𝑦 𝑡𝑡𝑦𝑦                        𝑘𝑘𝑥𝑥\n\nphase encoding.\nWe’ve completed pulse sequence diagram of gradient echo.                                                       25"
+      },
+      {
+        "page": 26,
+        "text": "Phase Encoding (another perspective)\n                             FID\n RF                                                                    ① In phase after slice refocusing gradient\n                                          Echo\n𝐺𝐺𝑧𝑧\n                                                                       ② Gradient makes the precession slower or faster,\n\n 𝐺𝐺𝑥𝑥\n                                                                         resulting in phase difference along y-axis.\n\n 𝐺𝐺𝑦𝑦                                                                  ③ Phase separation stops and all precession\n                                                                         rotate at the same frequency.\n                          ①②③\n                                        Sampling\nADC\n            Rotating at 𝝎𝝎𝟎𝟎 = 𝜸𝜸𝑩𝑩𝟎𝟎                  Slower              Faster       Rotating at 𝝎𝝎𝟎𝟎 but different phase\n        ①                                          ②                                  ③\n\n\n\n\n            𝑩𝑩𝟎𝟎                                       𝑩𝑩𝟎𝟎 + 𝒚𝒚𝑮𝑮𝒚𝒚                      𝑩𝑩𝟎𝟎\n                                                                                                                               26\n                                    𝒚𝒚                                        𝒚𝒚                                 𝒚𝒚"
+      },
+      {
+        "page": 27,
+        "text": "Mathematical Viewpoint of Frequency and Phase Encoding\nWithout frequency and phase encoding\n                                           ∞\n                           𝑆𝑆 𝑡𝑡 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑓𝑓0 𝑡𝑡 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑\n                                         −∞\nFrequency encoding\n                          𝑓𝑓 𝑥𝑥 = 𝛾𝛾(𝐵𝐵\n                                  � 0 + 𝑥𝑥𝑥𝑥𝑥𝑥 )\n                                          ∞\n                          𝑆𝑆 𝑡𝑡 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗2𝜋𝜋�𝛾𝛾 𝐵𝐵0 𝑡𝑡+𝑥𝑥𝑥𝑥𝑥𝑥 𝑡𝑡𝑥𝑥 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑\n                                         −∞\n                                                        ∞\n                                 = 𝑒𝑒 −𝑗𝑗2𝜋𝜋�𝛾𝛾𝐵𝐵0𝑡𝑡 � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗2𝜋𝜋�𝛾𝛾𝑥𝑥𝐺𝐺𝑥𝑥 𝑡𝑡𝑥𝑥 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑\nPhase encoding                                         −∞\n                          𝜙𝜙𝑦𝑦 𝑦𝑦 = −2𝜋𝜋𝛾𝛾𝐺𝐺\n                                        � 𝑦𝑦 𝑦𝑦𝑦𝑦𝑦𝑦 → additional phase\n                                                          ∞\n                          𝑆𝑆 𝑡𝑡 = 𝑒𝑒 −𝑗𝑗2𝜋𝜋�𝛾𝛾𝐵𝐵0 𝑡𝑡 � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗2𝜋𝜋�𝛾𝛾𝑥𝑥𝐺𝐺𝑥𝑥 𝑡𝑡𝑥𝑥 ⋅𝑒𝑒 −𝑗𝑗2𝜋𝜋�𝛾𝛾𝑦𝑦𝐺𝐺𝑦𝑦 𝑡𝑡𝑦𝑦 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑\n                                                         −∞\nAfter demodulation:                                ∞\n                 𝐻𝐻 𝛾𝛾𝐺𝐺        � 𝑦𝑦 𝑡𝑡𝑦𝑦 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋�𝛾𝛾𝑥𝑥𝐺𝐺𝑥𝑥 𝑡𝑡𝑥𝑥 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋�𝛾𝛾𝑦𝑦𝐺𝐺𝑦𝑦 𝑡𝑡𝑦𝑦 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑\n                    � 𝑥𝑥 𝑡𝑡𝑥𝑥 , 𝛾𝛾𝐺𝐺\n                                                  −∞                                                                          𝑘𝑘𝑥𝑥 = 𝑢𝑢 = 𝛾𝛾𝐺𝐺\n                                                                                                                                          � 𝑥𝑥 𝑡𝑡𝑥𝑥\n                                     ∞                                                                                        𝑘𝑘𝑦𝑦 = 𝑣𝑣 = 𝛾𝛾𝐺𝐺\n                                                                                                                                          � 𝑦𝑦 𝑡𝑡𝑦𝑦\n                 𝐻𝐻 𝑢𝑢, 𝑣𝑣 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑢𝑢𝑢𝑢 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑣𝑣𝑣𝑣 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑\n                                    −∞\n          ∴ 𝐹𝐹𝐹𝐹2𝐷𝐷 ℎ 𝑥𝑥, 𝑦𝑦     = 𝐻𝐻 𝑢𝑢, 𝑣𝑣  The MR image is (inverse) 2DFT of K-space.                                               27"
+      },
+      {
+        "page": 28,
+        "text": "Another Viewpoints of Frequency and Phase Encoding\nThe k-space has sinc-shaped data along both the frequency and phase encoding directions.\nFrequency encoding gradient is applied with a fixed strength but with varying time points\nduring data readout, which modulates the K-space position.\nIn contrast, phase encoding gradient is applied with a fixed time duration but with varying\nstrength before data readout, which determines the K-space location.\nThe desired MR image can be acquired by (inverse) 2D Fourier transform of K-space.\n                     𝑘𝑘𝑦𝑦\n\n\n\n\n                              𝑘𝑘𝑥𝑥                    2D FT\n\n\n\n\n                                                                                        28"
+      }
+    ]
+  },
+  {
+    "id": "Week13_MRI2_261124_091828",
+    "file": "Week13_MRI2_261124_091828.pdf",
+    "pageCount": 21,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n          Week 13\nMagnetic Resonance Imaging 2\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "T1 and T2 relaxation times\n• After transmission of RF energy (or magnetic resonance),\n  longitudinal magnetization (Mz) decreases and transverse\n  magnetization (Mxy) increases.\n• When the application of RF energy stops, the magnetization\n  returns back to original, i.e., Mz=M0, Mx=0, and My=0.\n• The time constants for the longitudinal and transverse\n  magnetizations returning back to original are T1 and T2,\n  respectively.\n• T1 relaxation is also called spin-lattice relaxation.\n• T2 relaxation is also called spin-spin relaxation.\n                                                               2"
+      },
+      {
+        "page": 3,
+        "text": "T1 relaxation\n• After flipping at flip angle of , the longitudinal magnetization\n  Mz as a function of time can be represented as follows.\n\n\n         When =90,\n\n\n\n\n• T1 relaxation involves energy loss: transition from high energy\n  state to low energy state.\n                                                                    3"
+      },
+      {
+        "page": 4,
+        "text": "T2 relaxation\n• After flipping at flip angle of , the transverse magnetization\n  My (assuming applied along x-direction)\n\n\n\n\n• T2 relaxation is about random interactions between proton\n  spins  variations in precession speed  loosing phase\n  coherence in an irreversible way.                                 4"
+      },
+      {
+        "page": 5,
+        "text": "T1 and T2 relaxation times in Tissues\n• Different tissues (e.g., tumor) have different T1 and T2 relaxation times,\n  providing contrast in MRI images.\n• Tissues with longer T1 generally have longer T2, but it is not always true.\n• T1 is always longer than T2.\n• T1 and T2 are intrinsic parameters of tissue depending on magnetic field\n  strength but not on scan parameters.\n\n\n\n\n                                                                                5"
+      },
+      {
+        "page": 6,
+        "text": "*\n                 T2 relaxation (1)\n• T2 relaxation is about variations in precession speed due to\n  spin-spin interactions, resulting in loss of phase coherence.\n• In reality, the loss of phase coherence is accelerated due to\n  spatial magnetic field inhomogeneities in the B0 field.\n  (remember =B0)\n• Two sources of magnetic field inhomogeneities\n- impossible to make a magnet generating perfectly uniform B0\n- local variations in magnetic fields due to different magnetic\n   susceptibilities of different tissue parts of the body.\n\n                                                                  6"
+      },
+      {
+        "page": 7,
+        "text": "*\n                 T2 relaxation (2)\n• Actual transverse relaxation time T2* considering magnetic\n  field inhomogeneities is\n\n\n• T2’ : relaxation effects of magnetic field inhomogeneities\n• After magnetic resonance, the transverse magnetization\n  decays with time constant T2* (not T2).\n• T2* is always shorter than T2.\n• T2* values vary depending on not only tissues but also scan\n  parameters (spatial resolution).\n• The dephasing effects due to magnetic field inhomogeneities\n  can be reversed (by using 180 RF pulse as discussed later).   7"
+      },
+      {
+        "page": 8,
+        "text": "Free Induction Decay (FID)\n• Free induction decay : Proton spins precess freely after the RF pulse\n  is turned off, detected via electromagnetic induction, and decays to\n  zero equilibrium value.\n\n\n\n\n• Fourier transform of free induction decay (FID) signals provides the\n  resonance frequencies for free water and also for lipid (fat).\n• Distribution of free water peak is a Lorenzian lineshape related to\n  magnetic field inhomogeneity.                                        8"
+      },
+      {
+        "page": 9,
+        "text": "Magnetic Resonance Imaging\n• FID signals have no spatial information.\n• Three separate gradient coils are used to generate spatially varying\n  magnetic fields, and thus spatial varying precession frequencies\n   Fourier transform provides spatial information (i.e., image).\n• X axis : left-right, Y axis : anterior-posterior, Z axis : head-feet\n\n\n\n\n• Similar expressions can be derived for x and y gradients.\n                                                                         9"
+      },
+      {
+        "page": 10,
+        "text": "Example 5.4\n\n\n\n\n              10"
+      },
+      {
+        "page": 11,
+        "text": "Image Acquisition\n• Image formation is composed of three independent procedures of\n  slice selection, frequency encoding, and phase encoding.\n• Slice selection and frequency encoding are performed during RF\n  transmission (magnetic resonance) and data reception, respectively,\n  therefore no increase in scan time.\n• A pulse sequence diagram\n\n\n\n\n• Gradient pulse represents its strength (slope in field-space domain)11"
+      },
+      {
+        "page": 12,
+        "text": "Slice Selection (1)\n• MRI can acquire images along any direction.\n• RF transmission in the existence of GX, GY, or GZ, or their\n  combinations enables imaging along any direction.\n\n\n\n\n                                                                12"
+      },
+      {
+        "page": 13,
+        "text": "Slice Selection (2)\n• Assume excitation bandwidth of RF pulse S.\n• Protons of precession frequencies within the excitation bandwidths\n  are excited (rotated) into transverse plane.\n\n\n\n\n• Slice thickness (thk) :\n• (Convention) RF bandwidth is fixed and Thk is determined by\n  operator. The slice selection gradient strength (Gslice) is calculated.\n                                                                            13"
+      },
+      {
+        "page": 14,
+        "text": "Slice Selection (3)\n\n\n\n\n                      14"
+      },
+      {
+        "page": 15,
+        "text": "Slice Selection (4)\n• Within the excited slice, each position along the slice selection has\n  different precession frequencies.\n\n\n\n\n• Reversing the dephasing (slice refocusing gradient) :\n  application of negative slice selection gradient (Gref)\n  during the time of ref corresponding to the half of\n  the area of the slice selection as follows.\n                                                                          15"
+      },
+      {
+        "page": 16,
+        "text": "Phase Encoding\n• After slice selection is applied, the other two\n  directions are encoded via phase and frequency of\n  MR signals.\n• Phase encoding gradient (Gphase) is turned on for a\n  period of pe.\n• Proton precession frequency y=Gphase y\n• Spatially dependent phase shift pe(Gy, pe)= ype= Gphase y pe\n\n\n\n\n                                                                       16"
+      },
+      {
+        "page": 17,
+        "text": "Frequency Encoding\n• After slice selection and phase encoding gradients\n  are applied along two directions, the remaining\n  direction is encoded by frequency.\n• Frequency encoding gradient (Gfreq) is turned on\n  while the receiver is gated on and data are\n  acquired .\n• Proton precession frequency x=Gfreq x, is determined by spatial\n  location along x direction.\n• To have the refocused (in-phase) signal at the center, a prephasing\n  gradient is applied before the frequency encoding.\n• Overall, phase and frequency of the signals are determined by the\n  position along phase and frequency encoding directions (e.g. y and\n  x), respectively.                                                     17"
+      },
+      {
+        "page": 18,
+        "text": "Phase and Frequency Encoding\n\n\n\n\n                               18"
+      },
+      {
+        "page": 19,
+        "text": "Mathematical Representation of\n       Frequency and Phase Encoding\n    • MRI signals without frequency and phase encodings\n\n\n\n    • Frequency encoding :\n\n\n\n    • Phase encoding :\n\n\n    • After demodulation :\n\n\n\n(Fourier space or K-space )                              19"
+      },
+      {
+        "page": 20,
+        "text": "K-space Formalism\n\n\n\n\n• Frequency encoding : Gx is fixed and t is changing to fill data along kx.\n• Phase encoding : Tp is fixed and Gy is changing to fill data along ky.\n•   Net effects of frequency and phase encoding are similar in k-space.\n•   Integral areas of the gradients determine the location of the data point on\n    the k-space.                                                              20"
+      },
+      {
+        "page": 21,
+        "text": "Image Formation\n\n• MR image is formed by applying 2D FFT (or inverse FFT) to\n  K-space data.\n\n\n\n\n                                                              21"
+      }
+    ]
+  },
+  {
+    "id": "Week14_MRI3_261203_094836",
+    "file": "Week14_MRI3_261203_094836.pdf",
+    "pageCount": 32,
+    "pages": [
+      {
+        "page": 1,
+        "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n          Week 15\nMagnetic Resonance Imaging 3\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+      },
+      {
+        "page": 2,
+        "text": "TR and TE\n• TR : time to repeat. Time between successive RF excitations.\n• TE : echo time. Time from the RF excitation to the center of the\n  data sampling.\n• TR and TE can be manipulated by the operator.\n                              TR\n                         TE\n\n\n\n\n                                                  …\n\n                                                                     2"
+      },
+      {
+        "page": 3,
+        "text": "Multiple-slice Imaging\n               • The longer the TR, the\n                 stronger the MR signals.\n               • It is advantageous to excite\n                 and acquire data from\n                 multiple slice locations in an\n                 interleaved way.  longer\n                 TR, i.e., longer time to\n                 recover magnetization.\n               • The only parameter to be\n                 changed for excitation of a\n                 different location is the\n                 center frequency of RF pulse.\n                 (pulse sequence diagram\n                 remains the same.)\n                                             3"
+      },
+      {
+        "page": 4,
+        "text": "Gradient Echo\n\n\n\n\n• In the existence of a gradient, FID signal decays faster than T2* (dephasing)\n( A gradient accentuates the field inhomogeneity effects.)\n• This additional decay effects due to a gradient can be reversed by application\nof another gradient with opposite polarity (rephasing)\n• Application of back to back readout gradients with opposite polarity\ngenerates a gradient echo.\n• In Fourier space (k-space), the trajectory moves left initially (dephasing) and\nthen covers all the way to the right (ADC sampling or data acquisition)."
+      },
+      {
+        "page": 5,
+        "text": "Equations for Gradient Echo Imaging\n• After the first  pulse\n\n• Assume TR >> T2 (transverse magnetization is zero at the moment of\n  a new  pulse.\n• At the moment of the second  pulse,\n\n\n• Magnetization just prior to the n-th  pulse,\n\n\n• Steady state means Mz(nTR)=Mz([n-1]TR)\n\n\n\n\n• In reality, T2 should be replaced with T2* (field inhomogeneity)     5"
+      },
+      {
+        "page": 6,
+        "text": "Equations for Gradient Echo Imaging (2)\n\n\n • The above equation is true for one single spin.\n • In reality, T2 should be replaced with T2* (field inhomogeneity)\n\n\n\n • The above equation has information of\n        M0(x,y), T1(x,y), T2*(x,y)\n\n • How can we selectively emphasize one of the above three?\n • What is the optimal flip angle  that maximizes f(x,y)?\n • What is the optimal TR when flip angle  is 90?\n                                                                 6"
+      },
+      {
+        "page": 7,
+        "text": "Ernst Angle (1)\n\n• What is the optimal TR when flip angle  is 90?\nA long TR that makes e-TR/T1 to be close to 0.\nTypically TR of 2 times T1 or longer is used.\nThis long TR increases scan time significantly.\n\n• What is the optimal flip angle  that maximizes f(x,y)?\n\n                             (Ernst angle)\nFor a given shorter TR, there exists an optimal flip angle that\n maximizes MR signals.\nGradient echo scans can be performed much faster with the\n shorter TR.                                                     7"
+      },
+      {
+        "page": 8,
+        "text": "Ernst Angle (2)\n\n\n\n\n                  8"
+      },
+      {
+        "page": 9,
+        "text": "Contrast in Gradient Echo Images\n\n• The above equation has information of M0(x,y), T1(x,y), T2*(x,y).\n• How can we selectively emphasize one of the above three?\n\n\n\n\n       \n\n       \n\n                                                                      9"
+      },
+      {
+        "page": 10,
+        "text": "Spin Echo (1)\n• After 90 excitation, spins in the transverse plane lose phase\n  coherence by random dephasing (spin-spin relaxation, T2) and\n  progressive dephasing (magnetic field inhomogeneity, T2’ or T2*)\n• Progressive dephasing can be recovered by applying an 180 RF.\n\n\n\n\n                                                               10"
+      },
+      {
+        "page": 11,
+        "text": "Spin Echo (2)\n\n\n\n\n• An echo (spin echo) is formed after application of the 180 RF.\n• The time between the 90 and 180 RF pulses is identical to the\n  time between the 180 RF and the center of the echo.\n• Echo time (TE or TE) : the time between the 90 RF and the\n  center of the echo\n• TE is a parameter affecting image contrast and can be\n  manipulated by the operator.                                   11"
+      },
+      {
+        "page": 12,
+        "text": "Spin Echo Imaging\n\n\n\n\n•   This resultant image has information about\n          m0(x,y) (proton density), T1(x,y), T2(x,y)\n•   How can we selectively emphasize one of the above three?   12"
+      },
+      {
+        "page": 13,
+        "text": "Contrast Mechanism (1)\n    Imaging with tissue A (top, shorter T1 and T2) and tissue B (bottom)\n\n      z               z            z                  z                z\n\n\n\n\n             y             y                 y                 y                y\nx                 x            x                 x                 x\n\n            90°                                                                 90°\n                                   long TR (repetition time)\n\n      z               z            z                  z                z\n\n\n\n\n             y             y                 y                 y                y\nx                 x            x                 x                 x\n                                                                           13"
+      },
+      {
+        "page": 14,
+        "text": "Contrast Mechanism (2)\n    Imaging with tissue A (top, shorter T1 and T2) and tissue B (bottom)\n     z               z             z                  z              z\n\n\n\n\n            y             y                 y             y                    y\nx                x            x                 x               x\n\n           90°                                            90°       T1-weighted\n                         short TR (repetition time)                    Image\n     z               z             z                  z              z\n\n\n\n\n            y             y                 y             y                    y\nx                x            x                 x               x\n                                                                          14"
+      },
+      {
+        "page": 15,
+        "text": "How TE and TR affect MR image?\nMagnetization\n\n\n\n\n                                            Magnetization\n                                                                      T2\n                                 T1\n\n\n                                Time                                  Time\n\n                                                            Longitudinal Relaxation\n                Magnetization\n\n\n\n\n                                                                  Transversal Relaxation\n                                                                                       15\n                                       TR   TE                    Time"
+      },
+      {
+        "page": 16,
+        "text": "Long TR and Long TE\n                 • Long TR\n                    – Complete T1 relaxation\n                    – The longer the better but\n                      scan time also increases.\n\n                 • Long TE\n                    – T2-based contrast\n                      between tissues\n                    – Contrast is maximized\n                      when TE = ~ T2 of tissue\n\nTR       TE\n                 • Overall\n                    – T2-weighted image\n\n\n\n                                            16"
+      },
+      {
+        "page": 17,
+        "text": "Long TR and Short TE\n                 • Long TR\n                    – Complete T1 relaxation\n                    – The longer the better,\n                      but scan time increases.\n\n                 • Short TE\n                    – No contrast between\n                      tissues\n                    – The shorter the better\nTR     TE\n                 • Overall\n                    – Proton or spin density\n                      weighted image\n                                          17"
+      },
+      {
+        "page": 18,
+        "text": "Short TR and Short TE\n                • Short TR\n                   – Incomplete T1 relaxation\n                   – The contrast is\n                     maximized\n                     when TR = ~ T1 of tissue\n\n                • Short TE\n                   – No contrast between\n                     tissues\n\n                • Overall\nTR   TE            – T1-weighted image\n\n\n                                            18"
+      },
+      {
+        "page": 19,
+        "text": "Different Image Contrasts\n\n\n\n\n    PD-weighting             T2-weighting             T1-weighting\n\n\n• Proton density (PD) weighting shows overall hydrogen density.\n• The T2-weighting is useful for locating the pathology in the brain.\n• The T1-weighted image displays anatomy, usually has the best scan\n  resolution, and is useful for localizing anatomical structures.\n                                                                        19"
+      },
+      {
+        "page": 20,
+        "text": "3D Imaging\n• 3D imaging : The slice selection can be replaced by 2nd phase\n  encoding gradients.\n\n\n\n\n• TR must be very short to maintain the scan time in a reasonable\n  range because of increased number of phase encoding steps.\n• 3D FFT should be used to reconstruct the images.\n• 3D imaging enables high spatial resolution in all 3 directions.   20"
+      },
+      {
+        "page": 21,
+        "text": "Fast Spin Echo (FSE)\n• Multiple 180 RF pulses allow us to\n  get multiple spin echoes.\n• Each echo fills different phase-\n  encoding line.\n• Reduction in scan time\n• The echo filling the k-space center\n  region determines the image\n  contrast and thus the effective\n  echo time.\n• FSE is favorable for T2-weighted\n  imaging (what TR and TE values\n  should be used for T2-weighted\n  imaging?)\n• FSE is also used for T1-weighted      K-space\n  imaging (scan time reduction).\n• The most important imaging\n  sequence in clinical diagnosis."
+      },
+      {
+        "page": 22,
+        "text": "Echo Planar Imaging (1)\n                       90° RF\n        RF\n   Transmission                                              time\n                                          exp(-TE/T2*)\n       ADC                                               …\n Slice Selection (Z)\n\n\n   Readout (X)                                           …\n\nPhase encoding (Y)                                       …\n\n\n\n\n                                   2DFT\n          K-space"
+      },
+      {
+        "page": 23,
+        "text": "Echo Planar Imaging (2)\n• Repeated gradient dephasing and rephasing to\n  acquire multiple K-space lines.\n• Sampling points : usually 64 x 64 for single shot\n  (low resolution, in contrast to anatomical\n  images, 256 x 256 )\n• Effective TE : the echo time of echoes filling the\n  K-space center\n• Optimal TE : T2* of tissue (~30 msec at 3T)\n• TR is a time to get one set of multiple slices\n  across brain regions.\n• TR : 24 sec (long TR)\n• T2*-weighted\n• Good for fMRI"
+      },
+      {
+        "page": 24,
+        "text": "MR Images\n\n\n\n\n            24"
+      },
+      {
+        "page": 25,
+        "text": "Functional MRI (1)\n• Repeated acquisition of multiple MR images for a long\n  period of time (usually 1min30min) with time\n  resolution of 110 sec\n• A specific stimulation (e.g. visual stimulation) is\n  provided multiple times at certain time points during\n  the acquisition.\n• The signal changes associated with the stimulation\n  (mostly ≤ 5%) are statistically processed to determine\n  activation regions.\n• The activation pixels are color mapped on anatomical\n  images\n• Most fMRI is about brain, although other body organs\n  can be imaged with fMRI.\n• Most fMRI studies relies on blood oxygenation level\n  dependent (BOLD) contrast."
+      },
+      {
+        "page": 26,
+        "text": "Magnetic properties of oxy-/deoxy-\n           Hemoglobin (Hb)\n                                                     Low intravoxel\n                      No magnetic field distortion   spin dephasing\n\n\n              oxy-                                               High T2*\n                                                                 signal\n                         (diamagnetic)\n\n\n                      Magnetic field distortion      High intravoxel\n                                                     spin dephasing\nHemoglobin\n             deoxy-\n                                                                  Low T2*\n                                                                  signal\n                        (paramagnetic)"
+      },
+      {
+        "page": 27,
+        "text": "Neural Activation and\n     Hemodynamic Reponses\n\n• Increases local blood flow\n• Increases local blood volume\n• Relatively smaller change in oxygen\n  consumption\nOverall concentration of deoxygenated\n  hemoglobin decreases.\nLocal MR signals increase."
+      },
+      {
+        "page": 28,
+        "text": "Functional MRI (2)\n\n\n                                                   Hemodynamic\n                  Stimulus   Neural activation                          MR scanner\n                                                     response\n                                                                        (MR signal )\n                                                   (deoxy-Hb )\n\n\n\n                    5\n% signal change\n\n\n\n\n                     0\n                  -0.5\n\n                             4                      10          time [s]\n                                                                             Visual cortex\n                  stimulus"
+      },
+      {
+        "page": 29,
+        "text": "Functional MRI (3)\n\n\n\n\n                     29"
+      },
+      {
+        "page": 30,
+        "text": "Anatomical Connectivity of Brain\n                                               •   Diffusion tensor MRI (DTI):\n                                                   Ellipsoid model, mapping\n                                                   only one fiber per pixel.\n\n                                               •   Diffusion tractography\n\n                                               •   Diffusion spectrum\n                                                   imaging (DSI): Mapping\n                                                   multiple fibers in each\n                                                   pixel.\n\n                                               •   The only imaging method\n                                                   for mapping neuronal\n                                                   fibers noninvasive\nHagmann P et al. Radiographics 2006;26:S205-S223                        30"
+      },
+      {
+        "page": 31,
+        "text": "Functional Connectivity of Brain\n     Default Mode Network   Ventral Striatum\n\n\n\n\n           Putamen             Thalamus        Kundu P et al.\n                                               NeuroImage,\n                                               2017;154:59-80\n\n\n\n\n• Resting-state functional MRI\n• Mapping functional connectivity between\n  regions of resting brain\n                                                        31"
+      },
+      {
+        "page": 32,
+        "text": "Diffusion and Perfusion Weighted MRI\n         in Cerebral Ischemia\n\n\n\n\n                  (mean transit time)\n                                        32"
+      }
+    ]
   }
 ]

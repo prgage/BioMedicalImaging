@@ -1,0 +1,518 @@
+=== PDF PAGE 1 ===
+BiS 452
+     Biomedical Imaging
+         Fall 2026
+          Week 15
+Magnetic Resonance Imaging 3
+          Sung-Hong Park, PhD
+Dept. of Bio and Brain Engineering, KAIST
+
+                                            1
+
+=== PDF PAGE 2 ===
+TR and TE
+• TR : time to repeat. Time between successive RF excitations.
+• TE : echo time. Time from the RF excitation to the center of the
+  data sampling.
+• TR and TE can be manipulated by the operator.
+                              TR
+                         TE
+
+
+
+
+                                                  …
+
+                                                                     2
+
+=== PDF PAGE 3 ===
+Multiple-slice Imaging
+               • The longer the TR, the
+                 stronger the MR signals.
+               • It is advantageous to excite
+                 and acquire data from
+                 multiple slice locations in an
+                 interleaved way.  longer
+                 TR, i.e., longer time to
+                 recover magnetization.
+               • The only parameter to be
+                 changed for excitation of a
+                 different location is the
+                 center frequency of RF pulse.
+                 (pulse sequence diagram
+                 remains the same.)
+                                             3
+
+=== PDF PAGE 4 ===
+Gradient Echo
+
+
+
+
+• In the existence of a gradient, FID signal decays faster than T2* (dephasing)
+( A gradient accentuates the field inhomogeneity effects.)
+• This additional decay effects due to a gradient can be reversed by application
+of another gradient with opposite polarity (rephasing)
+• Application of back to back readout gradients with opposite polarity
+generates a gradient echo.
+• In Fourier space (k-space), the trajectory moves left initially (dephasing) and
+then covers all the way to the right (ADC sampling or data acquisition).
+
+=== PDF PAGE 5 ===
+Equations for Gradient Echo Imaging
+• After the first  pulse
+
+• Assume TR >> T2 (transverse magnetization is zero at the moment of
+  a new  pulse.
+• At the moment of the second  pulse,
+
+
+• Magnetization just prior to the n-th  pulse,
+
+
+• Steady state means Mz(nTR)=Mz([n-1]TR)
+
+
+
+
+• In reality, T2 should be replaced with T2* (field inhomogeneity)     5
+
+=== PDF PAGE 6 ===
+Equations for Gradient Echo Imaging (2)
+
+
+ • The above equation is true for one single spin.
+ • In reality, T2 should be replaced with T2* (field inhomogeneity)
+
+
+
+ • The above equation has information of
+        M0(x,y), T1(x,y), T2*(x,y)
+
+ • How can we selectively emphasize one of the above three?
+ • What is the optimal flip angle  that maximizes f(x,y)?
+ • What is the optimal TR when flip angle  is 90?
+                                                                 6
+
+=== PDF PAGE 7 ===
+Ernst Angle (1)
+
+• What is the optimal TR when flip angle  is 90?
+A long TR that makes e-TR/T1 to be close to 0.
+Typically TR of 2 times T1 or longer is used.
+This long TR increases scan time significantly.
+
+• What is the optimal flip angle  that maximizes f(x,y)?
+
+                             (Ernst angle)
+For a given shorter TR, there exists an optimal flip angle that
+ maximizes MR signals.
+Gradient echo scans can be performed much faster with the
+ shorter TR.                                                     7
+
+=== PDF PAGE 8 ===
+Ernst Angle (2)
+
+
+
+
+                  8
+
+=== PDF PAGE 9 ===
+Contrast in Gradient Echo Images
+
+• The above equation has information of M0(x,y), T1(x,y), T2*(x,y).
+• How can we selectively emphasize one of the above three?
+
+
+
+
+       
+
+       
+
+                                                                      9
+
+=== PDF PAGE 10 ===
+Spin Echo (1)
+• After 90 excitation, spins in the transverse plane lose phase
+  coherence by random dephasing (spin-spin relaxation, T2) and
+  progressive dephasing (magnetic field inhomogeneity, T2’ or T2*)
+• Progressive dephasing can be recovered by applying an 180 RF.
+
+
+
+
+                                                               10
+
+=== PDF PAGE 11 ===
+Spin Echo (2)
+
+
+
+
+• An echo (spin echo) is formed after application of the 180 RF.
+• The time between the 90 and 180 RF pulses is identical to the
+  time between the 180 RF and the center of the echo.
+• Echo time (TE or TE) : the time between the 90 RF and the
+  center of the echo
+• TE is a parameter affecting image contrast and can be
+  manipulated by the operator.                                   11
+
+=== PDF PAGE 12 ===
+Spin Echo Imaging
+
+
+
+
+•   This resultant image has information about
+          m0(x,y) (proton density), T1(x,y), T2(x,y)
+•   How can we selectively emphasize one of the above three?   12
+
+=== PDF PAGE 13 ===
+Contrast Mechanism (1)
+    Imaging with tissue A (top, shorter T1 and T2) and tissue B (bottom)
+
+      z               z            z                  z                z
+
+
+
+
+             y             y                 y                 y                y
+x                 x            x                 x                 x
+
+            90°                                                                 90°
+                                   long TR (repetition time)
+
+      z               z            z                  z                z
+
+
+
+
+             y             y                 y                 y                y
+x                 x            x                 x                 x
+                                                                           13
+
+=== PDF PAGE 14 ===
+Contrast Mechanism (2)
+    Imaging with tissue A (top, shorter T1 and T2) and tissue B (bottom)
+     z               z             z                  z              z
+
+
+
+
+            y             y                 y             y                    y
+x                x            x                 x               x
+
+           90°                                            90°       T1-weighted
+                         short TR (repetition time)                    Image
+     z               z             z                  z              z
+
+
+
+
+            y             y                 y             y                    y
+x                x            x                 x               x
+                                                                          14
+
+=== PDF PAGE 15 ===
+How TE and TR affect MR image?
+Magnetization
+
+
+
+
+                                            Magnetization
+                                                                      T2
+                                 T1
+
+
+                                Time                                  Time
+
+                                                            Longitudinal Relaxation
+                Magnetization
+
+
+
+
+                                                                  Transversal Relaxation
+                                                                                       15
+                                       TR   TE                    Time
+
+=== PDF PAGE 16 ===
+Long TR and Long TE
+                 • Long TR
+                    – Complete T1 relaxation
+                    – The longer the better but
+                      scan time also increases.
+
+                 • Long TE
+                    – T2-based contrast
+                      between tissues
+                    – Contrast is maximized
+                      when TE = ~ T2 of tissue
+
+TR       TE
+                 • Overall
+                    – T2-weighted image
+
+
+
+                                            16
+
+=== PDF PAGE 17 ===
+Long TR and Short TE
+                 • Long TR
+                    – Complete T1 relaxation
+                    – The longer the better,
+                      but scan time increases.
+
+                 • Short TE
+                    – No contrast between
+                      tissues
+                    – The shorter the better
+TR     TE
+                 • Overall
+                    – Proton or spin density
+                      weighted image
+                                          17
+
+=== PDF PAGE 18 ===
+Short TR and Short TE
+                • Short TR
+                   – Incomplete T1 relaxation
+                   – The contrast is
+                     maximized
+                     when TR = ~ T1 of tissue
+
+                • Short TE
+                   – No contrast between
+                     tissues
+
+                • Overall
+TR   TE            – T1-weighted image
+
+
+                                            18
+
+=== PDF PAGE 19 ===
+Different Image Contrasts
+
+
+
+
+    PD-weighting             T2-weighting             T1-weighting
+
+
+• Proton density (PD) weighting shows overall hydrogen density.
+• The T2-weighting is useful for locating the pathology in the brain.
+• The T1-weighted image displays anatomy, usually has the best scan
+  resolution, and is useful for localizing anatomical structures.
+                                                                        19
+
+=== PDF PAGE 20 ===
+3D Imaging
+• 3D imaging : The slice selection can be replaced by 2nd phase
+  encoding gradients.
+
+
+
+
+• TR must be very short to maintain the scan time in a reasonable
+  range because of increased number of phase encoding steps.
+• 3D FFT should be used to reconstruct the images.
+• 3D imaging enables high spatial resolution in all 3 directions.   20
+
+=== PDF PAGE 21 ===
+Fast Spin Echo (FSE)
+• Multiple 180 RF pulses allow us to
+  get multiple spin echoes.
+• Each echo fills different phase-
+  encoding line.
+• Reduction in scan time
+• The echo filling the k-space center
+  region determines the image
+  contrast and thus the effective
+  echo time.
+• FSE is favorable for T2-weighted
+  imaging (what TR and TE values
+  should be used for T2-weighted
+  imaging?)
+• FSE is also used for T1-weighted      K-space
+  imaging (scan time reduction).
+• The most important imaging
+  sequence in clinical diagnosis.
+
+=== PDF PAGE 22 ===
+Echo Planar Imaging (1)
+                       90° RF
+        RF
+   Transmission                                              time
+                                          exp(-TE/T2*)
+       ADC                                               …
+ Slice Selection (Z)
+
+
+   Readout (X)                                           …
+
+Phase encoding (Y)                                       …
+
+
+
+
+                                   2DFT
+          K-space
+
+=== PDF PAGE 23 ===
+Echo Planar Imaging (2)
+• Repeated gradient dephasing and rephasing to
+  acquire multiple K-space lines.
+• Sampling points : usually 64 x 64 for single shot
+  (low resolution, in contrast to anatomical
+  images, 256 x 256 )
+• Effective TE : the echo time of echoes filling the
+  K-space center
+• Optimal TE : T2* of tissue (~30 msec at 3T)
+• TR is a time to get one set of multiple slices
+  across brain regions.
+• TR : 24 sec (long TR)
+• T2*-weighted
+• Good for fMRI
+
+=== PDF PAGE 24 ===
+MR Images
+
+
+
+
+            24
+
+=== PDF PAGE 25 ===
+Functional MRI (1)
+• Repeated acquisition of multiple MR images for a long
+  period of time (usually 1min30min) with time
+  resolution of 110 sec
+• A specific stimulation (e.g. visual stimulation) is
+  provided multiple times at certain time points during
+  the acquisition.
+• The signal changes associated with the stimulation
+  (mostly ≤ 5%) are statistically processed to determine
+  activation regions.
+• The activation pixels are color mapped on anatomical
+  images
+• Most fMRI is about brain, although other body organs
+  can be imaged with fMRI.
+• Most fMRI studies relies on blood oxygenation level
+  dependent (BOLD) contrast.
+
+=== PDF PAGE 26 ===
+Magnetic properties of oxy-/deoxy-
+           Hemoglobin (Hb)
+                                                     Low intravoxel
+                      No magnetic field distortion   spin dephasing
+
+
+              oxy-                                               High T2*
+                                                                 signal
+                         (diamagnetic)
+
+
+                      Magnetic field distortion      High intravoxel
+                                                     spin dephasing
+Hemoglobin
+             deoxy-
+                                                                  Low T2*
+                                                                  signal
+                        (paramagnetic)
+
+=== PDF PAGE 27 ===
+Neural Activation and
+     Hemodynamic Reponses
+
+• Increases local blood flow
+• Increases local blood volume
+• Relatively smaller change in oxygen
+  consumption
+Overall concentration of deoxygenated
+  hemoglobin decreases.
+Local MR signals increase.
+
+=== PDF PAGE 28 ===
+Functional MRI (2)
+
+
+                                                   Hemodynamic
+                  Stimulus   Neural activation                          MR scanner
+                                                     response
+                                                                        (MR signal )
+                                                   (deoxy-Hb )
+
+
+
+                    5
+% signal change
+
+
+
+
+                     0
+                  -0.5
+
+                             4                      10          time [s]
+                                                                             Visual cortex
+                  stimulus
+
+=== PDF PAGE 29 ===
+Functional MRI (3)
+
+
+
+
+                     29
+
+=== PDF PAGE 30 ===
+Anatomical Connectivity of Brain
+                                               •   Diffusion tensor MRI (DTI):
+                                                   Ellipsoid model, mapping
+                                                   only one fiber per pixel.
+
+                                               •   Diffusion tractography
+
+                                               •   Diffusion spectrum
+                                                   imaging (DSI): Mapping
+                                                   multiple fibers in each
+                                                   pixel.
+
+                                               •   The only imaging method
+                                                   for mapping neuronal
+                                                   fibers noninvasive
+Hagmann P et al. Radiographics 2006;26:S205-S223                        30
+
+=== PDF PAGE 31 ===
+Functional Connectivity of Brain
+     Default Mode Network   Ventral Striatum
+
+
+
+
+           Putamen             Thalamus        Kundu P et al.
+                                               NeuroImage,
+                                               2017;154:59-80
+
+
+
+
+• Resting-state functional MRI
+• Mapping functional connectivity between
+  regions of resting brain
+                                                        31
+
+=== PDF PAGE 32 ===
+Diffusion and Perfusion Weighted MRI
+         in Cerebral Ischemia
+
+
+
+
+                  (mean transit time)
+                                        32

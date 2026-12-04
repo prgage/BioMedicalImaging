@@ -1,0 +1,43 @@
+{
+  "id": "Week11_Ultrasound3_261109_194552",
+  "file": "Week11_Ultrasound3_261109_194552.pdf",
+  "pageCount": 9,
+  "pages": [
+    {
+      "page": 1,
+      "text": "BiS 452\n     Biomedical Imaging\n         Fall 2026\n             Week 11\n           Ultrasound 3\n          Sung-Hong Park, PhD\nDept. of Bio and Brain Engineering, KAIST\n\n                                            1"
+    },
+    {
+      "page": 2,
+      "text": "Ultrasound Imaging Modes\n• Three basic modes of diagnostic anatomical\n imaging with ultrasound : A-mode, M-mode, and\n B-mode\n• Compound imaging\n• 3-dimensional imaging\n• Blood flow imaging\n\n\n                                                 2"
+    },
+    {
+      "page": 3,
+      "text": "A-mode Scanning: Opthalmic\n              Pachymetry\n• An amplitude (A) mode scan acquires one-dimensional\n  “line-image” which plots amplitude of backscattered echo\n  vs time.\n• Opthalmic Corneal Pachymetry : a noninvasive technique\n  measuring corneal (각막) thickness. Glaucoma (녹내장), ...\n\n\n\n\n                      Corneal thickness\n                                                             3"
+    },
+    {
+      "page": 4,
+      "text": "M-mode Echocardiography\n• Motion (M) mode scanning acquires a continuous series of\n  A-mode lines and displays them as a function of time.\n• Cardiac or foetal cardiac imaging\n\n\n\n\n                                                             4"
+    },
+    {
+      "page": 5,
+      "text": "2D B-mode Scanning\n• Brightness (B) mode scanning produces a 2D image .\n• Most commonly used in clinical diagnosis\n• Each line in the image is an A-mode line.\n• Electronic steering of the beam for linear and phased arrays.\n• 3D B-mode imaging with 1.5-D or 2-D phased arrays.\n\n\n\n\n                                                                  5"
+    },
+    {
+      "page": 6,
+      "text": "2D B-mode Scanning (2)\n\n\n\n\n• 1540 m/s  10 cm x 2 (back & forth)  130 s\n• 64 Hz  15.6 ms per image  120 lines\n\n\n                                                 6"
+    },
+    {
+      "page": 7,
+      "text": "Compound Scanning\n• Compound scanning acquires an ultrasound image from\n  multiple angles and then combines the images together.\n• Multiple angles using a phased array with different beam\n  forming schemes.\n• Reduces the degree of speckle in the image.\n• Boundaries parallel to the beam can be also detected well.\n• Artifacts (e.g. acoustic enhancement and shadowing) : \n• Increased scan time, much lower frame rate\n\n\nConventional                                     Compound scan\nB-mode scan                                      with 9 angles\n\n                                                               7"
+    },
+    {
+      "page": 8,
+      "text": "Doppler Ultrasound for Blood Flow\n          Measurements (1)\n• Doppler effects : Objects moving toward and away from the\n  detector has respectively higher and lower frequency than\n  the transmitted ultrasound frequency.\n• Blood flow measurement with Doppler ultrasound\n   Doppler effects from red blood cells (RBC) in B-mode\n     imaging can be used for measurement of blood velocity.\n   B-mode images can be also used for measurement of\n     blood diameter.\n   Blood flow = blood velocity * blood cross-sectional area =\n     blood volume / unit time.\n                                                                 8"
+    },
+    {
+      "page": 9,
+      "text": "Doppler Ultrasound for Blood Flow\n        Measurements (2)\n                                • feff : Effective ultrasound\n                                  frequency of incident\n                                  ultrasound beam\n\n\n\n\n• When fi=5MHz, =45, and v=50cm/s,  fD= 2.3 kHz              9"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
+import { EXAMS, EXAM_TYPES, TOPICS } from '../public/assets/core.js';
+
 export const MAX_BODY_BYTES = 1024 * 1024;
-const TOPICS = ['signals', 'quality', 'xray', 'nuclear'];
-const TYPES = ['definition', 'term', 'order', 'choice'];
+const topicIds = TOPICS.map(topic => topic.id);
 const unsafeKeys = new Set(['__proto__', 'constructor', 'prototype']);
 const validId = value => typeof value === 'string' && /^[a-zA-Z0-9][a-zA-Z0-9._:-]{0,127}$/.test(value) && !unsafeKeys.has(value);
 const integer = (value, minimum = 0, maximum = 1e9) => Number.isSafeInteger(value) && value >= minimum && value <= maximum;
@@ -28,7 +29,7 @@ function normalizeProgress(value) {
   requireValue(Array.isArray(value.sessions) && value.sessions.length <= 100);
   const sessions = value.sessions.map(item => {
     requireValue(object(item) && validId(item.id) && ['practice', 'study', 'exam'].includes(item.mode) && integer(item.total, 1, 5000) && integer(item.correct, 0, item.total) && date(item.date));
-    return { id: item.id, mode: item.mode, total: item.total, correct: item.correct, topics: list(item.topics, TOPICS), date: item.date };
+    return { id: item.id, mode: item.mode, total: item.total, correct: item.correct, topics: list(item.topics, topicIds), date: item.date };
   });
   requireValue(Array.isArray(value.days) && value.days.length <= 10000 && value.days.every(day => typeof day === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(day) && new Date(day).toISOString().slice(0, 10) === day));
   return { version: 1, questions, sessions, days: [...new Set(value.days)] };
@@ -50,12 +51,22 @@ function normalizeSession(value) {
   const checked = record(value.checked, (item, id) => { checkId(id); requireValue(typeof item === 'boolean'); return item; });
   const orders = record(value.orders, (item, id) => { checkId(id); return strings(item); });
   const options = record(value.options, (item, id) => { checkId(id); return strings(item); });
-  return { id: value.id, mode: value.mode, ids: [...value.ids], topics: list(value.topics, TOPICS), position: value.position, responses, checked, orders, options, started: value.started, deadline: value.deadline };
+  return { id: value.id, mode: value.mode, ids: [...value.ids], topics: list(value.topics, topicIds), position: value.position, responses, checked, orders, options, started: value.started, deadline: value.deadline };
 }
-function normalizeSettings(value) {
+function normalizePreferences(value, exam) {
   requireValue(object(value));
   requireValue(['10', '20', 'all'].includes(value.count) && ['10', '20', '40'].includes(value.examCount) && ['15', '30', '60'].includes(value.duration));
-  return { topics: list(value.topics, TOPICS), types: list(value.types, TYPES), count: value.count, examCount: value.examCount, duration: value.duration };
+  const topics = TOPICS.filter(topic => topic.exam === exam).map(topic => topic.id);
+  return { topics: list(value.topics, topics), types: list(value.types, EXAM_TYPES[exam]), count: value.count, examCount: value.examCount, duration: value.duration };
+}
+function normalizeSettings(value) {
+  const settings = normalizePreferences(value, 'midterm');
+  if (Object.hasOwn(value, 'exam')) {
+    requireValue(Object.keys(EXAMS).includes(value.exam));
+    settings.exam = value.exam;
+  }
+  if (Object.hasOwn(value, 'final')) settings.final = normalizePreferences(value.final, 'final');
+  return settings;
 }
 export function normalizeSnapshot(value) {
   requireValue(object(value));

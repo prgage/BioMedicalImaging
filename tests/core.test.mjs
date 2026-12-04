@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {
   grade,
   selectQuestions,
+  sourceExam,
   emptyProgress,
   recordSession,
   summarize,
@@ -67,6 +68,34 @@ test('term grading tolerates case and whitespace while accepting only stated ali
   assert.equal(grade(hyphenated, 'snr'), true);
   assert.equal(grade(hyphenated, 'signal noise ratio'), false);
   assert.equal(grade({ type: 'term', answer: 'Sinogram' }, ' SINOGRAM '), true);
+});
+
+test('formula grading accepts typed notation and listed aliases while preserving powers and grouping', () => {
+  const larmor = { type: 'formula', answer: 'f₀ = γ × B₀/(2π)', aliases: ['f0=gamma*B0/(2*pi)'] };
+  assert.equal(grade(larmor, 'f_0 = gamma · B_0 / (2π)'), true);
+  assert.equal(grade(larmor, 'f0=gamma*B0/(2*pi)'), true);
+  assert.equal(grade(larmor, 'f0=gamma*B0/2*pi'), false);
+  assert.equal(grade(larmor, 'f0=gamma*b0/(2*pi)'), false);
+  const reflection = { type: 'formula', answer: 'R = ((Z₂ − Z₁)/(Z₂ + Z₁))²' };
+  assert.equal(grade(reflection, 'R = ((Z_2 - Z_1)/(Z_2 + Z_1))^2'), true);
+  assert.equal(grade(reflection, 'R = ((Z2 - Z1)/(Z2 + Z1))'), false);
+  assert.equal(grade({ type: 'formula', answer: 'ΔE=hf' }, 'deltaE=hf'), true);
+  assert.equal(grade({ type: 'formula', answer: 'FWHM=2.36σ' }, 'FWHM=2.36sigma'), true);
+  assert.equal(grade({ type: 'formula', answer: 'c=1/√(κ × ρ)' }, 'c=1/sqrt(kappa*rho)'), true);
+});
+
+test('calculation grading accepts a finite decimal in the requested unit and checks the tolerance', () => {
+  const question = { type: 'calculation', value: 2.3, tolerance: 0.05, unit: 'kHz' };
+  for (const response of [' 2.30 ', '2.35', '23e-1', '2,3']) assert.equal(grade(question, response), true);
+  for (const response of ['2.36', '2300', '2.3 kHz', '2.3 + 0', '0x2', 'Infinity', '']) assert.equal(grade(question, response), false);
+  assert.equal(grade({ type: 'calculation', value: 0, tolerance: 0 }, ''), false);
+  assert.equal(grade({ type: 'calculation', value: 0, tolerance: 0 }, '0'), true);
+});
+
+test('slide scopes follow the lecture filename week', () => {
+  assert.equal(sourceExam('Week07_NuclearMedicine2_261013_093530.pdf'), 'midterm');
+  assert.equal(sourceExam('Week09_NuclearMedicine3_261027_093424.pdf'), 'final');
+  assert.equal(sourceExam('Week14_MRI3_261203_094836.pdf'), 'final');
 });
 
 test('ordering grading checks every exact step, its position, and the complete length', () => {

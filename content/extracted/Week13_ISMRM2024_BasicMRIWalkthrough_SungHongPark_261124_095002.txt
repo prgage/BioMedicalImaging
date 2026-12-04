@@ -1,0 +1,566 @@
+=== PDF PAGE 1 ===
+ISMRM Weekend Course, Pulse Sequence Design
+              Sunday, 05 May 2024
+
+
+
+ Basic MR Acquisition Walkthrough
+                 Sung-Hong Park
+        Dept. of Bio and Brain Engineering
+Korea Advanced Institute of Science and Technology
+                      (KAIST)
+
+=== PDF PAGE 2 ===
+In this talk, we will discuss how MR images are formed.
+
+• How to sequence gradient pulses to get an image
+• Slice selection
+• K-space
+• Frequency encoding
+• Phase encoding
+                                                          2
+
+=== PDF PAGE 3 ===
+How to sequence gradient pulses to get an image
+
+
+
+
+                                                  3
+
+=== PDF PAGE 4 ===
+Free Induction Decay (FID)
+     Spin Excess               Excitation               90° RF                      Relaxation
+
+        z' RF                     z' RF                 z'                             z'
+                                                                 Antenna
+                                                                 (RF Coils)
+
+
+
+                                                             FID
+                   y'                       y'                     y'                             y'
+
+x'                        x'                       x'                          x'
+
+
+
+The RF pulse causes magnetic resonance.                           Signal
+                                                                 Amplitude
+When the RF pulse stops, the net magnetization (𝑴𝑴)
+recovers back to the initial state (relaxation).                              Envelope
+
+MR signal called free induction decay (FID) is
+                                                                                                 Time
+detectable during the relaxation.                                               FID
+
+                                                                                                        4
+
+=== PDF PAGE 5 ===
+Sequencing of RF pulse, data sampling (ADC), and gradients
+                                                                 MR Image
+  RF
+
+
+
+                                            FID
+
+
+                                 Sampling
+ ADC
+ (analog-to-digital converter)
+                                                  RF pulse (TX) and data sampling (ADC) (RX)
+  𝐺𝐺𝑧𝑧                                            are needed to get an MR signal.
+                                                  The FID signal cannot be directly
+                                                  converted to an MR image (there is no
+  𝐺𝐺𝑥𝑥
+                                 ?                time for spatial encoding).
+  𝐺𝐺𝑦𝑦                                            How to sequence gradient pulses relative
+                                                  to RF pulse (TX) and ADC (RX) to form an
+                                                  MR image?                                    5
+
+=== PDF PAGE 6 ===
+Gradient Pulses and Precession Frequencies
+                                          Gradient pulses spatially modulate the magnetic
+𝐺𝐺𝑧𝑧                          ?           field strength that is proportional to the
+                                          precession frequency.
+𝐺𝐺𝑥𝑥                          ?           To get an tomographic MR image, gradient
+                                          pulses along X, Y, and Z should be combined with
+𝐺𝐺𝑦𝑦                          ?           RF pulse (TX) and ADC (RX) in a special way.
+
+       Slice selection                      K-space                          MR Image
+                               (phase Y
+                              encoding)
+
+
+
+
+                         𝑍𝑍
+                                                        X (Freq. encoding)                   6
+
+=== PDF PAGE 7 ===
+Slice Selection
+
+
+
+
+                  7
+
+=== PDF PAGE 8 ===
+Slice Selection
+Slice selection determines the position of a slice to be excited by an RF pulse.
+Slice selection gradient linearly changes the precession frequency of the magnetic momentums along
+the direction of the gradient pulsing.
+Remember, Larmor frequency (𝜔𝜔) depends on local magnetic field (𝜔𝜔 = 𝛾𝛾 𝐵𝐵).
+                       𝜔𝜔    ∆𝑧𝑧, slice thickness
+             Freq.
+
+
+                 𝜔𝜔2                                   RF                  Time
+
+                 𝜔𝜔0
+                                              𝑧𝑧
+                                          Space        𝐺𝐺𝑧𝑧
+                  𝜔𝜔1    ∆𝜔𝜔
+        Transmission RF excitation
+           frequency bandwidth         𝐺𝐺𝑧𝑧
+
+Without the slice selection gradient, the RF pulse will excite all the body region (𝜔𝜔0 ).
+In case of axial imaging, gradient along Z-axis (𝐺𝐺𝑧𝑧 ) is used as slice selection.
+Since the ideal excitation profile in frequency domain is a rect function, RF pulse shape in time domain is
+typically designed in a sinc-like pulse shape.                                                              8
+
+=== PDF PAGE 9 ===
+Slice selection (cont.)
+        Strong gradient                    Weak gradient   An RF pulse induces slice-selective excitation in the
+                                                           specific position and thickness determined by its
+RF                                 RF                      transmission frequency (𝜔𝜔1 ) and a bandwidth (∆𝜔𝜔).
+                                                           • Transmission frequency: slice position
+𝐺𝐺𝑧𝑧1                              𝐺𝐺𝑧𝑧𝑧                   • Bandwidth: slice thickness (thk)
+                                                           The slice selection gradient strength also affects the
+                    𝜔𝜔
+                           Thin slice   Thick slice        slice thickness (thk).
+                                                           • 𝜔𝜔 = 𝛾𝛾 𝐵𝐵 = 𝛾𝛾Gzz
+                                                           • thk = ∆ω/𝛾𝛾Gz
+            𝐺𝐺𝑧𝑧𝑧
+        𝐺𝐺𝑧𝑧𝑧                                              The RF pulse shape and duration (and thus the RF
+                                                      𝑧𝑧   bandwidth, ∆ω) are generally predetermined as a
+                                                           matter of convenience.
+          ∆𝜔𝜔        𝜔𝜔1
+RF excitation                                              Then, the slice thickness and position (from an
+                           Strong gradient Weak gradient
+  bandwidth                                                operator) determines gradient strength and
+                                                                                                                    9
+                                                           transmission frequency.
+
+=== PDF PAGE 10 ===
+Slice selection (cont.)
+Slice selection gradient enables us to selectively excite a slice of interest, but also cause a
+problem of nonuniform precession frequencies within the excited slice.
+                                                                 τ
+                      𝜔𝜔       ∆𝑧𝑧, slice thickness
+
+                                                      RF
+                                                                              Slice refocusing gradient
+
+                                                      𝐺𝐺𝑧𝑧
+                                                𝑧𝑧                                           z'
+
+
+                   𝜔𝜔0     ∆𝜔𝜔                                                                    in phase
+          Transmission RF excitation                                                                  y'
+             frequency bandwidth         𝐺𝐺𝑧𝑧
+                                                                                      x'
+
+
+The phase induced by the nonuniform precession frequencies is proportional to γGZzτ/2, where τ
+is the RF pulse duration.
+The same phase with opposite polarity can be induced by applying a negative gradient with half
+the area of the slice gradient, which is typically called slice refocusing gradient, compensating for
+the phase induced by the slice-selection gradient.                                                           10
+
+=== PDF PAGE 11 ===
+K-space
+
+
+
+
+          11
+
+=== PDF PAGE 12 ===
+K-space
+
+RF
+                FID
+                                            Now we have selected slice position and
+       Slice selection gradient             thickness to be excited.
+𝐺𝐺𝑧𝑧            Slice refocusing gradient
+                                            Only the magnetization in the slice is tipped by
+                                            the RF pulse and has the transverse
+                  sampling
+ADC
+                                            magnetization component.
+
+                                            Generally free induction decay (FID) is not
+                                            directly used for imaging. Why?
+                                             FID at this point does not have spatial
+                                            information.
+                                             Need time for spatial encoding by using
+                        𝑧𝑧                  gradient coils.
+                                            (Exceptions : spiral imaging, radial imaging, etc)
+                                                                                           12
+
+=== PDF PAGE 13 ===
+K-space (cont.)
+MR signals after slice selection have spatially uniform precession frequency
+(i.e., f0 : Larmor frequency) and thus can be described as follows.
+                                        ∞
+                           𝑆𝑆 𝑡𝑡 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗2𝜋𝜋𝑓𝑓0 𝑡𝑡 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+                                       −∞
+h(x,y) represents the final image to be generated. Then, it’s Fourier
+transform 𝐻𝐻 𝑢𝑢, 𝑣𝑣 can be described as follows.
+                                                    ∞
+            𝐹𝐹𝐹𝐹2𝐷𝐷 {ℎ(𝑥𝑥, 𝑦𝑦)} = 𝐻𝐻 𝑢𝑢, 𝑣𝑣 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑢𝑢𝑢𝑢 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑣𝑣𝑣𝑣 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+                                                   −∞
+
+If we can acquire 𝐻𝐻 𝑢𝑢, 𝑣𝑣 from MRI, then we can generate the image ℎ(𝑥𝑥, 𝑦𝑦)
+by applying for inverse Fourier transform to the acquired data 𝐻𝐻 𝑢𝑢, 𝑣𝑣 .
+We need to convert above 𝑆𝑆 𝑡𝑡 into 𝐻𝐻 𝑢𝑢, 𝑣𝑣 , i.e., convert 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑓𝑓0 𝑡𝑡 to
+𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑢𝑢𝑢𝑢 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑣𝑣𝑣𝑣 by gradient pulsing along the other two directions (X, Y).
+                                                                                                   13
+
+=== PDF PAGE 14 ===
+K-space (cont.)
+                Image, h(x,y)                          K-space, H(u,v)
+
+
+                                        2D FT
+
+
+
+
+                                       ∞
+𝐹𝐹𝐹𝐹2𝐷𝐷{ℎ(𝑥𝑥, 𝑦𝑦)} = 𝐻𝐻 𝑢𝑢, 𝑣𝑣 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑢𝑢𝑢𝑢 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑣𝑣𝑣𝑣 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+                                      −∞
+
+ The MRI data acquisition is to generate H(u,v), a frequency domain
+ determined as Fourier transform of the image domain, called K-space.
+
+ u and v are typically replaced with kx and ky.
+                                                                                      14
+
+=== PDF PAGE 15 ===
+K-space and Gradients
+      The role of gradient pulse is to modulate the precession freq. as a function
+      of spatial location
+                                                                                                   τ
+                             ∞
+            𝑆𝑆 𝑡𝑡 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑓𝑓0 𝑡𝑡 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑                                  RF
+                                                                                                        Slice refocusing gradient
+                            −∞
+𝑓𝑓 𝑥𝑥, 𝑦𝑦 = 𝛾𝛾(𝐵𝐵
+            � 0 + 𝑥𝑥𝑥𝑥𝑥𝑥 + 𝑦𝑦𝑦𝑦𝑦𝑦) (where 𝛾𝛾𝐵𝐵
+                                          � 0 = 𝑓𝑓0 )                                      𝐺𝐺𝑧𝑧
+
+                                                                                                                   𝑡𝑡𝑥𝑥
+Replace 𝑓𝑓0 with 𝑓𝑓 𝑥𝑥, 𝑦𝑦 .                                                               𝐺𝐺𝑥𝑥        𝐺𝐺𝑥𝑥
+
+                 ∞                                                                                               𝑡𝑡y
+                                                                                                       𝐺𝐺𝑦𝑦
+𝑆𝑆 𝑡𝑡 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋�𝛾𝛾(𝐵𝐵0 𝑡𝑡+𝑥𝑥𝑥𝑥𝑥𝑥 𝑡𝑡𝑥𝑥+𝑦𝑦𝑦𝑦𝑦𝑦𝑦𝑦𝑦𝑦) 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑                  𝐺𝐺𝑦𝑦
+               −∞                                                                                                 𝑡𝑡
+                                                                                           ADC                              ADC
+
+                         ∞
+= 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋�𝛾𝛾𝐵𝐵0 𝑡𝑡 � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋 𝛾𝛾� 𝐺𝐺𝑥𝑥 𝑡𝑡𝑥𝑥 𝑥𝑥 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋 𝛾𝛾� 𝐺𝐺𝑦𝑦 𝑡𝑡𝑦𝑦 𝑦𝑦 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+                        −∞                                                                                                          15
+
+=== PDF PAGE 16 ===
+K-space and Gradients (cont.)
+Phase of the acquired data is modulated as a function of x and y.
+                               ∞
+𝑆𝑆 𝑡𝑡 = 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋�𝛾𝛾𝐵𝐵0 𝑡𝑡 � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋 𝛾𝛾�𝐺𝐺𝑥𝑥𝑡𝑡𝑥𝑥 𝑥𝑥 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋 𝛾𝛾�𝐺𝐺𝑦𝑦𝑡𝑡𝑦𝑦 𝑦𝑦 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+                              −∞
+
+After demodulation of data, 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋�𝛾𝛾𝐵𝐵0 𝑡𝑡 will be removed.
+                ∞
+𝑆𝑆 𝑡𝑡 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋 𝛾𝛾�𝐺𝐺𝑥𝑥𝑡𝑡𝑥𝑥 𝑥𝑥 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋 𝛾𝛾�𝐺𝐺𝑦𝑦𝑡𝑡𝑦𝑦 𝑦𝑦 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+              −∞
+
+Comparison with 𝐻𝐻 𝑢𝑢, 𝑣𝑣 .
+                     ∞
+𝐻𝐻 𝑢𝑢, 𝑣𝑣 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑢𝑢𝑢𝑢 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑣𝑣𝑣𝑣 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+                    −∞
+
+The ADC data point corresponds to K-space location u and v as follows.
+
+               𝑘𝑘𝑥𝑥 = 𝑢𝑢 = 𝛾𝛾𝐺𝐺
+                           � 𝑥𝑥 𝑡𝑡𝑥𝑥            ,            𝑘𝑘𝑦𝑦 = 𝑣𝑣 = 𝛾𝛾𝐺𝐺
+                                                                         � 𝑦𝑦 𝑡𝑡𝑦𝑦                   16
+
+=== PDF PAGE 17 ===
+K-space and Gradients (cont.)
+The gradient strength and duration determines K-space location u and v.
+                                                               τ
+𝑘𝑘𝑥𝑥 = 𝑢𝑢 = 𝛾𝛾𝐺𝐺
+            � 𝑥𝑥 𝑡𝑡𝑥𝑥           𝑘𝑘𝑦𝑦 = 𝑣𝑣 = 𝛾𝛾𝐺𝐺
+                                            � 𝑦𝑦 𝑡𝑡𝑦𝑦
+                                                        RF
+             K-space, H(u,v)                                        Slice refocusing gradient
+                     ky
+                                                        𝐺𝐺𝑧𝑧
+
+                                                                                𝑡𝑡𝑥𝑥
+                                                        𝐺𝐺𝑥𝑥       𝐺𝐺𝑥𝑥
+                                  kx
+                                                                               𝑡𝑡y
+                                                        𝐺𝐺𝑦𝑦       𝐺𝐺𝑦𝑦
+                        (u,v)                                                          Sampling
+                                                                                       one point
+                                                                          𝑡𝑡
+                                                        ADC
+
+How to coordinate Gx, Gy, and ADC to fill all the k-space points (u,v)?
+ Frequency encoding and phase encoding.                                                           17
+
+=== PDF PAGE 18 ===
+Frequency Encoding
+
+
+
+
+                     18
+
+=== PDF PAGE 19 ===
+K-space Trajectory
+Please keep in mind, with respect to spatial encoding, the coordinate in k-space
+at a certain time is determined by the integral area of gradient as a function of
+time along each axis.     𝑘𝑘𝑥𝑥 = 𝑢𝑢 = 𝛾𝛾𝐺𝐺
+                                      � 𝑥𝑥 𝑡𝑡𝑥𝑥 𝐺𝐺 𝑘𝑘 =𝛾𝛾 ̂⋅Area
+                          𝑘𝑘𝑦𝑦 = 𝑣𝑣 = 𝛾𝛾𝐺𝐺
+                                      � 𝑦𝑦 𝑡𝑡𝑦𝑦             𝑡𝑡
+
+Pulse sequence provides a real time trajectory in k-space.
+ <Simple example>                                          k-space
+             Pulse sequence                                      𝑘𝑘𝑦𝑦
+                                                                            ⑤
+          ①②③ ④       ⑤       ⑥⑦⑧                                ⑥
+                                                       ⑦
+   𝐺𝐺𝑥𝑥
+                                    time
+                                                           ⑧            ②   𝑘𝑘𝑥𝑥
+                                                                 ①
+   𝐺𝐺𝑦𝑦
+                                    time
+                                                       ④                ③
+
+                                                                                    19
+
+=== PDF PAGE 20 ===
+Frequency Encoding
+There are infinitely many ways of filling the K-space.
+One simple and common way of filling the K-space is to fix gradient strength and
+duration along one direction (e.g., Gy) and then apply a constant gradient along the
+other direction (e.g. Gx) for a time period during which data sampling is performed.
+Let’s assume Gy=0 for simplicity. 𝑘𝑘𝑥𝑥 = 𝑢𝑢 = 𝛾𝛾𝐺𝐺
+                                                � 𝑥𝑥 𝑡𝑡𝑥𝑥   K-space, F(u,v)
+                                                                ky
+          τ                         𝑘𝑘𝑦𝑦 = 𝑣𝑣 = 𝛾𝛾𝐺𝐺
+                                                � 𝑦𝑦 𝑡𝑡𝑦𝑦
+                                                                      𝑢𝑢 = 𝛾𝛾𝐺𝐺
+                                                                           � 𝑥𝑥 𝑡𝑡𝑥𝑥
+ RF
+               Slice refocusing gradient
+
+ 𝐺𝐺𝑧𝑧
+                                                                         (u,v)         kx
+
+                               𝑡𝑡𝑥𝑥
+ 𝐺𝐺𝑥𝑥                𝐺𝐺𝑥𝑥
+
+                                           This scheme fills only the right-hand side of the K-space.
+ ADC
+                            Sampling       How to fill both sides of the K-space?            20
+
+=== PDF PAGE 21 ===
+Frequency Encoding and Gradient Echo
+                        FID                       In k-space, the prephase gradient makes the
+ RF                                               trajectory move left initially and then covers all the
+                                     Echo         way to the right during data sampling.
+𝐺𝐺𝑧𝑧
+                                                  FID component decays rapidly because of the field
+        prephase gradient
+ 𝐺𝐺𝑥𝑥                       ②                 ③   inhomogeneity from 𝐺𝐺𝑥𝑥 gradient.
+                    ①
+                                   sampling       As the prephased signal is rewound by frequency
+ADC
+                                                  encoding gradient, phase coherence is recovered
+           0                          TE
+                            𝑘𝑘𝑦𝑦                  and then lost again.
+
+ Sampling begins
+                    Echo                          This procedure is called frequency encoding.
+                                    ③ 𝑘𝑘
+              ②                          𝑥𝑥
+
+                            ①                     The echo formulated by prephasing gradient and
+                                                  frequency-encoding gradient is called gradient     21
+
+=== PDF PAGE 22 ===
+Frequency Encoding (another perspective)
+
+To give spatial information, gradient coils change the frequency or phase of
+precession spin depending on the position, and the signal is detected by receiver coil.
+Then how do we obtain spatial information from the detected signal?
+ Fourier transform (FT)
+                                                               No spatial information
+
+
+   Without gradient                                            FT
+                      𝐵𝐵0                                                       location
+                                                        time
+                                       location
+
+
+
+                                                                    Spatial information
+                                                               FT
+    With gradient
+                      𝐵𝐵0 + 𝐺𝐺𝑥𝑥 ⋅𝑥𝑥                    time
+                                                                                 location
+                                       location
+                                                                                            22
+
+=== PDF PAGE 23 ===
+Frequency Encoding (cont.)
+                                  FID
+
+    RF                                                             The frequency encoding gradient (𝐺𝐺𝑥𝑥 in
+                                           Echo                    this example) is also called readout
+   𝐺𝐺𝑧𝑧                                                            gradient because the gradient is turned on
+                 prephase gradient
+                                                                   during data sampling.
+     𝐺𝐺𝑥𝑥                            ②              ③
+                             ①                                     Signals from two objects at different
+
+                                         Sampling
+                                                                   locations (e.g. along X) are detected as
+  ADC
+                   0                        TE
+                                                                   different frequency components in time (K-
+                                                                   space), which are converted into their
+                                          FT                       original locations in image by Fourier
+𝐵𝐵0 + 𝐺𝐺𝑥𝑥 ⋅𝑥𝑥                                                     transform.
+                                                        Location
+                       Location                            (X)
+                          (X)                                                                                 23
+
+=== PDF PAGE 24 ===
+Phase Encoding
+
+
+
+
+                 24
+
+=== PDF PAGE 25 ===
+Phase Encoding
+Now let’s change the gradient along the last direction
+                                                                                             FID
+(Gy in this example)                                            RF
+Giving different spatial information along y-axis (i.e.,                                               Echo
+                                                               𝐺𝐺𝑧𝑧
+Gy) prior to the sampling.
+The gradient strength (Gy) and timing (ty) determines K-        𝐺𝐺𝑥𝑥
+
+space position, 𝑣𝑣 = 𝛾𝛾𝐺𝐺
+                     � 𝑦𝑦 𝑡𝑡𝑦𝑦, Adjusting the height of the                                  𝑡𝑡𝑦𝑦
+horizontal line to be filled in K-space.                        𝐺𝐺𝑦𝑦                  𝐺𝐺𝑦𝑦
+
+By repeating the RF excitation and ADC sampling in
+                                                                                                    Sampling
+multiple times with different Gy values, we can fill all the   ADC
+                                                                                                    𝑘𝑘𝑦𝑦
+K-space region.
+This encoding scheme (along Y direction here) is called                𝑣𝑣 = �
+                                                                            𝛾𝛾𝐺𝐺𝑦𝑦 𝑡𝑡𝑦𝑦                        𝑘𝑘𝑥𝑥
+
+phase encoding.
+We’ve completed pulse sequence diagram of gradient echo.                                                       25
+
+=== PDF PAGE 26 ===
+Phase Encoding (another perspective)
+                             FID
+ RF                                                                    ① In phase after slice refocusing gradient
+                                          Echo
+𝐺𝐺𝑧𝑧
+                                                                       ② Gradient makes the precession slower or faster,
+
+ 𝐺𝐺𝑥𝑥
+                                                                         resulting in phase difference along y-axis.
+
+ 𝐺𝐺𝑦𝑦                                                                  ③ Phase separation stops and all precession
+                                                                         rotate at the same frequency.
+                          ①②③
+                                        Sampling
+ADC
+            Rotating at 𝝎𝝎𝟎𝟎 = 𝜸𝜸𝑩𝑩𝟎𝟎                  Slower              Faster       Rotating at 𝝎𝝎𝟎𝟎 but different phase
+        ①                                          ②                                  ③
+
+
+
+
+            𝑩𝑩𝟎𝟎                                       𝑩𝑩𝟎𝟎 + 𝒚𝒚𝑮𝑮𝒚𝒚                      𝑩𝑩𝟎𝟎
+                                                                                                                               26
+                                    𝒚𝒚                                        𝒚𝒚                                 𝒚𝒚
+
+=== PDF PAGE 27 ===
+Mathematical Viewpoint of Frequency and Phase Encoding
+Without frequency and phase encoding
+                                           ∞
+                           𝑆𝑆 𝑡𝑡 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑓𝑓0 𝑡𝑡 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+                                         −∞
+Frequency encoding
+                          𝑓𝑓 𝑥𝑥 = 𝛾𝛾(𝐵𝐵
+                                  � 0 + 𝑥𝑥𝑥𝑥𝑥𝑥 )
+                                          ∞
+                          𝑆𝑆 𝑡𝑡 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗2𝜋𝜋�𝛾𝛾 𝐵𝐵0 𝑡𝑡+𝑥𝑥𝑥𝑥𝑥𝑥 𝑡𝑡𝑥𝑥 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+                                         −∞
+                                                        ∞
+                                 = 𝑒𝑒 −𝑗𝑗2𝜋𝜋�𝛾𝛾𝐵𝐵0𝑡𝑡 � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗2𝜋𝜋�𝛾𝛾𝑥𝑥𝐺𝐺𝑥𝑥 𝑡𝑡𝑥𝑥 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+Phase encoding                                         −∞
+                          𝜙𝜙𝑦𝑦 𝑦𝑦 = −2𝜋𝜋𝛾𝛾𝐺𝐺
+                                        � 𝑦𝑦 𝑦𝑦𝑦𝑦𝑦𝑦 → additional phase
+                                                          ∞
+                          𝑆𝑆 𝑡𝑡 = 𝑒𝑒 −𝑗𝑗2𝜋𝜋�𝛾𝛾𝐵𝐵0 𝑡𝑡 � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗2𝜋𝜋�𝛾𝛾𝑥𝑥𝐺𝐺𝑥𝑥 𝑡𝑡𝑥𝑥 ⋅𝑒𝑒 −𝑗𝑗2𝜋𝜋�𝛾𝛾𝑦𝑦𝐺𝐺𝑦𝑦 𝑡𝑡𝑦𝑦 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+                                                         −∞
+After demodulation:                                ∞
+                 𝐻𝐻 𝛾𝛾𝐺𝐺        � 𝑦𝑦 𝑡𝑡𝑦𝑦 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋�𝛾𝛾𝑥𝑥𝐺𝐺𝑥𝑥 𝑡𝑡𝑥𝑥 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋�𝛾𝛾𝑦𝑦𝐺𝐺𝑦𝑦 𝑡𝑡𝑦𝑦 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+                    � 𝑥𝑥 𝑡𝑡𝑥𝑥 , 𝛾𝛾𝐺𝐺
+                                                  −∞                                                                          𝑘𝑘𝑥𝑥 = 𝑢𝑢 = 𝛾𝛾𝐺𝐺
+                                                                                                                                          � 𝑥𝑥 𝑡𝑡𝑥𝑥
+                                     ∞                                                                                        𝑘𝑘𝑦𝑦 = 𝑣𝑣 = 𝛾𝛾𝐺𝐺
+                                                                                                                                          � 𝑦𝑦 𝑡𝑡𝑦𝑦
+                 𝐻𝐻 𝑢𝑢, 𝑣𝑣 = � ℎ 𝑥𝑥, 𝑦𝑦 ⋅ 𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑢𝑢𝑢𝑢 ⋅𝑒𝑒 −𝑗𝑗𝑗𝜋𝜋𝑣𝑣𝑣𝑣 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+                                    −∞
+          ∴ 𝐹𝐹𝐹𝐹2𝐷𝐷 ℎ 𝑥𝑥, 𝑦𝑦     = 𝐻𝐻 𝑢𝑢, 𝑣𝑣  The MR image is (inverse) 2DFT of K-space.                                               27
+
+=== PDF PAGE 28 ===
+Another Viewpoints of Frequency and Phase Encoding
+The k-space has sinc-shaped data along both the frequency and phase encoding directions.
+Frequency encoding gradient is applied with a fixed strength but with varying time points
+during data readout, which modulates the K-space position.
+In contrast, phase encoding gradient is applied with a fixed time duration but with varying
+strength before data readout, which determines the K-space location.
+The desired MR image can be acquired by (inverse) 2D Fourier transform of K-space.
+                     𝑘𝑘𝑦𝑦
+
+
+
+
+                              𝑘𝑘𝑥𝑥                    2D FT
+
+
+
+
+                                                                                        28
